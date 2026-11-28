@@ -4,17 +4,23 @@ import nodemailer from "nodemailer";
 import { CONTACT, PODCAST_SPOTIFY_URL, SOCIALS } from "./site";
 import { FORM_TYPES, type Submission } from "./submissions";
 
-const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, MAIL_FROM, MAIL_TO } = process.env;
-const enabled = Boolean(SMTP_HOST && SMTP_USER && SMTP_PASS);
+const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, MAIL_FROM, MAIL_TO, MAIL_TRANSPORT, SENDMAIL_PATH } = process.env;
 
-const transport = enabled
-  ? nodemailer.createTransport({
-      host: SMTP_HOST,
-      port: Number(SMTP_PORT ?? 465),
-      secure: Number(SMTP_PORT ?? 465) === 465,
-      auth: { user: SMTP_USER, pass: SMTP_PASS },
-    })
-  : null;
+// MAIL_TRANSPORT=sendmail → hand mail to the server's own MTA (Exim on cPanel). Needed where WHM's
+// "Restrict outgoing SMTP" is on, which silently redirects user connections to smtp.gmail.com to local Exim.
+// Otherwise → authenticated SMTP (e.g. Google Workspace with an app password).
+const useSendmail = MAIL_TRANSPORT === "sendmail";
+
+const transport = useSendmail
+  ? nodemailer.createTransport({ sendmail: true, newline: "unix", path: SENDMAIL_PATH ?? "/usr/sbin/sendmail" })
+  : SMTP_HOST && SMTP_USER && SMTP_PASS
+    ? nodemailer.createTransport({
+        host: SMTP_HOST,
+        port: Number(SMTP_PORT ?? 465),
+        secure: Number(SMTP_PORT ?? 465) === 465,
+        auth: { user: SMTP_USER, pass: SMTP_PASS },
+      })
+    : null;
 
 const from = MAIL_FROM ?? `Reapecks <${SMTP_USER}>`;
 const to = MAIL_TO ?? SMTP_USER;
@@ -245,7 +251,7 @@ function autoReply(s: Submission) {
  */
 export async function sendSubmissionMails(s: Submission): Promise<boolean> {
   if (!transport) {
-    console.error("[mailer] SMTP not configured — cannot deliver", s.ref);
+    console.error("[mailer] email not configured (set MAIL_TRANSPORT=sendmail or SMTP_*) — cannot deliver", s.ref);
     return false;
   }
   const reply = autoReply(s);
