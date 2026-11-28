@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-secondary-container":"#00686f","surface-container-low":"#1b1b22","error":"#ffb4ab","on-secondary-fixed":"#002022","on-tertiary-fixed":"#002113","on-error":"#690005","primary":"#dcb8ff","surface-variant":"#34343c","on-secondary-fixed-variant":"#004f54","on-surface-variant":"#cfc2d7","error-container":"#93000a","primary-container":"#8a2be2","surface-dim":"#13131a","tertiary-fixed-dim":"#4edea3","on-primary-fixed":"#2c0051","on-primary-container":"#eed9ff","on-tertiary":"#003824","on-tertiary-container":"#6dfabc","surface-container-lowest":"#0e0e15","on-tertiary-fixed-variant":"#005236","primary-fixed":"#efdbff","surface":"#13131a","primary-fixed-dim":"#dcb8ff","outline-variant":"#4c4354","secondary-container":"#00eefc","tertiary-container":"#00724e","secondary-fixed-dim":"#00dbe9","background":"#13131a","surface-tint":"#dcb8ff","on-error-container":"#ffdad6","inverse-on-surface":"#303038","secondary-fixed":"#7df4ff","on-primary":"#480081","inverse-primary":"#8422dc","on-surface":"#e4e1ec","tertiary":"#4edea3","surface-bright":"#393841","inverse-surface":"#e4e1ec","on-primary-fixed-variant":"#6700b5","surface-container":"#1f1f26","on-secondary":"#00363a","surface-container-high":"#2a2931","outline":"#988ca0","secondary":"#d3fbff","surface-container-highest":"#34343c","on-background":"#e4e1ec","tertiary-fixed":"#6ffbbe"},borderRadius:{DEFAULT:"0.125rem",lg:"0.25rem",xl:"0.5rem",full:"0.75rem"},spacing:{gutter:"1.5rem","space-xs":"0.25rem","margin-mobile":"1.25rem","space-md":"1rem","gutter-mobile":"1rem","space-sm":"0.5rem",margin:"3rem","space-xl":"2.5rem","space-lg":"1.5rem"},fontFamily:{"body-sm":["Space Grotesk"],"headline-sm":["Syne"],"body-lg":["Space Grotesk"],"body-md":["Space Grotesk"],"label-lg":["Space Mono"],"label-sm":["Space Mono"],"headline-lg-mobile":["Syne"],"headline-xl-mobile":["Syne"],"headline-xl":["Syne"],"headline-md":["Syne"],"headline-lg":["Syne"],"label-md":["Space Mono"]},fontSize:{"body-sm":["13px",{lineHeight:"20px",letterSpacing:"0.01em",fontWeight:"400"}],"headline-sm":["20px",{lineHeight:"28px",letterSpacing:"0em",fontWeight:"600"}],"body-lg":["18px",{lineHeight:"28px",letterSpacing:"-0.01em",fontWeight:"400"}],"body-md":["15px",{lineHeight:"24px",letterSpacing:"0em",fontWeight:"400"}],"label-lg":["14px",{lineHeight:"20px",letterSpacing:"0.06em",fontWeight:"700"}],"label-sm":["10px",{lineHeight:"14px",letterSpacing:"0.12em",fontWeight:"400"}],"headline-lg-mobile":["28px",{lineHeight:"36px",letterSpacing:"-0.01em",fontWeight:"700"}],"headline-xl-mobile":["36px",{lineHeight:"44px",letterSpacing:"-0.02em",fontWeight:"800"}],"headline-xl":["56px",{lineHeight:"64px",letterSpacing:"-0.03em",fontWeight:"800"}],"headline-md":["28px",{lineHeight:"36px",letterSpacing:"-0.01em",fontWeight:"700"}],"headline-lg":["40px",{lineHeight:"48px",letterSpacing:"-0.02em",fontWeight:"700"}],"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.08em",fontWeight:"400"}]}}}};</script></head><body class="bg-background font-body-md text-on-surface antialiased selection:bg-primary selection:text-on-primary"><header class="fixed top-0 left-0 w-full z-50 bg-surface/85 backdrop-blur-2xl shadow-[0_4px_30px_rgba(0,0,0,0.5)]"><div class="h-20 w-full px-gutter flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><img alt="Reapecks Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCjs9Pe6tiEVJ5sLVtNgBjTp0j0xbjMRbFIdvSopQV5UpfqWoiRgxUJqORvXJ6Tx9eAla6fIoeqQj77bBuhpLJx9PohoyJ6TB1SO8Uo2Wia2I2Hc86_fRiuCwWNY4Yt8dLT4lNIPk2osRhjDSDgChOa9hKHNL5PAGw9QNbmkQGic2zi9CyEcdahq8LYtl0Zvvnpx4b-FGDNJsyyH_esUbRceuSTatzn9hly2JC-2Cjg"/><span class="hidden lg:inline-block font-headline-sm text-headline-sm uppercase tracking-wider text-primary font-bold">Reapecks</span><span class="hidden xl:inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-surface-container-highest font-label-sm text-label-sm text-tertiary"><span class="w-1.5 h-1.5 rounded-full bg-tertiary animate-pulse"></span>STUDIO DSP v4.2</span></div><nav class="hidden 2xl:flex items-center gap-space-lg font-label-md text-label-md" data-active-classes="text-secondary bg-surface-container-high rounded px-space-sm py-1 font-label-md"><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="home" href="#">Home</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="music-and-discography" href="#">Music &amp; Discography</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="film-and-commercial-score" href="#">Film &amp; Commercial Score</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="ai-and-studio-tech" href="#">AI &amp; Studio Tech</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="podcast-dont-tell-anyone" href="#">Podcast: Don't Tell Anyone</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="live-and-tour" href="#">Live &amp; Tour</a></nav><div class="flex items-center gap-space-md shrink-0"><div class="flex items-center gap-space-xs"><a aria-label="Spotify Channel" class="w-9 h-9 rounded flex items-center justify-center bg-surface-container-low text-on-surface-variant hover:text-[#1DB954] hover:bg-surface-container-high transition-all" href="https://spotify.com" rel="noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">graphic_eq</span></a><a aria-label="YouTube Channel" class="w-9 h-9 rounded flex items-center justify-center bg-surface-container-low text-on-surface-variant hover:text-[#FF0000] hover:bg-surface-container-high transition-all" href="https://youtube.com" rel="noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">smart_display</span></a><a aria-label="Instagram Profile" class="w-9 h-9 rounded flex items-center justify-center bg-surface-container-low text-on-surface-variant hover:text-[#E4405F] hover:bg-surface-container-high transition-all" href="https://instagram.com" rel="noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">photo_camera</span></a></div><a class="hidden sm:inline-flex items-center gap-2 px-space-md py-2 rounded bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-wider hover:bg-primary hover:text-on-primary transition-all shadow-[0_0_20px_rgba(138,43,226,0.4)]" data-path="sync-licensing-and-booking" href="#"><span class="material-symbols-outlined text-[18px]">electric_bolt</span>Book Reapecks / Sync</a><div class="flex items-center pl-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-outline-variant/60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6inr_hR4XUbhutryy9UIBc71BRiEAH-x0vRoJ6zo2HRTpn2MNHT7Hl2Bpn5FwFmDEt5Cg5-HVfZ8rHTFvzkkDlPpLmJLB16G_-Vr2QkcDb9agbhWV8cRYMd8bIFZEZ4P_JuxA1xXuXM9r-T706KxbsayBt1HDRySEt0e-N_y4fxZ5EOsX2BILGFlWz6wi6id9VWmaVM1DVPi9-9tjrGTmLelxy2CAHtDAhLmHeXU"/></div></div></div></header><main class="w-full pt-20 pb-28 bg-background"><div class="flex flex-col w-full">
+<!-- Top Ambient Glow Field -->
+<div class="relative w-full overflow-hidden px-gutter pt-space-md pb-space-lg">
+<div class="absolute -top-32 left-1/4 w-96 h-96 bg-primary-container/20 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="absolute top-10 right-10 w-80 h-80 bg-secondary-container/15 rounded-full blur-[100px] pointer-events-none"></div>
+<!-- Header Section with Monospace Metadata and Cyber Accents -->
+<div class="max-w-[1440px] mx-auto w-full flex flex-col gap-space-md">
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-2">
+<span class="inline-block w-2.5 h-2.5 rounded-full bg-tertiary animate-ping"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-tertiary font-mono">CATALOG REF // RPK-DISCO-2024.9</span>
+<span class="text-outline text-label-sm font-mono">/</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-mono">48kHz 24-BIT STEM MASTERED</span>
+</div>
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-on-surface-variant font-mono">
+<span class="text-secondary">AI-RIG:</span> ONNX HYBRID MODEL v3.1
+          <span class="text-outline">|</span>
+<span class="text-primary">FL STUDIO:</span> v21.2.3 BUILD
+        </div>
+</div>
+<!-- Title & Staggered Typography -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md">
+<div>
+<span class="font-label-md text-label-md text-secondary tracking-widest uppercase block mb-1">PRODUCTIONS &amp; HYBRID RELEASES</span>
+<h1 class="font-headline-xl text-headline-xl text-on-surface font-extrabold tracking-tight uppercase leading-none">
+            ORIGINAL MUSIC <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary via-secondary to-tertiary">&amp; COLLABS</span>
+</h1>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Festival-engineered drops, boundary-pushing Desi Bass infusions, and neural-enhanced synthesizers. Stream lossless or download DAW-ready multi-tracks.
+        </p>
+</div>
+<!-- Filter Controls & Filter Bar -->
+<div class="mt-space-sm flex items-center gap-2 overflow-x-auto pb-2 scrollbar-none">
+<button class="disco-filter-btn px-space-md py-2 rounded font-label-md text-label-md uppercase tracking-wider bg-primary-container text-on-primary-container shadow-md shadow-primary-container/20 transition-all shrink-0" data-filter="all" type="button">
+          All Releases (42)
+        </button>
+<button class="disco-filter-btn px-space-md py-2 rounded font-label-md text-label-md uppercase tracking-wider bg-surface-container text-on-surface-variant hover:text-secondary hover:bg-surface-container-high transition-all shrink-0" data-filter="edm" type="button">
+          EDM / Festival Bangers
+        </button>
+<button class="disco-filter-btn px-space-md py-2 rounded font-label-md text-label-md uppercase tracking-wider bg-surface-container text-on-surface-variant hover:text-tertiary hover:bg-surface-container-high transition-all shrink-0" data-filter="desi" type="button">
+          Desi Bass &amp; Contemporary Indian
+        </button>
+<button class="disco-filter-btn px-space-md py-2 rounded font-label-md text-label-md uppercase tracking-wider bg-surface-container text-on-surface-variant hover:text-primary transition-all shrink-0" data-filter="remix" type="button">
+          Remixes &amp; Bootlegs
+        </button>
+<button class="disco-filter-btn px-space-md py-2 rounded font-label-md text-label-md uppercase tracking-wider bg-surface-container text-on-surface-variant hover:text-secondary transition-all shrink-0" data-filter="vault" type="button">
+          Sample Packs &amp; Presets
+        </button>
+</div>
+</div>
+</div>
+<!-- Featured Heavy Rotation EP / Album Showcase -->
+<section class="w-full px-gutter py-space-lg">
+<div class="max-w-[1440px] mx-auto w-full">
+<div class="relative rounded-xl overflow-hidden bg-surface-container shadow-2xl p-space-md lg:p-space-xl">
+<!-- Ambient Backlight -->
+<div class="absolute -right-20 -top-20 w-[500px] h-[500px] bg-primary-container/20 rounded-full blur-[140px] pointer-events-none"></div>
+<div class="absolute -left-20 -bottom-20 w-[450px] h-[450px] bg-secondary-container/10 rounded-full blur-[130px] pointer-events-none"></div>
+<div class="relative grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Artwork & Badge Stack -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<div class="relative group rounded-lg overflow-hidden shadow-2xl bg-surface-container-lowest aspect-square">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Futuristic cybernetic music album cover art titled 'VISHVA CORE' by Reapecks. A glowing holographic Indian classical mandala interlaces with brutalist neon circuits, ultraviolet violet and electric cyan lasers, metallic liquid chrome textures, 8k cinematic dark EDM aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuATFxzhmubrTGWMAHN5R-xkVnHg6HHVM_9ZcuW2JiSdPJ362MG4OhkYWupKR6EJg2PSinJDIG1J0oY8eHt8ZULbm9-MxiW1vT2jbo7GouSuP89U7X5QNIiUzKws0QdT7cSRFaNfOkVvKFLjDSJ3bxyjadJxrtf1bqzNFG_8M86s2uDZUJK_7CTth7nk2eT8actZORLZ54tggTsmCnPSm8inVstMMXUYYLBSBVaMb60"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent opacity-80"></div>
+<!-- Badges over cover -->
+<div class="absolute top-4 left-4 flex flex-col gap-1.5">
+<span class="px-2.5 py-1 rounded bg-surface-container-lowest/90 backdrop-blur-md text-tertiary font-label-sm text-label-sm uppercase font-mono tracking-widest">LATEST EXTENDED PLAY</span>
+<span class="px-2.5 py-1 rounded bg-primary-container/90 backdrop-blur-md text-on-primary font-label-sm text-label-sm uppercase font-mono">154K FIRST WEEK STREAMS</span>
+</div>
+<!-- Quick Play Floating Action -->
+<div class="absolute bottom-4 right-4">
+<button aria-label="Play Entire EP Preview" class="w-14 h-14 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center hover:scale-110 transition-transform shadow-lg shadow-secondary-container/30" type="button">
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+</div>
+<!-- Streaming Outlets Row -->
+<div class="flex flex-wrap items-center gap-space-xs">
+<a class="flex-1 min-w-[130px] flex items-center justify-center gap-2 py-2.5 px-space-sm rounded bg-surface-container-high hover:bg-[#1DB954] hover:text-black text-on-surface font-label-md text-label-md uppercase transition-all" href="https://open.spotify.com/artist/1cJDuxx4WeP2RvwWZX7Ohq" rel="noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">graphic_eq</span>
+<span>Spotify</span>
+</a>
+<a class="flex-1 min-w-[130px] flex items-center justify-center gap-2 py-2.5 px-space-sm rounded bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-md text-label-md uppercase transition-all" href="https://music.apple.com" rel="noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">music_note</span>
+<span>Apple Music</span>
+</a>
+<a class="flex-1 min-w-[130px] flex items-center justify-center gap-2 py-2.5 px-space-sm rounded bg-surface-container-high hover:bg-secondary hover:text-on-secondary text-on-surface font-label-md text-label-md uppercase transition-all" href="https://beatport.com" rel="noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">album</span>
+<span>Beatport DJ</span>
+</a>
+</div>
+</div>
+<!-- Release Specs & Multi-Track Breakdown -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<div>
+<div class="flex items-center gap-space-sm font-label-sm text-label-sm text-tertiary font-mono uppercase tracking-widest">
+<span>CAT: RPK-EP-007</span>
+<span>•</span>
+<span>OCTOBER 2024 DROP</span>
+<span>•</span>
+<span class="text-secondary">LOSSLESS DOLBY ATMOS MASTER</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold uppercase tracking-tight mt-1">
+                VISHVA CORE // <span class="text-primary font-light">VOL. 2</span>
+</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 leading-relaxed">
+                A masterclass synthesis of 145 BPM trap-infused Desi dholak polyrhythms, Neurofunk bass re-samples, and hyper-processed classical shehnai leads. Produced natively in FL Studio 21 with custom Neural DSP neural distortion chains.
+              </p>
+</div>
+<!-- Dynamic Track Waveform Interactive Panel -->
+<div class="p-space-md rounded-lg bg-surface-container-lowest flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm font-mono">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="text-on-surface font-bold">FOCUS TRACK:</span>
+<span class="text-secondary">01. TANDAV PROTOCOL (Original Mix)</span>
+</div>
+<span>142 BPM // F MINOR</span>
+</div>
+<!-- High Density Visualizer SVG -->
+<div class="relative w-full h-14 flex items-center gap-1 cursor-pointer group pt-1">
+<svg class="w-full h-full preserve-3d" preserveaspectratio="none" viewbox="0 0 400 48">
+<path class="text-surface-variant" d="M0,24 Q5,2 10,24 T20,24 T30,6 T40,24 T50,38 T60,24 T70,4 T80,24 T90,44 T100,24 T110,12 T120,24 T130,40 T140,24 T150,0 T160,24 T170,48 T180,24 T190,8 T200,24 T210,36 T220,24 T230,2 T240,24 T250,46 T260,24 T270,10 T280,24 T290,38 T300,24 T310,4 T320,24 T330,42 T340,24 T350,14 T360,24 T370,34 T380,24 T390,8 T400,24" fill="none" stroke="currentColor" stroke-width="2.5"></path>
+<path class="text-secondary shadow-cyan" d="M0,24 Q5,2 10,24 T20,24 T30,6 T40,24 T50,38 T60,24 T70,4 T80,24 T90,44 T100,24 T110,12 T120,24 T130,40 T140,24 T150,0 T160,24 T170,48 T180,24" fill="none" stroke="currentColor" stroke-width="2.5"></path>
+</svg>
+<!-- Playhead needle -->
+<div class="absolute left-[45%] top-0 bottom-0 w-0.5 bg-tertiary"></div>
+<div class="absolute left-[45%] -top-2 transform -translate-x-1/2 px-1.5 py-0.5 rounded bg-tertiary text-on-tertiary font-label-sm text-label-sm font-mono font-bold">
+                  01:38
+                </div>
+</div>
+<div class="flex items-center justify-between text-outline font-label-sm text-label-sm font-mono pt-1">
+<span>INTRO / POLYYRHYTHM SWELL</span>
+<span class="text-tertiary">DROP 01 // SUB REESE</span>
+<span>OUTRO / STEM DUMP</span>
+</div>
+</div>
+<!-- EP Tracklist Matrix -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between p-2.5 rounded bg-surface-container-high/60 hover:bg-surface-container-highest transition-colors group">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-md text-label-md text-primary font-mono w-6">01</span>
+<span class="material-symbols-outlined text-[18px] text-tertiary">play_circle</span>
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-md font-bold text-on-surface group-hover:text-secondary transition-colors">Tandav Protocol</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">feat. Pandit Shankar Vocal Chants</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="hidden sm:inline-block font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container text-tertiary font-mono">142 BPM / F min</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">03:42</span>
+<button aria-label="Stems for Tandav Protocol" class="p-1 text-on-surface-variant hover:text-secondary" title="Download FL Stems" type="button">
+<span class="material-symbols-outlined text-[20px]">download</span>
+</button>
+</div>
+</div>
+<div class="flex items-center justify-between p-2.5 rounded bg-surface-container-high/40 hover:bg-surface-container-highest transition-colors group">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-md text-label-md text-outline font-mono w-6">02</span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">play_circle</span>
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-md font-bold text-on-surface group-hover:text-secondary transition-colors">Kolkata Hydro Grid</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Reapecks &amp; DJ Vayu</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="hidden sm:inline-block font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container text-tertiary font-mono">150 BPM / G# min</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">04:11</span>
+<button aria-label="Stems for Kolkata Hydro Grid" class="p-1 text-on-surface-variant hover:text-secondary" title="Download FL Stems" type="button">
+<span class="material-symbols-outlined text-[20px]">download</span>
+</button>
+</div>
+</div>
+<div class="flex items-center justify-between p-2.5 rounded bg-surface-container-high/40 hover:bg-surface-container-highest transition-colors group">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-md text-label-md text-outline font-mono w-6">03</span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">play_circle</span>
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-md font-bold text-on-surface group-hover:text-secondary transition-colors">Silicon Sitar (VIP Mix)</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Solo Production // Neural Master</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="hidden sm:inline-block font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container text-tertiary font-mono">130 BPM / C min</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">03:19</span>
+<button aria-label="Stems for Silicon Sitar" class="p-1 text-on-surface-variant hover:text-secondary" title="Download FL Stems" type="button">
+<span class="material-symbols-outlined text-[20px]">download</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Stem Pack Callout Button -->
+<div class="pt-space-xs flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">folder_zip</span>
+<span class="font-label-sm text-label-sm text-on-surface font-mono">FULL EP STEM BUNDLE: 2.4 GB (WAV 24b + MIDI + FLP)</span>
+</div>
+<a class="inline-flex items-center gap-2 px-space-md py-2 rounded bg-tertiary-container text-on-tertiary-container hover:bg-tertiary hover:text-on-tertiary font-label-sm text-label-sm uppercase font-mono tracking-wider transition-all" href="#stem-vault">
+<span class="material-symbols-outlined text-[16px]">folder_open</span>
+                Access Producer Stems
+              </a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Full Direct Spotify Artist Banner -->
+<section class="w-full px-gutter py-space-md">
+<div class="max-w-[1440px] mx-auto w-full">
+<div class="rounded-xl overflow-hidden bg-gradient-to-r from-[#0a1e17] via-surface-container-high to-surface-container p-space-md lg:p-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md shadow-xl">
+<div class="flex items-center gap-space-md">
+<div class="w-14 h-14 rounded-full bg-[#1DB954] text-black flex items-center justify-center shrink-0 shadow-lg shadow-[#1DB954]/30">
+<span class="material-symbols-outlined text-[32px]">graphic_eq</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-[#1DB954] font-mono uppercase tracking-widest">OFFICIAL SPOTIFY ARTIST HUB</span>
+<span class="w-1.5 h-1.5 rounded-full bg-[#1DB954]"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">@realreapecks</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface font-bold uppercase">
+              STREAM LOSSLESS ON SPOTIFY
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Over 2.8M streams across algorithmic playlists (Mint India, Bass Arcade, Electronic Rising).
+            </p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm shrink-0 w-full md:w-auto">
+<a class="w-full md:w-auto inline-flex items-center justify-center gap-2 px-space-lg py-3 rounded-full bg-[#1DB954] text-black font-label-md text-label-md uppercase font-bold hover:scale-105 transition-transform shadow-lg shadow-[#1DB954]/40" href="https://open.spotify.com/artist/1cJDuxx4WeP2RvwWZX7Ohq" rel="noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+            Follow Reapecks on Spotify
+          </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Track Grid Section (8+ High-Impact Releases) -->
+<section class="w-full px-gutter py-space-xl">
+<div class="max-w-[1440px] mx-auto w-full flex flex-col gap-space-lg">
+<!-- Section Title & Meta Count -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+<div>
+<span class="font-label-sm text-label-sm text-secondary font-mono uppercase tracking-widest block">AUTHENTIC ARCHIVE</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-extrabold uppercase">
+            FLAGSHIP RELEASES &amp; COLLABS
+          </h2>
+</div>
+<div class="flex items-center gap-space-md font-label-sm text-label-sm text-on-surface-variant font-mono">
+<span>SORTED: RECENT FIRST</span>
+<span>•</span>
+<span class="text-tertiary">ALL STEMS VERIFIED</span>
+</div>
+</div>
+<!-- Bento Grid (8 Tracks) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Track 1 -->
+<div class="group flex flex-col rounded-lg bg-surface-container overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-primary-container/20 transition-all duration-300">
+<div class="relative aspect-square w-full overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cover artwork for track 'Bombay Breakcore' by Reapecks. Chaotic dark cyberpunk street in Mumbai with neon Hindi signs, laser-lit tuk-tuks, industrial cables, intense purple and cyber green high exposure EDM style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcmqm21HieDkGI1kkMEl5nzN7hUFMrcNSNUy3dgeMWvkKOcPx3bJoz4EXxPyclwiEV6I-pcYCXrPYGVcqaaTPotGOMrsyOo-NWAjk7Lci6VOnWhmX23l6RUmfs_m4G5jSwstW3dXh1qPghbmmhV_GWGpTmqN21vardJJJ8k9s6b_56GxjSK6TAq_ltYuvkQIx2TYdEV-GuSoHyHGGsjSKzzqglYTPcvn3L5llskZU"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 rounded bg-surface-container-lowest/80 text-secondary font-label-sm text-label-sm font-mono uppercase">
+              DESI BASS
+            </div>
+<button aria-label="Play Bombay Breakcore" class="absolute bottom-3 right-3 w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center opacity-90 group-hover:opacity-100 group-hover:scale-110 transition-all shadow-md" type="button">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between text-outline font-label-sm text-label-sm font-mono mb-1">
+<span>155 BPM // D#m</span>
+<span class="text-tertiary">380K Plays</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold truncate group-hover:text-secondary transition-colors">
+                Bombay Breakcore
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+                Reapecks x Raftaar Crew
+              </p>
+</div>
+<div class="pt-space-xs flex flex-col gap-2">
+<div class="text-[11px] font-mono text-outline-variant flex items-center justify-between">
+<span>FL Studio 21</span>
+<span>Neural AI Master</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<a class="flex-1 py-1.5 px-2 rounded bg-surface-container-high hover:bg-[#1DB954] hover:text-black text-on-surface-variant text-center font-label-sm text-label-sm uppercase transition-all" href="https://open.spotify.com/artist/1cJDuxx4WeP2RvwWZX7Ohq" rel="noreferrer" target="_blank">
+                  Spotify
+                </a>
+<button class="px-2 py-1.5 rounded bg-surface-container-high hover:bg-surface-container-highest text-secondary text-label-sm font-label-sm uppercase font-mono" title="Inspect Stems" type="button">
+                  Stems
+                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Track 2 -->
+<div class="group flex flex-col rounded-lg bg-surface-container overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-primary-container/20 transition-all duration-300">
+<div class="relative aspect-square w-full overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cover artwork for track 'Neon Monsoon' by Reapecks. A futuristic monsoon rain storm falling onto high-tech glass skyscrapers with violet and cyan lightning arcs, festival rave atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAipx1NRFkJBzlA20UpZfbd3xY_cAsgg3nDONorNp24HMek6Ew74zMNZI61UJ00InqOnT1jPXdNmTxGYb2R7ejym4XowATlEWEz9b0L84vhJON3vJGCdSWl-2jr5064MOuuG2Wdi1M0IkSv8Jc224thgmIGYdFae2v5Q0rtbdFp0BXijTTsjHN31ogeVrG3GMhvTGvo90lsVc5NLRuPiQS65oqzhCR5LXaPmdbOViM"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 rounded bg-surface-container-lowest/80 text-primary font-label-sm text-label-sm font-mono uppercase">
+              FESTIVAL BANGER
+            </div>
+<button aria-label="Play Neon Monsoon" class="absolute bottom-3 right-3 w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center opacity-90 group-hover:opacity-100 group-hover:scale-110 transition-all shadow-md" type="button">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between text-outline font-label-sm text-label-sm font-mono mb-1">
+<span>128 BPM // F min</span>
+<span class="text-tertiary">840K Plays</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold truncate group-hover:text-secondary transition-colors">
+                Neon Monsoon
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+                Reapecks (Ultra Anthem)
+              </p>
+</div>
+<div class="pt-space-xs flex flex-col gap-2">
+<div class="text-[11px] font-mono text-outline-variant flex items-center justify-between">
+<span>Native Synth Serum</span>
+<span>Ozone AI Limiter</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<a class="flex-1 py-1.5 px-2 rounded bg-surface-container-high hover:bg-[#1DB954] hover:text-black text-on-surface-variant text-center font-label-sm text-label-sm uppercase transition-all" href="https://open.spotify.com/artist/1cJDuxx4WeP2RvwWZX7Ohq" rel="noreferrer" target="_blank">
+                  Spotify
+                </a>
+<button class="px-2 py-1.5 rounded bg-surface-container-high hover:bg-surface-container-highest text-secondary text-label-sm font-label-sm uppercase font-mono" title="Inspect Stems" type="button">
+                  Stems
+                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Track 3 -->
+<div class="group flex flex-col rounded-lg bg-surface-container overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-primary-container/20 transition-all duration-300">
+<div class="relative aspect-square w-full overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cover artwork for track 'Karnatic Overdrive' by Reapecks. A glowing holographic cybernetic Veena instrument surrounded by dark techno soundwaves, deep purple space vacuum, emerald green neon audio frequencies." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiFdVT3gGNs1qAtvGde-zSosUA-2IGLesGdwuy-zzMGVY559LJMSAGPR627NjUPCyIfyD2a7xdwaIx_VP6oSRAbtWeVvGMuwnyriKXNveMYQXfHOvqxB_07NJEz8xvBncNrHVXGH4Tkxr-ti9gl2PHnPPv7BrAYO3XuAKAASjgEAyfyMQhIPZSmIIdewxbe6rSC7jo64rVCRBT_fp3NALGe29Mj2PVFcIOVpkLl2g"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 rounded bg-surface-container-lowest/80 text-tertiary font-label-sm text-label-sm font-mono uppercase">
+              DESI BASS
+            </div>
+<button aria-label="Play Karnatic Overdrive" class="absolute bottom-3 right-3 w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center opacity-90 group-hover:opacity-100 group-hover:scale-110 transition-all shadow-md" type="button">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between text-outline font-label-sm text-label-sm font-mono mb-1">
+<span>140 BPM // A min</span>
+<span class="text-tertiary">512K Plays</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold truncate group-hover:text-secondary transition-colors">
+                Karnatic Overdrive
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+                Reapecks ft. Subramaniam Strings
+              </p>
+</div>
+<div class="pt-space-xs flex flex-col gap-2">
+<div class="text-[11px] font-mono text-outline-variant flex items-center justify-between">
+<span>FL Studio Patcher</span>
+<span>Stem DSP Rack</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<a class="flex-1 py-1.5 px-2 rounded bg-surface-container-high hover:bg-[#1DB954] hover:text-black text-on-surface-variant text-center font-label-sm text-label-sm uppercase transition-all" href="https://open.spotify.com/artist/1cJDuxx4WeP2RvwWZX7Ohq" rel="noreferrer" target="_blank">
+                  Spotify
+                </a>
+<button class="px-2 py-1.5 rounded bg-surface-container-high hover:bg-surface-container-highest text-secondary text-label-sm font-label-sm uppercase font-mono" title="Inspect Stems" type="button">
+                  Stems
+                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Track 4 -->
+<div class="group flex flex-col rounded-lg bg-surface-container overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-primary-container/20 transition-all duration-300">
+<div class="relative aspect-square w-full overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cover artwork for track 'Chai &amp; Bass (VIP Flip)' by Reapecks. A glowing neon tea stall in old Delhi transformed into a futuristic synthesizer control deck, warm amber and icy blue contrast." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCh3rW3fOhSYL1VrACeRhRmMABesFZRP3Zyla8524zzeNltCpTSzX1xVXpHgaIiKFRhOAoRH_sLFYjQLB9sd_piZv-MmuNzuloJ91xZvBI8kwfDMZPe2duzDZbqScnyqGkYdDH1-glw9XM3ZF8NvlzMr4vgS2-L5yEbHLAwT33r5HISnBD-ai_ClNXpJBrIUDM_ik6B41SCmxUyufUcC1bEJ8WN2KsrcQd2eNif4_Q"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 rounded bg-surface-container-lowest/80 text-secondary font-label-sm text-label-sm font-mono uppercase">
+              REMIX / BOOTLEG
+            </div>
+<button aria-label="Play Chai &amp; Bass" class="absolute bottom-3 right-3 w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center opacity-90 group-hover:opacity-100 group-hover:scale-110 transition-all shadow-md" type="button">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between text-outline font-label-sm text-label-sm font-mono mb-1">
+<span>174 BPM // G min</span>
+<span class="text-tertiary">1.2M Plays</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold truncate group-hover:text-secondary transition-colors">
+                Chai &amp; Bass (VIP Flip)
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+                Reapecks Drum &amp; Bass Bootleg
+              </p>
+</div>
+<div class="pt-space-xs flex flex-col gap-2">
+<div class="text-[11px] font-mono text-outline-variant flex items-center justify-between">
+<span>FL Slicex Chopper</span>
+<span>AI Phase Alignment</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<a class="flex-1 py-1.5 px-2 rounded bg-surface-container-high hover:bg-[#1DB954] hover:text-black text-on-surface-variant text-center font-label-sm text-label-sm uppercase transition-all" href="https://open.spotify.com/artist/1cJDuxx4WeP2RvwWZX7Ohq" rel="noreferrer" target="_blank">
+                  Spotify
+                </a>
+<button class="px-2 py-1.5 rounded bg-surface-container-high hover:bg-surface-container-highest text-secondary text-label-sm font-label-sm uppercase font-mono" title="Inspect Stems" type="button">
+                  Stems
+                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Track 5 -->
+<div class="group flex flex-col rounded-lg bg-surface-container overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-primary-container/20 transition-all duration-300">
+<div class="relative aspect-square w-full overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cover artwork for track 'Cyber Dholak' by Reapecks. A traditional Indian dholak drum constructed from chrome alloy and fiber optics emitting purple shockwaves on a dark arena stage." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9vNDhL2e2WnfkR9wQOfR5OcbgfrfViSKTgZrdC4zCk9N-1NLmurvjKh6J8QBT6fFJ_gp14JgUG8fJO1AvE9PqpWrZ1JHwOkTK2-0t5wsob5wr95SaYhx6mk6Fowr68g9CH7DjjybCM7dCMVZaeyGLEH84PpWO627ja2gW2_wNPvjizgpWTch7nU9TadLq2qAo3K73ohbG48wVdpkqt8kQGo-6iB7E69fW4du0sFs"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 rounded bg-surface-container-lowest/80 text-tertiary font-label-sm text-label-sm font-mono uppercase">
+              DESI BASS
+            </div>
+<button aria-label="Play Cyber Dholak" class="absolute bottom-3 right-3 w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center opacity-90 group-hover:opacity-100 group-hover:scale-110 transition-all shadow-md" type="button">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between text-outline font-label-sm text-label-sm font-mono mb-1">
+<span>132 BPM // E min</span>
+<span class="text-tertiary">420K Plays</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold truncate group-hover:text-secondary transition-colors">
+                Cyber Dholak 2099
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+                Reapecks x SickFlip
+              </p>
+</div>
+<div class="pt-space-xs flex flex-col gap-2">
+<div class="text-[11px] font-mono text-outline-variant flex items-center justify-between">
+<span>FL Studio Gross Beat</span>
+<span>AI Sub Enhancer</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<a class="flex-1 py-1.5 px-2 rounded bg-surface-container-high hover:bg-[#1DB954] hover:text-black text-on-surface-variant text-center font-label-sm text-label-sm uppercase transition-all" href="https://open.spotify.com/artist/1cJDuxx4WeP2RvwWZX7Ohq" rel="noreferrer" target="_blank">
+                  Spotify
+                </a>
+<button class="px-2 py-1.5 rounded bg-surface-container-high hover:bg-surface-container-highest text-secondary text-label-sm font-label-sm uppercase font-mono" title="Inspect Stems" type="button">
+                  Stems
+                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Track 6 -->
+<div class="group flex flex-col rounded-lg bg-surface-container overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-primary-container/20 transition-all duration-300">
+<div class="relative aspect-square w-full overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cover artwork for track 'Rave Eclipse' by Reapecks. A massive festival mainstage with laser grids piercing an eclipsed black sun, thousands of hands in the air, glowing ultraviolet aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDe88RDdX9l9sfpVh3GYo2AYnHi4mkST42BlSRuQVv-fj42U0rjo_xY8gmYpizPjdILJPEIh7_OzYqYMHQjbtIC4E5RU4IBB207pzDfAn3UZtyR0PKFiobxvrxohYb_XGL7ozLuPI7Aj6_EeFbUvmlc_NW85MAbUn30vyuzsCpkRR4ajypQkHuKMRhwGILn9vAw63imxBtQIqEKxD51HxbpvZc84ZWJcGLZNxeCCmc"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 rounded bg-surface-container-lowest/80 text-primary font-label-sm text-label-sm font-mono uppercase">
+              FESTIVAL BANGER
+            </div>
+<button aria-label="Play Rave Eclipse" class="absolute bottom-3 right-3 w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center opacity-90 group-hover:opacity-100 group-hover:scale-110 transition-all shadow-md" type="button">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between text-outline font-label-sm text-label-sm font-mono mb-1">
+<span>135 BPM // B min</span>
+<span class="text-tertiary">910K Plays</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold truncate group-hover:text-secondary transition-colors">
+                Rave Eclipse
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+                Reapecks &amp; KSHMR (Demo Club Cut)
+              </p>
+</div>
+<div class="pt-space-xs flex flex-col gap-2">
+<div class="text-[11px] font-mono text-outline-variant flex items-center justify-between">
+<span>Analog Bus Saturation</span>
+<span>AI Mid-Side EQ</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<a class="flex-1 py-1.5 px-2 rounded bg-surface-container-high hover:bg-[#1DB954] hover:text-black text-on-surface-variant text-center font-label-sm text-label-sm uppercase transition-all" href="https://open.spotify.com/artist/1cJDuxx4WeP2RvwWZX7Ohq" rel="noreferrer" target="_blank">
+                  Spotify
+                </a>
+<button class="px-2 py-1.5 rounded bg-surface-container-high hover:bg-surface-container-highest text-secondary text-label-sm font-label-sm uppercase font-mono" title="Inspect Stems" type="button">
+                  Stems
+                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Track 7 -->
+<div class="group flex flex-col rounded-lg bg-surface-container overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-primary-container/20 transition-all duration-300">
+<div class="relative aspect-square w-full overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cover artwork for track 'Moksha Protocol' by Reapecks. A hyper-futuristic Buddha silhouette dissolving into neon green data packets and geometric fractals in deep void." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQ-uT0iDidzTE9prYbB3_0oRgp_ETYCtc3gnDVHwjGxLC6hSwVSaUnnmV1bMt34UtRvZaUrOOjmJAZNTwFDKAvESy5pTw1RYi8uoR6OJAR9M9z4W4AspvYJOprLN4HuoddJPQQZhoIza-ynvtfdeOZSQd4RTrJ0eo5_KleziHeT5InLMndYzgY1Bg1gDcLBzLBaGDrCzLRXpE7w-LIjK2RmaW5D5xafvWlX61GCQk"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 rounded bg-surface-container-lowest/80 text-secondary font-label-sm text-label-sm font-mono uppercase">
+              MIDTEMPO BASS
+            </div>
+<button aria-label="Play Moksha Protocol" class="absolute bottom-3 right-3 w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center opacity-90 group-hover:opacity-100 group-hover:scale-110 transition-all shadow-md" type="button">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between text-outline font-label-sm text-label-sm font-mono mb-1">
+<span>105 BPM // C#m</span>
+<span class="text-tertiary">290K Plays</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold truncate group-hover:text-secondary transition-colors">
+                Moksha Protocol
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+                Reapecks Original Media Score
+              </p>
+</div>
+<div class="pt-space-xs flex flex-col gap-2">
+<div class="text-[11px] font-mono text-outline-variant flex items-center justify-between">
+<span>FL Sytrus FM Engine</span>
+<span>Neural Transient Stems</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<a class="flex-1 py-1.5 px-2 rounded bg-surface-container-high hover:bg-[#1DB954] hover:text-black text-on-surface-variant text-center font-label-sm text-label-sm uppercase transition-all" href="https://open.spotify.com/artist/1cJDuxx4WeP2RvwWZX7Ohq" rel="noreferrer" target="_blank">
+                  Spotify
+                </a>
+<button class="px-2 py-1.5 rounded bg-surface-container-high hover:bg-surface-container-highest text-secondary text-label-sm font-label-sm uppercase font-mono" title="Inspect Stems" type="button">
+                  Stems
+                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Track 8 -->
+<div class="group flex flex-col rounded-lg bg-surface-container overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-primary-container/20 transition-all duration-300">
+<div class="relative aspect-square w-full overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cover artwork for track 'Punjab Hardstyle 3000' by Reapecks. A cybernetic turban wearing warrior silhouette against extreme orange and violet laser arrays, high BPM festival visual." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJq3Bc2y0NMRC1wZJoB0bhOk1b2aOsYmR8v7bn5BDoOx7qt8AngFGS-pvqmwNPOb3yVCOgu5EptXOPVbcHTyPnNZSZgPd7uTZdHVYjfjjCfvJ7SHDrr1pcVtQluT6JjGL4o6Nt30M574kd6fe4J7eo7kzQ_7rG_OEA__Vh_QcwRxGNloQwkHzBBfySL52R4l7tw8OM-tTfT4gMLFRuqCwtOijSMRl3-kLu_wuVr3o"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 rounded bg-surface-container-lowest/80 text-error font-label-sm text-label-sm font-mono uppercase">
+              HARD DANCE
+            </div>
+<button aria-label="Play Punjab Hardstyle 3000" class="absolute bottom-3 right-3 w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center opacity-90 group-hover:opacity-100 group-hover:scale-110 transition-all shadow-md" type="button">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between text-outline font-label-sm text-label-sm font-mono mb-1">
+<span>160 BPM // G min</span>
+<span class="text-tertiary">670K Plays</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold truncate group-hover:text-secondary transition-colors">
+                Punjab Hardstyle 3000
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+                Reapecks (Defqon.1 Bootleg)
+              </p>
+</div>
+<div class="pt-space-xs flex flex-col gap-2">
+<div class="text-[11px] font-mono text-outline-variant flex items-center justify-between">
+<span>Distorted Tumbi Leads</span>
+<span>FL Studio Distructor</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<a class="flex-1 py-1.5 px-2 rounded bg-surface-container-high hover:bg-[#1DB954] hover:text-black text-on-surface-variant text-center font-label-sm text-label-sm uppercase transition-all" href="https://open.spotify.com/artist/1cJDuxx4WeP2RvwWZX7Ohq" rel="noreferrer" target="_blank">
+                  Spotify
+                </a>
+<button class="px-2 py-1.5 rounded bg-surface-container-high hover:bg-surface-container-highest text-secondary text-label-sm font-label-sm uppercase font-mono" title="Inspect Stems" type="button">
+                  Stems
+                </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Beat & Stem Vault Section for DJs & Remixers -->
+<section class="w-full px-gutter py-space-xl bg-surface-container-lowest" id="stem-vault">
+<div class="max-w-[1440px] mx-auto w-full flex flex-col gap-space-lg">
+<!-- Vault Header -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md">
+<div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[24px]">developer_board</span>
+<span class="font-label-sm text-label-sm text-secondary font-mono uppercase tracking-widest">OPEN ARCHITECTURE PRODUCER SUITE</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-extrabold uppercase mt-1">
+            BEAT &amp; STEM VAULT
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mt-1">
+            Direct access for headline DJs, official remixers, and electronic creators. High-resolution multi-track stems separated with state-of-the-art AI demuxing, vocal acapellas, and native FL Studio project templates (.FLP).
+          </p>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="p-space-sm rounded bg-surface-container-high text-right">
+<div class="font-label-sm text-label-sm text-tertiary font-mono">REMIX LICENSE</div>
+<div class="font-body-sm text-body-sm text-on-surface font-bold">100% Royalty Cleared for DJ Sets</div>
+</div>
+</div>
+</div>
+<!-- Vault Racks Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Vault Card 1: Multi-track STEMS -->
+<div class="rounded-xl bg-surface-container p-space-md flex flex-col justify-between gap-space-md hover:bg-surface-container-high transition-colors">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded bg-primary-container text-on-primary-container font-label-sm text-label-sm font-mono uppercase">STEM PACK // 01</span>
+<span class="font-label-sm text-label-sm text-outline font-mono">680 MB</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold uppercase">
+              Tandav Protocol // Stems
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Dry &amp; Wet Drum Stems (Dholak, Tabla, 808s), Synth Leads, Shehnai AI Harmonies, Sub Bass, and Full Master Limiter Bypass.
+            </p>
+<div class="flex flex-wrap gap-1 font-label-sm text-label-sm text-outline-variant font-mono">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-lowest">8 Multi-tracks</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-lowest">24-bit 48kHz WAV</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-lowest">142 BPM</span>
+</div>
+</div>
+<button class="w-full py-2.5 px-space-md rounded bg-surface-container-highest hover:bg-primary-container hover:text-on-primary-container text-on-surface font-label-sm text-label-sm uppercase font-mono tracking-wider transition-all flex items-center justify-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px]">cloud_download</span>
+            Download Stem ZIP
+          </button>
+</div>
+<!-- Vault Card 2: FL Studio Template -->
+<div class="rounded-xl bg-surface-container p-space-md flex flex-col justify-between gap-space-md hover:bg-surface-container-high transition-colors">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-mono uppercase">FL PROJECT // TEMPLATE</span>
+<span class="font-label-sm text-label-sm text-outline font-mono">1.1 GB</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold uppercase">
+              Festival Lead FLP Rig
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Reapecks official festival drop routing template. Includes sidechain routing, Patcher mid-side spatializers, and custom Indian percussion sampler setups.
+            </p>
+<div class="flex flex-wrap gap-1 font-label-sm text-label-sm text-outline-variant font-mono">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-lowest">FL Studio 21.2+</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-lowest">Patcher DSP Presets</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-lowest">Stock + Serum</span>
+</div>
+</div>
+<button class="w-full py-2.5 px-space-md rounded bg-surface-container-highest hover:bg-secondary-container hover:text-on-secondary-container text-on-surface font-label-sm text-label-sm uppercase font-mono tracking-wider transition-all flex items-center justify-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px]">terminal</span>
+            Download FLP Project
+          </button>
+</div>
+<!-- Vault Card 3: Acapellas & Chants -->
+<div class="rounded-xl bg-surface-container p-space-md flex flex-col justify-between gap-space-md hover:bg-surface-container-high transition-colors">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm font-mono uppercase">VOCAL SUITE</span>
+<span class="font-label-sm text-label-sm text-outline font-mono">420 MB</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold uppercase">
+              Vedic &amp; Desi Vocal Chants
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Raw studio recordings processed through AI pitch alignment and Formant Shifters. Clean 100% dry and heavy stereo spatial versions.
+            </p>
+<div class="flex flex-wrap gap-1 font-label-sm text-label-sm text-outline-variant font-mono">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-lowest">34 WAV Loops</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-lowest">Root Key Tagged</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-lowest">Royalty Free</span>
+</div>
+</div>
+<button class="w-full py-2.5 px-space-md rounded bg-surface-container-highest hover:bg-tertiary hover:text-on-tertiary text-on-surface font-label-sm text-label-sm uppercase font-mono tracking-wider transition-all flex items-center justify-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px]">record_voice_over</span>
+            Download Vocal Pack
+          </button>
+</div>
+</div>
+<!-- Sync Licensing Prompt Banner -->
+<div class="rounded-lg bg-surface-container-high p-space-md flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<span class="material-symbols-outlined text-primary text-[28px]">movie_filter</span>
+<div>
+<div class="font-headline-sm text-body-md font-bold text-on-surface">Need Custom Master Clearance for Commercials, Films, or Games?</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">24-hour turnaround on cue edits, stem splitting, and international broadcast sync rights.</div>
+</div>
+</div>
+<a class="px-space-lg py-2.5 rounded bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label-sm text-label-sm uppercase tracking-wider font-mono transition-all shrink-0" data-path="sync-licensing-and-booking" href="#">
+          Request Sync Clearance
+        </a>
+</div>
+</div>
+</section>
+</div>
+<script>
+  (function() {
+    const filterButtons = document.querySelectorAll('.disco-filter-btn');
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => {
+          b.classList.remove('bg-primary-container', 'text-on-primary-container', 'shadow-md', 'shadow-primary-container/20');
+          b.classList.add('bg-surface-container', 'text-on-surface-variant');
+        });
+        btn.classList.remove('bg-surface-container', 'text-on-surface-variant');
+        btn.classList.add('bg-primary-container', 'text-on-primary-container', 'shadow-md', 'shadow-primary-container/20');
+      });
+    });
+  })();
+</script></main><aside class="fixed bottom-0 left-0 w-full z-40 bg-surface-container-lowest/90 backdrop-blur-2xl shadow-[0_-8px_32px_rgba(0,0,0,0.8)]"><div class="h-24 w-full px-gutter flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-md min-w-[240px] max-w-[320px] shrink-0"><div class="relative w-12 h-12 rounded bg-surface-container-high overflow-hidden shrink-0 flex items-center justify-center"><span class="material-symbols-outlined text-secondary animate-pulse">album</span><div class="absolute inset-0 bg-primary/10"></div></div><div class="overflow-hidden"><div class="flex items-center gap-space-xs"><span class="font-label-sm text-label-sm text-tertiary uppercase">Live Stream Master</span><span class="w-1 h-1 rounded-full bg-tertiary"></span><span class="font-label-sm text-label-sm text-on-surface-variant">FL Studio 21 + AI Rig</span></div><div class="font-headline-sm text-body-md font-bold truncate text-on-surface">Neon Monsoon</div><div class="font-label-sm text-label-sm truncate text-on-surface-variant">Reapecks (FL Studio / AI Mastered)</div></div></div><div class="flex-1 max-w-2xl flex flex-col items-center justify-center gap-1"><div class="flex items-center gap-space-md"><button aria-label="Previous Cue" class="text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">skip_previous</span></button><button aria-label="Rewind 10 Seconds" class="text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">replay_10</span></button><button aria-label="Play or Pause Master Track" class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center hover:bg-secondary-container hover:text-on-secondary-container transition-all shadow-[0_0_16px_rgba(0,238,252,0.4)]" type="button"><span class="material-symbols-outlined text-[24px]">play_arrow</span></button><button aria-label="Forward 10 Seconds" class="text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">forward_10</span></button><button aria-label="Next Cue" class="text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">skip_next</span></button></div><div class="w-full flex items-center gap-space-sm"><span class="font-label-sm text-label-sm text-on-surface-variant font-mono">01:42</span><div class="relative flex-1 h-6 flex items-center gap-0.5 cursor-pointer group"><div class="h-2 w-1 rounded-sm bg-secondary"></div><div class="h-4 w-1 rounded-sm bg-secondary"></div><div class="h-5 w-1 rounded-sm bg-secondary"></div><div class="h-3 w-1 rounded-sm bg-secondary"></div><div class="h-6 w-1 rounded-sm bg-secondary"></div><div class="h-4 w-1 rounded-sm bg-secondary"></div><div class="h-2 w-1 rounded-sm bg-secondary"></div><div class="h-5 w-1 rounded-sm bg-secondary"></div><div class="h-3 w-1 rounded-sm bg-secondary"></div><div class="h-5 w-1 rounded-sm bg-primary"></div><div class="h-6 w-1 rounded-sm bg-primary"></div><div class="h-4 w-1 rounded-sm bg-primary"></div><div class="h-2 w-1 rounded-sm bg-surface-variant"></div><div class="h-3 w-1 rounded-sm bg-surface-variant"></div><div class="h-5 w-1 rounded-sm bg-surface-variant"></div><div class="h-4 w-1 rounded-sm bg-surface-variant"></div><div class="h-2 w-1 rounded-sm bg-surface-variant"></div><div class="h-6 w-1 rounded-sm bg-surface-variant"></div><div class="h-3 w-1 rounded-sm bg-surface-variant"></div><div class="h-1 w-1 rounded-sm bg-surface-variant"></div><div class="h-4 w-1 rounded-sm bg-surface-variant"></div><div class="h-5 w-1 rounded-sm bg-surface-variant"></div><div class="h-3 w-1 rounded-sm bg-surface-variant"></div><div class="h-2 w-1 rounded-sm bg-surface-variant"></div><div class="h-5 w-1 rounded-sm bg-surface-variant"></div><div class="h-4 w-1 rounded-sm bg-surface-variant"></div><div class="h-2 w-1 rounded-sm bg-surface-variant"></div><div class="h-3 w-1 rounded-sm bg-surface-variant"></div><div class="h-6 w-1 rounded-sm bg-surface-variant"></div><div class="h-2 w-1 rounded-sm bg-surface-variant"></div></div><span class="font-label-sm text-label-sm text-on-surface-variant font-mono">03:48</span></div></div><div class="hidden md:flex items-center gap-space-md shrink-0 justify-end"><a class="flex items-center gap-1.5 px-space-sm py-1 rounded bg-surface-container-high text-on-surface-variant hover:text-secondary text-label-sm font-label-sm transition-colors" data-path="podcast-dont-tell-anyone" href="#"><span class="material-symbols-outlined text-[16px]">podcasts</span>Podcasts</a><a class="flex items-center gap-1.5 px-space-sm py-1 rounded bg-surface-container-high text-on-surface-variant hover:text-[#1DB954] text-label-sm font-label-sm transition-colors" href="https://open.spotify.com" rel="noreferrer" target="_blank"><span class="material-symbols-outlined text-[16px]">open_in_new</span>Spotify</a><div class="flex items-center gap-1 text-on-surface-variant"><span class="material-symbols-outlined text-[18px]">volume_up</span><div class="w-16 h-1 rounded-full bg-surface-variant overflow-hidden"><div class="w-3/4 h-full bg-tertiary"></div></div></div></div></div></aside><footer class="w-full bg-surface-container-lowest py-space-xl text-on-surface-variant"><div class="w-full px-gutter grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-xl pb-space-lg"><div class="space-y-space-md"><div class="flex items-center gap-space-sm"><span class="font-headline-md text-headline-md text-on-surface tracking-tight uppercase font-bold">Reapecks</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Architecting high-octane electronic anthems, cinematic media scores, and AI-accelerated audio synthesis pipelines for world-class games, cinema, and festival stages.</p><div class="flex items-center gap-space-xs pt-space-xs"><a aria-label="Spotify" class="p-2 rounded bg-surface-container-low text-on-surface-variant hover:text-tertiary hover:bg-surface-container-high transition-all" href="https://spotify.com" rel="noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">audio_file</span></a><a aria-label="YouTube" class="p-2 rounded bg-surface-container-low text-on-surface-variant hover:text-error hover:bg-surface-container-high transition-all" href="https://youtube.com" rel="noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">video_library</span></a><a aria-label="Podcast Episodes" class="p-2 rounded bg-surface-container-low text-on-surface-variant hover:text-secondary hover:bg-surface-container-high transition-all" data-path="podcast-dont-tell-anyone" href="#"><span class="material-symbols-outlined text-[18px]">mic</span></a></div></div><div class="space-y-space-sm"><div class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider">Sync &amp; Media Licensing</div><ul class="space-y-space-xs font-body-sm text-body-sm"><li><span class="text-tertiary font-label-sm">DIRECT:</span> sync@reapecks.com</li><li><span class="text-primary font-label-sm">REP:</span> Los Angeles / Mumbai Operations</li><li><span class="text-secondary font-label-sm">TURNAROUND:</span> 24h STEM Delivery / Custom Stems</li><li><a class="text-secondary hover:underline inline-flex items-center gap-1 pt-1" data-path="sync-licensing-and-booking" href="#">Request Reel Access <span class="material-symbols-outlined text-[14px]">arrow_forward</span></a></li></ul></div><div class="space-y-space-sm"><div class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider">FL Studio &amp; AI Stems</div><p class="font-body-sm text-body-sm text-on-surface-variant">Subscribe for exclusive patch libraries, Neural DSP rack presets, royalty-free Indian folk/EDM stems, and masterclass breakdowns.</p><div class="flex items-center gap-space-xs"><input class="w-full px-space-sm py-2 rounded bg-surface-container-high text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-secondary" placeholder="producer@domain.com" type="email"/><button class="px-space-md py-2 rounded bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase hover:bg-primary hover:text-on-primary transition-colors shrink-0" type="button">Join</button></div></div><div class="space-y-space-sm"><div class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider">Official Platforms</div><ul class="space-y-space-xs font-body-sm text-body-sm"><li><a class="hover:text-primary transition-colors" data-path="music-and-discography" href="#">Spotify Artist Profile &amp; Playlists</a></li><li><a class="hover:text-secondary transition-colors" data-path="ai-and-studio-tech" href="#">YouTube FL Studio Breakdown Lab</a></li><li><a class="hover:text-tertiary transition-colors" data-path="podcast-dont-tell-anyone" href="#">Don't Tell Anyone Podcast HQ</a></li><li><a class="hover:text-on-surface transition-colors" data-path="live-and-tour" href="#">Bandsintown &amp; Tour Dates</a></li></ul></div></div><div class="w-full px-gutter pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md"><p class="font-label-sm text-label-sm text-outline">© 2024 Reapecks Audio Labs. All Master Rights, FL Presets &amp; Sync Scores Reserved.</p><div class="flex items-center gap-space-lg font-label-sm text-label-sm text-outline"><a class="hover:text-on-surface transition-colors" href="#">Licensing Terms</a><a class="hover:text-on-surface transition-colors" href="#">Stem Agreement</a><a class="hover:text-on-surface transition-colors" href="#">Privacy Policy</a></div></div></footer></body></html>

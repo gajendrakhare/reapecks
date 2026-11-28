@@ -1,0 +1,9 @@
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo
+.env*.local
+.env
+deploy/
+# original phone photo — the site uses the copy in public/brand/
+WhatsApp Image*

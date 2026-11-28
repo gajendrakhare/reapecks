@@ -1,0 +1,510 @@
+{
+  "fetchedAt": "2026-11-27T07:04:22.851Z",
+  "links": {
+    "spotifyArtist": "https://open.spotify.com/artist/1cJDuxx4WeP2RvwWZX7Ohq",
+    "spotifyEpisode": "https://open.spotify.com/episode/0UnRChrHsLwiHxdsdSQgzv",
+    "youtube": "https://www.youtube.com/@donttellanyonemusicpodcast",
+    "instagram": "https://www.instagram.com/therealreapecks"
+  },
+  "spotify": {
+    "name": "Reapecks",
+    "url": "https://open.spotify.com/artist/1cJDuxx4WeP2RvwWZX7Ohq",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb1e16f8c008ffecf37e5b53fb",
+    "monthlyListeners": "27.2K",
+    "topTracks": [
+      {
+        "id": "6zywO5NNm69ibAnBLS9UtW",
+        "title": "No Crown",
+        "artists": [
+          "Reapecks",
+          "Coffeeshop",
+          "Tommy Rage"
+        ],
+        "durationMs": 144000,
+        "explicit": false,
+        "previewUrl": "https://p.scdn.co/mp3-preview/21104756c2191cbca8de0d9e09c5004b1b204c11",
+        "url": "https://open.spotify.com/track/6zywO5NNm69ibAnBLS9UtW",
+        "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2731e03d9407b6dc7bcd695066e",
+        "release": "2023-10-20"
+      },
+      {
+        "id": "1K0ew4TwAdiN6vTim2Dja5",
+        "title": "KING",
+        "artists": [
+          "Reapecks",
+          "Spritzur",
+          "Justtjokay"
+        ],
+        "durationMs": 186181,
+        "explicit": true,
+        "previewUrl": "https://p.scdn.co/mp3-preview/f2a4377528589bfe2d2970cf02f151e9763d4090",
+        "url": "https://open.spotify.com/track/1K0ew4TwAdiN6vTim2Dja5",
+        "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273d8255100659f173c5373e483",
+        "release": "2022-03-04"
+      },
+      {
+        "id": "3pJMhgYikSKK5Pardp9Zjv",
+        "title": "Wicked Game",
+        "artists": [
+          "Reapecks",
+          "NAAZUK"
+        ],
+        "durationMs": 140800,
+        "explicit": false,
+        "previewUrl": "https://p.scdn.co/mp3-preview/bd907d2591746a362802fdab21f0f908210288ba",
+        "url": "https://open.spotify.com/track/3pJMhgYikSKK5Pardp9Zjv",
+        "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b27319f9837b673010228e2152fc",
+        "release": "2026-09-18"
+      },
+      {
+        "id": "0XZ5LPZmvYiZVIqpm6fYQP",
+        "title": "From The East",
+        "artists": [
+          "Coffeeshop",
+          "Reapecks",
+          "Blvkstn"
+        ],
+        "durationMs": 127500,
+        "explicit": false,
+        "previewUrl": "https://p.scdn.co/mp3-preview/bbc096873533d3babc3f4b09c1d4500acd392a5e",
+        "url": "https://open.spotify.com/track/0XZ5LPZmvYiZVIqpm6fYQP",
+        "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273cd94b7bdf8ca838897604e6a",
+        "release": "2023-01-12"
+      },
+      {
+        "id": "3psmQLYNmqVpM4TX4j2KDo",
+        "title": "Say My Name",
+        "artists": [
+          "Reapecks",
+          "why.wave",
+          "Lapatin"
+        ],
+        "durationMs": 170000,
+        "explicit": false,
+        "previewUrl": "https://p.scdn.co/mp3-preview/8a5e5cb4ebf9363dea529e64fa26f015256cac04",
+        "url": "https://open.spotify.com/track/3psmQLYNmqVpM4TX4j2KDo",
+        "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2737271605671d183fa782032ac",
+        "release": "2026-06-12"
+      },
+      {
+        "id": "2GkkY5IQZ3Qq5Fq3phCv0e",
+        "title": "I'm Alive",
+        "artists": [
+          "Coffeeshop",
+          "Reapecks",
+          "Nanna Prip"
+        ],
+        "durationMs": 153711,
+        "explicit": false,
+        "previewUrl": "https://p.scdn.co/mp3-preview/adbe7afbeb2a874b13e249cc562cce9c6cd72490",
+        "url": "https://open.spotify.com/track/2GkkY5IQZ3Qq5Fq3phCv0e",
+        "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273b63052c2713a1348ba8bc4cc",
+        "release": "2025-07-11"
+      },
+      {
+        "id": "51YFyrFwXjm2XJS2H74r7N",
+        "title": "Young And Reckless",
+        "artists": [
+          "Reapecks",
+          "Tom Platts",
+          "Emily Esthela"
+        ],
+        "durationMs": 163278,
+        "explicit": false,
+        "previewUrl": "https://p.scdn.co/mp3-preview/66660b5e7a16d47ac41897cd8881a429ac6a6373",
+        "url": "https://open.spotify.com/track/51YFyrFwXjm2XJS2H74r7N",
+        "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2737835350d8d10662a2ff27371",
+        "release": "2025-09-12"
+      },
+      {
+        "id": "4zTXzHhBYs8aw7W8ikpc2v",
+        "title": "In My Head",
+        "artists": [
+          "Reapecks",
+          "NAAZUK"
+        ],
+        "durationMs": 144979,
+        "explicit": false,
+        "previewUrl": "https://p.scdn.co/mp3-preview/a7c7017f233adc055739d28eb65cd6723fb0a4dd",
+        "url": "https://open.spotify.com/track/4zTXzHhBYs8aw7W8ikpc2v",
+        "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2730d59f2a37a023aa93db2eb87",
+        "release": "2026-03-13"
+      },
+      {
+        "id": "7aV5jj6RZznckB9QY1Zvb7",
+        "title": "Better Than Great",
+        "artists": [
+          "Anup4m",
+          "Reapecks",
+          "N.E.B."
+        ],
+        "durationMs": 160958,
+        "explicit": false,
+        "previewUrl": "https://p.scdn.co/mp3-preview/ca069e105e52e487c8cdaae72d5504f7e19931e6",
+        "url": "https://open.spotify.com/track/7aV5jj6RZznckB9QY1Zvb7",
+        "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273cb2f8602267e79f96f9ad218",
+        "release": "2024-07-12"
+      },
+      {
+        "id": "0OVawSFBayD2yFfVbtCHdO",
+        "title": "Aim",
+        "artists": [
+          "Anup4m",
+          "Reapecks",
+          "Freedom Stratton"
+        ],
+        "durationMs": 133459,
+        "explicit": false,
+        "previewUrl": "https://p.scdn.co/mp3-preview/c286558d26a5b48028a1a11a52c29eb74d5377d0",
+        "url": "https://open.spotify.com/track/0OVawSFBayD2yFfVbtCHdO",
+        "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273e1b946869e2313b1dfad71d1",
+        "release": "2024-02-16"
+      }
+    ]
+  },
+  "podcastSpotify": {
+    "showName": "Don't Tell Anyone (DTA) Podcast",
+    "showUrl": "https://open.spotify.com/show/5JW43UUIEbIWyP0CS108mQ",
+    "cover": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a4de4b659655b0ccf71b74ae3",
+    "firstEpisode": {
+      "id": "0UnRChrHsLwiHxdsdSQgzv",
+      "title": "Don't Tell Anyone Episode 1 (BTWRKS)",
+      "url": "https://open.spotify.com/episode/0UnRChrHsLwiHxdsdSQgzv",
+      "release": "2024-10-12",
+      "durationMs": 1553252,
+      "clipUrl": "https://podz-content.spotifycdn.com/audio/clips/1wbkU5yov2ziRZaa2Iazu7/clip_604179_664179.mp3"
+    },
+    "latestEpisode": {
+      "id": "4F1qks8Se5BmjKyiuOoqwh",
+      "title": "Don't Tell Anyone Episode 16 (Ookay)",
+      "url": "https://open.spotify.com/episode/4F1qks8Se5BmjKyiuOoqwh",
+      "release": "2026-09-26",
+      "durationMs": 7861138,
+      "clipUrl": "https://p.scdn.co/mp3-preview/53670ee40298ca6a78a60aa962106317a8db26d7.mp3"
+    }
+  },
+  "youtube": {
+    "name": "Don't Tell Anyone Podcast",
+    "url": "https://www.youtube.com/@donttellanyonemusicpodcast",
+    "channelId": "UCh8rY9JAeYcovFJQ92XfT6g",
+    "description": "\"Don't Tell Anyone\" uncovers the hidden secrets of the music industry that modern producers need to know to succeed. learn the untold truths that no one talks about- just remember, Don't Tell Anyone\n\nInspired by them:\n#nucleya \n#edmmusic \n#aerochord \n#zaeden \n#ritvizmusic \n#btwrks\n#electronicmusic \n#edmpodcast \n#interview \n#electronicdancemusic \n",
+    "subscribers": "103 subscribers",
+    "videoCount": "31 videos",
+    "avatar": "https://yt3.googleusercontent.com/GZGAs4J7pOsyJQP_gz118SaFBGvLuVKPxLwYAsFRtTe-qO16XmcIyo_VMqRSc_bgxT1HgGa10Ng=s900-c-k-c0x00ffffff-no-rj",
+    "banner": "https://yt3.googleusercontent.com/xKVO2Gj1f6-9MOVmFgBckTfBTccnOIQaafdUicEGILa_g9BdbLjE70UVKfGOTSfBNl2kgwfOZw=w1060-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
+    "episodes": [
+      {
+        "id": "s8clGRPEQk8",
+        "title": "Don't Tell Anyone Episode 16 (Ookay)",
+        "duration": "2:11:02",
+        "views": "251 views",
+        "published": "2 months ago",
+        "viewCount": 251,
+        "date": "2026-09-26",
+        "guest": "Ookay",
+        "number": 16,
+        "thumbnail": "https://i.ytimg.com/vi/s8clGRPEQk8/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=s8clGRPEQk8"
+      },
+      {
+        "id": "dKNsQ7g4seY",
+        "title": "Don't Tell Anyone Episode 15 (Control Room)",
+        "duration": "54:45",
+        "views": "227 views",
+        "published": "5 months ago",
+        "viewCount": 227,
+        "date": "2026-06-15",
+        "guest": "Control Room",
+        "number": 15,
+        "thumbnail": "https://i.ytimg.com/vi/dKNsQ7g4seY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=dKNsQ7g4seY"
+      },
+      {
+        "id": "fWr07IYrRv4",
+        "title": "Don't Tell Anyone Episode 14 (Anikdote)",
+        "duration": "1:46:10",
+        "views": "258 views",
+        "published": "6 months ago",
+        "viewCount": 258,
+        "date": "2026-05-03",
+        "guest": "Anikdote",
+        "number": 14,
+        "thumbnail": "https://i.ytimg.com/vi/fWr07IYrRv4/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=fWr07IYrRv4"
+      },
+      {
+        "id": "xNZkycGVE6g",
+        "title": "Don't Tell Anyone Episode 13 (Winter Kid)",
+        "duration": "1:09:48",
+        "views": "137 views",
+        "published": "10 months ago",
+        "viewCount": 137,
+        "date": "2026-01-26",
+        "guest": "Winter Kid",
+        "number": 13,
+        "thumbnail": "https://i.ytimg.com/vi/xNZkycGVE6g/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=xNZkycGVE6g"
+      },
+      {
+        "id": "1V7Aoc8LVeY",
+        "title": "Don't Tell Anyone Episode 12 (Robbie Rosen)",
+        "duration": "32:01",
+        "views": "152 views",
+        "published": "1 year ago",
+        "viewCount": 152,
+        "date": "2025-10-25",
+        "guest": "Robbie Rosen",
+        "number": 12,
+        "thumbnail": "https://i.ytimg.com/vi/1V7Aoc8LVeY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=1V7Aoc8LVeY"
+      },
+      {
+        "id": "bXNCyaNfpDo",
+        "title": "Don't Tell Anyone Episode 11 (PRIYANX)",
+        "duration": "49:09",
+        "views": "245 views",
+        "published": "1 year ago",
+        "viewCount": 245,
+        "date": "2025-08-30",
+        "guest": "PRIYANX",
+        "number": 11,
+        "thumbnail": "https://i.ytimg.com/vi/bXNCyaNfpDo/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=bXNCyaNfpDo"
+      },
+      {
+        "id": "4bM1ILPTLTI",
+        "title": "Don't Tell Anyone Episode 10 (Foxela)",
+        "duration": "43:56",
+        "views": "207 views",
+        "published": "1 year ago",
+        "viewCount": 207,
+        "guest": "Foxela",
+        "number": 10,
+        "thumbnail": "https://i.ytimg.com/vi/4bM1ILPTLTI/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=4bM1ILPTLTI"
+      },
+      {
+        "id": "J1ncjyXiTQU",
+        "title": "Don't Tell Anyone Episode 9 (WCKiD)",
+        "duration": "1:12:01",
+        "views": "166 views",
+        "published": "1 year ago",
+        "viewCount": 166,
+        "guest": "WCKiD",
+        "number": 9,
+        "thumbnail": "https://i.ytimg.com/vi/J1ncjyXiTQU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=J1ncjyXiTQU"
+      },
+      {
+        "id": "OA01jTOdp6g",
+        "title": "Don't Tell Anyone Episode 8 (Hysaze)",
+        "duration": "48:38",
+        "views": "129 views",
+        "published": "1 year ago",
+        "viewCount": 129,
+        "guest": "Hysaze",
+        "number": 8,
+        "thumbnail": "https://i.ytimg.com/vi/OA01jTOdp6g/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=OA01jTOdp6g"
+      },
+      {
+        "id": "stUg6wrp0r0",
+        "title": "Don't Tell Anyone Episode 6 (Coffeeshop)",
+        "duration": "46:16",
+        "views": "34 views",
+        "published": "1 year ago",
+        "viewCount": 34,
+        "guest": "Coffeeshop",
+        "number": 6,
+        "thumbnail": "https://i.ytimg.com/vi/stUg6wrp0r0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=stUg6wrp0r0"
+      },
+      {
+        "id": "_Go3I4qx6sM",
+        "title": "Don't Tell Anyone Episode 7 (Someone Else)",
+        "duration": "1:08:21",
+        "views": "946 views",
+        "published": "1 year ago",
+        "viewCount": 946,
+        "guest": "Someone Else",
+        "number": 7,
+        "thumbnail": "https://i.ytimg.com/vi/_Go3I4qx6sM/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=_Go3I4qx6sM"
+      },
+      {
+        "id": "zweDorP3eWc",
+        "title": "Don't Tell Anyone Episode 5 (SouMix)",
+        "duration": "23:48",
+        "views": "29 views",
+        "published": "1 year ago",
+        "viewCount": 29,
+        "guest": "SouMix",
+        "number": 5,
+        "thumbnail": "https://i.ytimg.com/vi/zweDorP3eWc/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=zweDorP3eWc"
+      },
+      {
+        "id": "jzHFHXgZfVo",
+        "title": "Don't Tell Anyone Episode 4 (Nippandab)",
+        "duration": "23:58",
+        "views": "115 views",
+        "published": "1 year ago",
+        "viewCount": 115,
+        "guest": "Nippandab",
+        "number": 4,
+        "thumbnail": "https://i.ytimg.com/vi/jzHFHXgZfVo/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=jzHFHXgZfVo"
+      },
+      {
+        "id": "Mq-s7KTPKqs",
+        "title": "Don't Tell Anyone Episode 3 (RVPTR)",
+        "duration": "44:41",
+        "views": "167 views",
+        "published": "2 years ago",
+        "viewCount": 167,
+        "guest": "RVPTR",
+        "number": 3,
+        "thumbnail": "https://i.ytimg.com/vi/Mq-s7KTPKqs/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=Mq-s7KTPKqs"
+      },
+      {
+        "id": "Bd_LJv_ADQA",
+        "title": "How the legendary track Surface was born",
+        "duration": "1:18",
+        "views": "27 views",
+        "published": "2 years ago",
+        "viewCount": 27,
+        "guest": null,
+        "number": null,
+        "thumbnail": "https://i.ytimg.com/vi/Bd_LJv_ADQA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=Bd_LJv_ADQA"
+      },
+      {
+        "id": "c_QHNrXtk4A",
+        "title": "Aero chord explains how to get more creative with your productions",
+        "duration": "0:43",
+        "views": "143 views",
+        "published": "2 years ago",
+        "viewCount": 143,
+        "guest": null,
+        "number": null,
+        "thumbnail": "https://i.ytimg.com/vi/c_QHNrXtk4A/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=c_QHNrXtk4A"
+      },
+      {
+        "id": "yQB34ePdcH8",
+        "title": "Don't Tell Anyone Episode 2 (Aero Chord)",
+        "duration": "37:22",
+        "views": "486 views",
+        "published": "2 years ago",
+        "viewCount": 486,
+        "guest": "Aero Chord",
+        "number": 2,
+        "thumbnail": "https://i.ytimg.com/vi/yQB34ePdcH8/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=yQB34ePdcH8"
+      },
+      {
+        "id": "OY7EW8-8igo",
+        "title": "Here's a few tunes BTWRKS wants you to hear! ;)",
+        "duration": "0:42",
+        "views": "56 views",
+        "published": "2 years ago",
+        "viewCount": 56,
+        "guest": null,
+        "number": null,
+        "thumbnail": "https://i.ytimg.com/vi/OY7EW8-8igo/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=OY7EW8-8igo"
+      },
+      {
+        "id": "40wf4X2v02k",
+        "title": "Don't Tell Anyone Episode 1 (BTWRKS)",
+        "duration": "25:54",
+        "views": "382 views",
+        "published": "2 years ago",
+        "viewCount": 382,
+        "guest": "BTWRKS",
+        "number": 1,
+        "thumbnail": "https://i.ytimg.com/vi/40wf4X2v02k/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=40wf4X2v02k"
+      }
+    ],
+    "shorts": [
+      {
+        "id": "HbSAiSC-dhE",
+        "title": "Dancing is not the only way to promote yourself bro! 🥀 you can do a lot more! #ookay #musicproducer",
+        "date": "2026-10-04",
+        "views": 775,
+        "url": "https://www.youtube.com/shorts/HbSAiSC-dhE",
+        "thumbnail": "https://i.ytimg.com/vi/HbSAiSC-dhE/hqdefault.jpg"
+      },
+      {
+        "id": "4yxy6UAJU_U",
+        "title": "You don't need another plugin, you need another identity 👀💀",
+        "date": "2026-10-01",
+        "views": 1606,
+        "url": "https://www.youtube.com/shorts/4yxy6UAJU_U",
+        "thumbnail": "https://i.ytimg.com/vi/4yxy6UAJU_U/hqdefault.jpg"
+      },
+      {
+        "id": "RgstAafUYdE",
+        "title": "Your music isn’t the only reason you’re being ignored. Ookay explains why 👀",
+        "date": "2026-09-26",
+        "views": 3593,
+        "url": "https://www.youtube.com/shorts/RgstAafUYdE",
+        "thumbnail": "https://i.ytimg.com/vi/RgstAafUYdE/hqdefault.jpg"
+      },
+      {
+        "id": "zZFHK3-cd80",
+        "title": "You gotta pay attention bro!",
+        "date": "2026-06-15",
+        "views": 112,
+        "url": "https://www.youtube.com/shorts/zZFHK3-cd80",
+        "thumbnail": "https://i.ytimg.com/vi/zZFHK3-cd80/hqdefault.jpg"
+      },
+      {
+        "id": "SkdtG55NOgM",
+        "title": "This is why most producers stay unknown 💀",
+        "date": "2026-05-13",
+        "views": 157,
+        "url": "https://www.youtube.com/shorts/SkdtG55NOgM",
+        "thumbnail": "https://i.ytimg.com/vi/SkdtG55NOgM/hqdefault.jpg"
+      },
+      {
+        "id": "6DYZa7Q_KHQ",
+        "title": "💥 War didn’t stop them.🎧 Comfort stopped you. Do we still think creativity needs perfect conditions?",
+        "date": "2026-01-26",
+        "views": 682,
+        "url": "https://www.youtube.com/shorts/6DYZa7Q_KHQ",
+        "thumbnail": "https://i.ytimg.com/vi/6DYZa7Q_KHQ/hqdefault.jpg"
+      },
+      {
+        "id": "nm_A3Ce08gM",
+        "title": "Keep writing the same songs 🎹💤 Congrats, your music career is officially DEAD 💀🎵🔥",
+        "date": "2025-10-25",
+        "views": 198,
+        "url": "https://www.youtube.com/shorts/nm_A3Ce08gM",
+        "thumbnail": "https://i.ytimg.com/vi/nm_A3Ce08gM/hqdefault.jpg"
+      },
+      {
+        "id": "qoyIErFenxU",
+        "title": "Everyone’s your friend until you start winning. Watch your back. 😈 #FakeSupport #realrecognizereal",
+        "date": "2025-08-30",
+        "views": 459,
+        "url": "https://www.youtube.com/shorts/qoyIErFenxU",
+        "thumbnail": "https://i.ytimg.com/vi/qoyIErFenxU/hqdefault.jpg"
+      },
+      {
+        "id": "09hkr0vOeoc",
+        "title": "Yeah bro, just add more reverb — that’ll fix your trash melody 🙄",
+        "date": "2025-08-14",
+        "views": 1487,
+        "url": "https://www.youtube.com/shorts/09hkr0vOeoc",
+        "thumbnail": "https://i.ytimg.com/vi/09hkr0vOeoc/hqdefault.jpg"
+      }
+    ]
+  },
+  "instagram": {
+    "url": "https://www.instagram.com/therealreapecks",
+    "handle": "therealreapecks"
+  }
+}

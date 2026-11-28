@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-secondary-container":"#00686f","surface-container-low":"#1b1b22","error":"#ffb4ab","on-secondary-fixed":"#002022","on-tertiary-fixed":"#002113","on-error":"#690005","primary":"#dcb8ff","surface-variant":"#34343c","on-secondary-fixed-variant":"#004f54","on-surface-variant":"#cfc2d7","error-container":"#93000a","primary-container":"#8a2be2","surface-dim":"#13131a","tertiary-fixed-dim":"#4edea3","on-primary-fixed":"#2c0051","on-primary-container":"#eed9ff","on-tertiary":"#003824","on-tertiary-container":"#6dfabc","surface-container-lowest":"#0e0e15","on-tertiary-fixed-variant":"#005236","primary-fixed":"#efdbff","surface":"#13131a","primary-fixed-dim":"#dcb8ff","outline-variant":"#4c4354","secondary-container":"#00eefc","tertiary-container":"#00724e","secondary-fixed-dim":"#00dbe9","background":"#13131a","surface-tint":"#dcb8ff","on-error-container":"#ffdad6","inverse-on-surface":"#303038","secondary-fixed":"#7df4ff","on-primary":"#480081","inverse-primary":"#8422dc","on-surface":"#e4e1ec","tertiary":"#4edea3","surface-bright":"#393841","inverse-surface":"#e4e1ec","on-primary-fixed-variant":"#6700b5","surface-container":"#1f1f26","on-secondary":"#00363a","surface-container-high":"#2a2931","outline":"#988ca0","secondary":"#d3fbff","surface-container-highest":"#34343c","on-background":"#e4e1ec","tertiary-fixed":"#6ffbbe"},borderRadius:{DEFAULT:"0.125rem",lg:"0.25rem",xl:"0.5rem",full:"0.75rem"},spacing:{gutter:"1.5rem","space-xs":"0.25rem","margin-mobile":"1.25rem","space-md":"1rem","gutter-mobile":"1rem","space-sm":"0.5rem",margin:"3rem","space-xl":"2.5rem","space-lg":"1.5rem"},fontFamily:{"body-sm":["Space Grotesk"],"headline-sm":["Syne"],"body-lg":["Space Grotesk"],"body-md":["Space Grotesk"],"label-lg":["Space Mono"],"label-sm":["Space Mono"],"headline-lg-mobile":["Syne"],"headline-xl-mobile":["Syne"],"headline-xl":["Syne"],"headline-md":["Syne"],"headline-lg":["Syne"],"label-md":["Space Mono"]},fontSize:{"body-sm":["13px",{lineHeight:"20px",letterSpacing:"0.01em",fontWeight:"400"}],"headline-sm":["20px",{lineHeight:"28px",letterSpacing:"0em",fontWeight:"600"}],"body-lg":["18px",{lineHeight:"28px",letterSpacing:"-0.01em",fontWeight:"400"}],"body-md":["15px",{lineHeight:"24px",letterSpacing:"0em",fontWeight:"400"}],"label-lg":["14px",{lineHeight:"20px",letterSpacing:"0.06em",fontWeight:"700"}],"label-sm":["10px",{lineHeight:"14px",letterSpacing:"0.12em",fontWeight:"400"}],"headline-lg-mobile":["28px",{lineHeight:"36px",letterSpacing:"-0.01em",fontWeight:"700"}],"headline-xl-mobile":["36px",{lineHeight:"44px",letterSpacing:"-0.02em",fontWeight:"800"}],"headline-xl":["56px",{lineHeight:"64px",letterSpacing:"-0.03em",fontWeight:"800"}],"headline-md":["28px",{lineHeight:"36px",letterSpacing:"-0.01em",fontWeight:"700"}],"headline-lg":["40px",{lineHeight:"48px",letterSpacing:"-0.02em",fontWeight:"700"}],"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.08em",fontWeight:"400"}]}}}};</script></head><body class="bg-background font-body-md text-on-surface antialiased selection:bg-primary selection:text-on-primary"><header class="fixed top-0 left-0 w-full z-50 bg-surface/85 backdrop-blur-2xl shadow-[0_4px_30px_rgba(0,0,0,0.5)]"><div class="h-20 w-full px-gutter flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><img alt="Reapecks Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCjs9Pe6tiEVJ5sLVtNgBjTp0j0xbjMRbFIdvSopQV5UpfqWoiRgxUJqORvXJ6Tx9eAla6fIoeqQj77bBuhpLJx9PohoyJ6TB1SO8Uo2Wia2I2Hc86_fRiuCwWNY4Yt8dLT4lNIPk2osRhjDSDgChOa9hKHNL5PAGw9QNbmkQGic2zi9CyEcdahq8LYtl0Zvvnpx4b-FGDNJsyyH_esUbRceuSTatzn9hly2JC-2Cjg"/><span class="hidden lg:inline-block font-headline-sm text-headline-sm uppercase tracking-wider text-primary font-bold">Reapecks</span><span class="hidden xl:inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-surface-container-highest font-label-sm text-label-sm text-tertiary"><span class="w-1.5 h-1.5 rounded-full bg-tertiary animate-pulse"></span>STUDIO DSP v4.2</span></div><nav class="hidden 2xl:flex items-center gap-space-lg font-label-md text-label-md" data-active-classes="text-secondary bg-surface-container-high rounded px-space-sm py-1 font-label-md"><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="home" href="#">Home</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="music-and-discography" href="#">Music &amp; Discography</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="film-and-commercial-score" href="#">Film &amp; Commercial Score</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="ai-and-studio-tech" href="#">AI &amp; Studio Tech</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="podcast-dont-tell-anyone" href="#">Podcast: Don't Tell Anyone</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="live-and-tour" href="#">Live &amp; Tour</a><a aria-current="page" class="transition-colors text-secondary bg-surface-container-high rounded px-space-sm py-1 font-label-md" data-path="epk-and-booking" href="#">EPK / Booking</a></nav><div class="flex items-center gap-space-md shrink-0"><div class="flex items-center gap-space-xs"><a aria-label="Spotify Channel" class="w-9 h-9 rounded flex items-center justify-center bg-surface-container-low text-on-surface-variant hover:text-[#1DB954] hover:bg-surface-container-high transition-all" href="https://spotify.com" rel="noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">graphic_eq</span></a><a aria-label="YouTube Channel" class="w-9 h-9 rounded flex items-center justify-center bg-surface-container-low text-on-surface-variant hover:text-[#FF0000] hover:bg-surface-container-high transition-all" href="https://youtube.com" rel="noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">smart_display</span></a><a aria-label="Instagram Profile" class="w-9 h-9 rounded flex items-center justify-center bg-surface-container-low text-on-surface-variant hover:text-[#E4405F] hover:bg-surface-container-high transition-all" href="https://instagram.com" rel="noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">photo_camera</span></a></div><a class="hidden sm:inline-flex items-center gap-2 px-space-md py-2 rounded bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-wider hover:bg-primary hover:text-on-primary transition-all shadow-[0_0_20px_rgba(138,43,226,0.4)]" data-path="epk-and-booking" href="#"><span class="material-symbols-outlined text-[18px]">electric_bolt</span>Book Reapecks / Sync</a><div class="flex items-center pl-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-outline-variant/60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6inr_hR4XUbhutryy9UIBc71BRiEAH-x0vRoJ6zo2HRTpn2MNHT7Hl2Bpn5FwFmDEt5Cg5-HVfZ8rHTFvzkkDlPpLmJLB16G_-Vr2QkcDb9agbhWV8cRYMd8bIFZEZ4P_JuxA1xXuXM9r-T706KxbsayBt1HDRySEt0e-N_y4fxZ5EOsX2BILGFlWz6wi6id9VWmaVM1DVPi9-9tjrGTmLelxy2CAHtDAhLmHeXU"/></div></div></div></header><main class="w-full pt-20 pb-28 bg-background"><div class="flex flex-col w-full">
+<!-- SECTION 1: HERO & TELEMETRY CLUSTER -->
+<section class="relative w-full overflow-hidden bg-surface-container-lowest py-space-xl">
+<!-- Ambient Studio Light Bloom -->
+<div class="absolute -top-32 -left-20 w-96 h-96 rounded-full bg-primary-container/20 blur-[120px] pointer-events-none"></div>
+<div class="absolute top-1/2 -right-32 w-[30rem] h-[30rem] rounded-full bg-secondary-container/15 blur-[150px] pointer-events-none"></div>
+<div class="w-full max-w-[1440px] mx-auto px-gutter relative z-10">
+<!-- Status Protocol Bar -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pb-space-lg">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-surface-container-high/80 backdrop-blur-md">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-ping"></span>
+<span class="font-label-sm text-label-sm text-tertiary tracking-widest uppercase">OFFICIAL ELECTRONIC PRESS KIT // 2025-2026 WORLD TOUR &amp; FESTIVAL ROSTER</span>
+</div>
+<div class="flex items-center gap-space-md font-label-sm text-label-sm text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-secondary">verified</span> SYNC VERIFIED ID: #RPK-9092-B</span>
+<span class="hidden sm:inline text-outline">|</span>
+<span class="hidden sm:inline text-secondary-fixed">ROSTER STATUS: ACCEPTING Q3/Q4 OFFERS</span>
+</div>
+</div>
+<!-- Hero Pitch Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<div class="lg:col-span-8 space-y-space-md">
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight uppercase font-extrabold leading-[1.05]">
+            REAPECKS <span class="block text-transparent bg-clip-text bg-gradient-to-r from-primary via-secondary to-tertiary">THE HYBRID DESI-ELECTRONIC MAINSTAGE PHENOMENON</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl leading-relaxed">
+            Fusing 140–175 BPM high-octane bass music, live Indian folk polyrhythms (<span class="text-tertiary">Dhol</span>, <span class="text-secondary">Nagada</span>, <span class="text-primary">Shehnai</span>), and proprietary neural DSP synth architecture. Architected specifically for headline arena sound rigs and festival pyrotechnic synchronization.
+          </p>
+<!-- Quick Action Buttons -->
+<div class="flex flex-wrap items-center gap-space-sm pt-space-sm">
+<a class="inline-flex items-center gap-2 px-space-md py-3 rounded bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-wider hover:bg-primary hover:text-on-primary transition-all shadow-[0_0_24px_rgba(138,43,226,0.35)]" href="#assets">
+<span class="material-symbols-outlined text-[18px]">folder_zip</span>
+              Download Complete EPK (.ZIP / 450MB)
+            </a>
+<a class="inline-flex items-center gap-2 px-space-md py-3 rounded bg-surface-container-high text-on-surface hover:text-secondary hover:bg-surface-variant transition-all font-label-md text-label-md uppercase tracking-wider" href="#tech-rider">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+              Hospitality &amp; Tech Rider (.PDF)
+            </a>
+<a class="inline-flex items-center gap-2 px-space-md py-3 rounded bg-surface-container-high text-on-surface hover:text-tertiary hover:bg-surface-variant transition-all font-label-md text-label-md uppercase tracking-wider" href="#assets">
+<span class="material-symbols-outlined text-[18px]">photo_library</span>
+              High-Res Press Stills (4K/8K)
+            </a>
+<a class="inline-flex items-center gap-2 px-space-md py-3 rounded bg-secondary-container text-on-secondary-container hover:bg-secondary transition-all font-label-md text-label-md uppercase tracking-wider" href="#booking-inquiry">
+<span class="material-symbols-outlined text-[18px]">assignment_turned_in</span>
+              Submit Booking Offer
+            </a>
+</div>
+</div>
+<!-- Featured Still Card -->
+<div class="lg:col-span-4 relative group">
+<div class="relative rounded-lg overflow-hidden bg-surface-container shadow-2xl aspect-[4/5]">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Hyper-stylized high-contrast concert portrait of electronic producer Reapecks commanding a massive festival stage bathed in electric violet and cyan laser beams, holographic Punjabi typographic waveforms in the background, cinematic smoke, intense spotlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMMHcaZ2bSHu8nNtUf4HekIGUgpsmRQX0I-o_IEEY8LP9Kk15YtkMtQ5uelq-TkWH-I75tR2AdPnvBjykWr182lDRnibPbSem7IJkfb_TviYP6prkQC7wGYhmbGsP3s_HXqwG6U-xqT1ifMOfpi2TS6NM-aN2fS439AiXCL7jx-pp0okNgbYBp02uoAdBXBrmdqGY0vLLpWKVqkjaSH-oqmOWTe6lnt0HZvHLWfvM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 p-space-sm rounded bg-surface-container-high/90 backdrop-blur-md">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-tertiary uppercase block">Mainstage Soundcheck</span>
+<span class="font-headline-sm text-body-md text-on-surface font-bold">Sunburn Arena Master Live</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline px-2 py-0.5 rounded bg-surface-container-lowest">RAW 8K</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Promoter Real-Time Telemetry Bar -->
+<div class="mt-space-xl grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-space-sm bg-surface-container p-space-md rounded-xl shadow-lg">
+<div class="space-y-1 p-space-sm">
+<span class="font-label-sm text-label-sm text-outline block uppercase">Global DSP Streams</span>
+<span class="font-headline-md text-headline-md text-secondary font-bold tracking-tight">12.4M+</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">Across Spotify &amp; Apple</span>
+</div>
+<div class="space-y-1 p-space-sm">
+<span class="font-label-sm text-label-sm text-outline block uppercase">Peak Festival Footfall</span>
+<span class="font-headline-md text-headline-md text-primary font-bold tracking-tight">85,000+</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Mainstage Direct Draw</span>
+</div>
+<div class="space-y-1 p-space-sm">
+<span class="font-label-sm text-label-sm text-outline block uppercase">Sync &amp; Media Placements</span>
+<span class="font-headline-md text-headline-md text-tertiary font-bold tracking-tight">45+ Syncs</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Netflix, Gaming, OTT Trailers</span>
+</div>
+<div class="space-y-1 p-space-sm">
+<span class="font-label-sm text-label-sm text-outline block uppercase">Podcast Regular Base</span>
+<span class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">185K+</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Don't Tell Anyone HQ</span>
+</div>
+<div class="space-y-1 p-space-sm col-span-2 md:col-span-1">
+<span class="font-label-sm text-label-sm text-outline block uppercase">Stage Punctuality</span>
+<span class="font-headline-md text-headline-md text-tertiary-fixed font-bold tracking-tight">99.8%</span>
+<span class="font-body-sm text-body-sm text-tertiary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">bolt</span> Tour Manager Certified
+          </span>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: PROMOTER-READY BIOGRAPHIES -->
+<section class="w-full py-space-xl bg-surface">
+<div class="w-full max-w-[1440px] mx-auto px-gutter space-y-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest block">Approved Media Dossier</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface uppercase font-bold">Promoter-Ready Biographies</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">
+          Strictly authorized text blocks for festival print programs, social rollout announcements, mobile event apps, and VIP booklet features.
+        </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- 50-Word Quick Bio -->
+<div class="lg:col-span-5 flex flex-col justify-between bg-surface-container-low p-space-lg rounded-xl shadow-md">
+<div class="space-y-space-md">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded bg-surface-container-high font-label-sm text-label-sm text-secondary uppercase">
+                50-Word Quick Program Bio
+              </span>
+<span class="font-label-sm text-label-sm text-outline">Mobile Apps / Guides</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed italic" id="bio-50">
+              "Reapecks is the pioneering force behind the new wave of Desi Bass and Hybrid Electronic mainstage sound. Fusing thunderous 140–175 BPM sound design with live traditional Indian acoustic instrumentation and neural DSP synths, Reapecks commands festival crowds with an electrifying, high-velocity audio-visual live performance."
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between">
+<button class="inline-flex items-center gap-2 px-space-md py-2 rounded bg-surface-container-high hover:bg-surface-variant text-on-surface hover:text-secondary font-label-md text-label-md uppercase tracking-wider transition-colors" onclick="navigator.clipboard.writeText(document.getElementById('bio-50').innerText.replace(/&quot;/g, '')); alert('50-Word Bio copied to clipboard!');" type="button">
+<span class="material-symbols-outlined text-[16px]">content_copy</span> Copy 50-Word Bio
+            </button>
+<span class="font-label-sm text-label-sm text-outline">48 Words</span>
+</div>
+</div>
+<!-- 250-Word Master Bio -->
+<div class="lg:col-span-7 flex flex-col justify-between bg-surface-container p-space-lg rounded-xl shadow-md">
+<div class="space-y-space-md">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase font-bold">
+                250-Word Official Press Biography
+              </span>
+<span class="font-label-sm text-label-sm text-outline">Magazines / Longform Media</span>
+</div>
+<div class="font-body-md text-body-md text-on-surface-variant space-y-space-sm leading-relaxed" id="bio-250">
+<p>
+                Standing at the epicenter of international electronic culture and South Asian rhythmic traditions, Reapecks has established himself as an indisputable trailblazer of the hybrid bass movement. Known for his technical mastery within FL Studio and modern neural audio synthesis, Reapecks transforms traditional folk polyrhythms—specifically live acoustic Dhol, Nagada, and Shehnai—into ferocious, 140–175 BPM mainstage club weapons that ignite arenas globally.
+              </p>
+<p>
+                From headline appearances at Sunburn Festival and Vh1 Supersonic to viral crossover hits that have accrued over 12 million global streams, his studio dexterity has earned him sync placements on premier streaming platforms and gaming franchises. Beyond standard DJ sets, his groundbreaking "Hybrid Live Experience" integrates real-time MIDI hardware triggering, live acoustic percussionists, and custom timecode-synchronized generative visuals. Reapecks represents an uncompromising evolution of electronic music: culturally deep, technically flawless, and engineered for maximum mainstage pandemonium.
+              </p>
+</div>
+</div>
+<div class="pt-space-md flex items-center justify-between">
+<button class="inline-flex items-center gap-2 px-space-md py-2 rounded bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label-md text-label-md uppercase tracking-wider transition-all shadow-[0_0_16px_rgba(138,43,226,0.3)]" onclick="navigator.clipboard.writeText(document.getElementById('bio-250').innerText); alert('250-Word Press Bio copied to clipboard!');" type="button">
+<span class="material-symbols-outlined text-[16px]">content_copy</span> Copy 250-Word Bio
+            </button>
+<span class="font-label-sm text-label-sm text-outline">192 Words</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: LIVE PERFORMANCE FORMATS & PACKAGES -->
+<section class="w-full py-space-xl bg-surface-container-low">
+<div class="w-full max-w-[1440px] mx-auto px-gutter space-y-space-xl">
+<div class="space-y-space-xs text-center max-w-2xl mx-auto">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Scalable Staging Options</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface uppercase font-bold">Show Formats &amp; Technical Footprints</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Modular performance packages calibrated for arena mainstages, festival sundowners, and boutique audiovisual dome installations.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Package 1: Hybrid Live -->
+<div class="flex flex-col justify-between bg-surface-container p-space-lg rounded-xl shadow-xl relative overflow-hidden group">
+<div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-primary to-secondary"></div>
+<div class="space-y-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Format A // Headline</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-high text-tertiary">75–90 MIN</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface uppercase font-bold">The Hybrid Live Experience</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              The flagship mainstage show. Reapecks performs alongside a live acoustic Dhol &amp; ethnic percussionist, utilizing real-time MIDI hardware triggers, analog samplers, and SMPTE-locked visuals.
+            </p>
+<div class="space-y-space-xs pt-space-xs">
+<div class="p-space-sm rounded bg-surface-container-low space-y-1">
+<span class="font-label-sm text-label-sm text-secondary uppercase block">Stage Footprint</span>
+<span class="font-body-sm text-body-sm text-on-surface">6m × 3m riser clearance, dedicated percussion riser stage-right.</span>
+</div>
+<div class="p-space-sm rounded bg-surface-container-low space-y-1">
+<span class="font-label-sm text-label-sm text-tertiary uppercase block">Production Sync</span>
+<span class="font-body-sm text-body-sm text-on-surface">Full SMPTE timecode (Visuals, Cryo CO2, Pyro cues, Lasers).</span>
+</div>
+<div class="p-space-sm rounded bg-surface-container-low space-y-1">
+<span class="font-label-sm text-label-sm text-outline uppercase block">Ideal Placement</span>
+<span class="font-body-sm text-body-sm text-on-surface">Festival Headline, Arena Prime-time (21:30–23:00).</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md mt-space-md bg-surface-container-high/40 p-space-sm rounded flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">3 Touring Personnel (Artist + Percussionist + TM)</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">groups</span>
+</div>
+</div>
+<!-- Package 2: Festival DJ Set -->
+<div class="flex flex-col justify-between bg-surface-container p-space-lg rounded-xl shadow-xl relative overflow-hidden group">
+<div class="absolute top-0 left-0 right-0 h-1 bg-secondary"></div>
+<div class="space-y-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold tracking-wider">Format B // High Energy</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-high text-secondary">60–90 MIN</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface uppercase font-bold">Festival Club / Arena DJ Set</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              High-velocity festival master set spanning UK Bass, Drum &amp; Bass, Desi Trap, and proprietary unreleased VIP dubplates. Direct plug-and-play into standard CDJ-3000 rigs.
+            </p>
+<div class="space-y-space-xs pt-space-xs">
+<div class="p-space-sm rounded bg-surface-container-low space-y-1">
+<span class="font-label-sm text-label-sm text-secondary uppercase block">Stage Footprint</span>
+<span class="font-body-sm text-body-sm text-on-surface">Standard festival DJ table (minimum 2.5m × 1m).</span>
+</div>
+<div class="p-space-sm rounded bg-surface-container-low space-y-1">
+<span class="font-label-sm text-label-sm text-tertiary uppercase block">Production Sync</span>
+<span class="font-body-sm text-body-sm text-on-surface">Pro DJ LINK Ethernet visual routing, uncompressed live mic for crowd work.</span>
+</div>
+<div class="p-space-sm rounded bg-surface-container-low space-y-1">
+<span class="font-label-sm text-label-sm text-outline uppercase block">Ideal Placement</span>
+<span class="font-body-sm text-body-sm text-on-surface">Mainstage Direct Support, Sundowner, or Club Afterparty.</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md mt-space-md bg-surface-container-high/40 p-space-sm rounded flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">1 Touring Personnel (Artist)</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">person</span>
+</div>
+</div>
+<!-- Package 3: Neural Latent AV Show -->
+<div class="flex flex-col justify-between bg-surface-container p-space-lg rounded-xl shadow-xl relative overflow-hidden group">
+<div class="absolute top-0 left-0 right-0 h-1 bg-tertiary"></div>
+<div class="space-y-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-tertiary uppercase font-bold tracking-wider">Format C // Conceptual</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-high text-tertiary-fixed">60 MIN</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface uppercase font-bold">Audio-Visual 'Neural Latent' Show</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Exclusive technology-forward performance. Features generative real-time AI visual synthesis reading DSP audio stems live from FL Studio into TouchDesigner / Resolume.
+            </p>
+<div class="space-y-space-xs pt-space-xs">
+<div class="p-space-sm rounded bg-surface-container-low space-y-1">
+<span class="font-label-sm text-label-sm text-secondary uppercase block">Stage Footprint</span>
+<span class="font-body-sm text-body-sm text-on-surface">Custom transparent LED front-scrim + rear LED wall requirement.</span>
+</div>
+<div class="p-space-sm rounded bg-surface-container-low space-y-1">
+<span class="font-label-sm text-label-sm text-tertiary uppercase block">Production Sync</span>
+<span class="font-body-sm text-body-sm text-on-surface">Dedicated multi-channel OSC / MIDI routing to FOH visual console.</span>
+</div>
+<div class="p-space-sm rounded bg-surface-container-low space-y-1">
+<span class="font-label-sm text-label-sm text-outline uppercase block">Ideal Placement</span>
+<span class="font-body-sm text-body-sm text-on-surface">Specialty AV Stages, Sónar-style Tech Stages, Night Domes.</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md mt-space-md bg-surface-container-high/40 p-space-sm rounded flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">2 Touring Personnel (Artist + Visual Tech)</span>
+<span class="material-symbols-outlined text-tertiary text-[20px]">memory</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: FESTIVAL & TOUR HIGHLIGHTS + AFTERMOVIE -->
+<section class="w-full py-space-xl bg-surface">
+<div class="w-full max-w-[1440px] mx-auto px-gutter space-y-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+<div>
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-widest block">Mainstage Track Record</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface uppercase font-bold">Past Appearances &amp; Crowd Proof</h2>
+</div>
+<div class="font-label-md text-label-md text-on-surface-variant flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span> 100% CROWD SATISFACTION VERIFIED
+        </div>
+</div>
+<!-- Main Showcase: Sunburn Arena 2024 Video Module -->
+<div class="relative w-full rounded-xl overflow-hidden bg-surface-container-high shadow-2xl">
+<div class="grid grid-cols-1 lg:grid-cols-12">
+<div class="lg:col-span-8 relative aspect-video bg-surface-container-lowest">
+<img class="w-full h-full object-cover" data-alt="High quality wide angle stadium photograph of 30000 fans roaring with hands in the air during Reapecks headline performance at Sunburn Arena, monumental LED screen showing cybernetic Indian lotus geometry, flame cannons firing, vibrant purple and gold atmospheric lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkgv9kjlMLOCNEDNvdmJnkgYmCt6ckeg16FhNC2e2tCKKH41e2x28NShkv5cVF1CI9mul2MtMZrLZm4JYYXq9qxoC1JMX5tuN-jGZdxLXB2qzi4Dxy4SYg1oFA4Nipgh_M4_iyiID6T5xoz_8Dzby9K1Ke9ELqdJk9bJcFyQX4OEyYbt4UVKGb7f1Sm5Urv2FqdJdkR3KOgr6ZiASr81KjRhgNtmeKyUufhTaIRnQ"/>
+<div class="absolute inset-0 bg-surface-container-lowest/30 flex items-center justify-center group cursor-pointer">
+<div class="w-20 h-20 rounded-full bg-primary-container/90 backdrop-blur-md text-on-primary-container flex items-center justify-center group-hover:scale-110 group-hover:bg-primary transition-all shadow-[0_0_30px_rgba(138,43,226,0.6)]">
+<span class="material-symbols-outlined text-[36px]">play_arrow</span>
+</div>
+</div>
+<div class="absolute top-4 left-4 px-3 py-1 rounded bg-surface-container-lowest/80 backdrop-blur-md font-label-sm text-label-sm text-secondary uppercase">
+              Official Aftermovie // 4K 60FPS
+            </div>
+<div class="absolute bottom-4 left-4 right-4 flex items-center justify-between font-label-sm text-label-sm text-on-surface bg-surface-container-lowest/70 backdrop-blur-sm p-2 rounded">
+<span>SUNBURN ARENA MUMBAI STADIUM LIVE</span>
+<span class="text-tertiary">32,500 ATTENDEES (CAPACITY SOLD OUT)</span>
+</div>
+</div>
+<div class="lg:col-span-4 p-space-lg flex flex-col justify-between bg-surface-container space-y-space-md">
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase block">Featured Case Study</span>
+<h3 class="font-headline-md text-headline-md text-on-surface uppercase font-bold pt-1">Sunburn Arena 2024</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant pt-2 leading-relaxed">
+                Direct mainstage headline slot. Reapecks unveiled the 8-piece Live Dhol ensemble during the 160 BPM Drum &amp; Bass drop, creating the most talked-about viral festival clip of the season with 4.8M cross-platform views.
+              </p>
+</div>
+<div class="space-y-space-xs font-label-sm text-label-sm">
+<div class="flex items-center justify-between p-2 rounded bg-surface-container-low">
+<span class="text-on-surface-variant">CO-BILLED ARTISTS:</span>
+<span class="text-on-surface font-bold">KSHMR, Nucleya, Lost Stories</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded bg-surface-container-low">
+<span class="text-on-surface-variant">SLOT &amp; DURATION:</span>
+<span class="text-secondary font-bold">20:45 – 22:15 (90 MIN)</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded bg-surface-container-low">
+<span class="text-on-surface-variant">DECIBEL RATING:</span>
+<span class="text-tertiary font-bold">104 dB Leq A-Weighted</span>
+</div>
+</div>
+<button class="w-full py-2.5 rounded bg-surface-container-high hover:bg-surface-variant text-secondary font-label-md text-label-md uppercase tracking-wider flex items-center justify-center gap-2 transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">smart_display</span> Watch Full 12-Min Set Reel
+            </button>
+</div>
+</div>
+</div>
+<!-- Past Marquee Appearances Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Appearance 1 -->
+<div class="p-space-md rounded-xl bg-surface-container-low space-y-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold">Vh1 Supersonic Arena</span>
+<span class="font-label-sm text-label-sm text-outline">Pune, IN</span>
+</div>
+<p class="font-headline-sm text-body-lg text-on-surface font-bold">Red Bull Stage Co-Headliner</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Closed out the bass sanctuary to 18,000+ festival goers following a surprise b2b set.</p>
+<div class="flex items-center gap-2 pt-2 font-label-sm text-label-sm text-secondary">
+<span class="material-symbols-outlined text-[14px]">confirmation_number</span> 18,500 Attendees
+          </div>
+</div>
+<!-- Appearance 2 -->
+<div class="p-space-md rounded-xl bg-surface-container-low space-y-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold">Goa Beach Stage Main</span>
+<span class="font-label-sm text-label-sm text-outline">Goa, IN</span>
+</div>
+<p class="font-headline-sm text-body-lg text-on-surface font-bold">NYE Sundowner Countdown</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Midnight transition set paired with automated pyrotechnic barge off the Arabian sea.</p>
+<div class="flex items-center gap-2 pt-2 font-label-sm text-label-sm text-tertiary">
+<span class="material-symbols-outlined text-[14px]">schedule</span> Midnight Ball Drop Slot
+          </div>
+</div>
+<!-- Appearance 3 -->
+<div class="p-space-md rounded-xl bg-surface-container-low space-y-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-tertiary uppercase font-bold">Formula 1 Fan Fest</span>
+<span class="font-label-sm text-label-sm text-outline">Buddh Circuit, IN</span>
+</div>
+<p class="font-headline-sm text-body-lg text-on-surface font-bold">Post-Qualifying Headline</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Commissioned live sonic performance synchronizing engine telemetry with 170 BPM bass tracks.</p>
+<div class="flex items-center gap-2 pt-2 font-label-sm text-label-sm text-primary">
+<span class="material-symbols-outlined text-[14px]">speed</span> High-Octane Live Concept
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5: TECHNICAL RIDER & STAGE SPECS -->
+<section class="w-full py-space-xl bg-surface-container-lowest" id="tech-rider">
+<div class="w-full max-w-[1440px] mx-auto px-gutter space-y-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest block">Stage Production Rig</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface uppercase font-bold">Technical Rider Overview</h2>
+</div>
+<a class="inline-flex items-center gap-2 px-space-md py-2.5 rounded bg-surface-container-high hover:bg-surface-variant text-tertiary font-label-md text-label-md uppercase tracking-wider transition-colors" href="#assets">
+<span class="material-symbols-outlined text-[18px]">download</span> Download 14-Page Rider (.PDF)
+        </a>
+</div>
+<!-- Tech Specs Bento Rack -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Rack Unit 1: DJ & Mixer Core -->
+<div class="bg-surface-container p-space-md rounded-xl space-y-space-sm flex flex-col justify-between">
+<div class="space-y-space-xs">
+<div class="flex items-center justify-between pb-1">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold">Core Console</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">album</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface font-bold">CDJ &amp; Mixer Matrix</p>
+<ul class="space-y-1.5 font-body-sm text-body-sm text-on-surface-variant pt-2">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary mt-0.5">check_circle</span>
+<span><strong class="text-on-surface">4x</strong> Pioneer CDJ-3000s (v3.0+ Firmware linked via CAT6)</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary mt-0.5">check_circle</span>
+<span><strong class="text-on-surface">1x</strong> Pioneer DJM-A9 OR Pioneer DJM-V10 Mixer</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary mt-0.5">check_circle</span>
+<span><strong class="text-on-surface">1x</strong> Gigabit Switch for Pro DJ Link hub</span>
+</li>
+</ul>
+</div>
+<div class="p-2 rounded bg-surface-container-low font-label-sm text-label-sm text-outline">
+            Strictly NO CDJ-2000 Nexus 1 rigs.
+          </div>
+</div>
+<!-- Rack Unit 2: Live Acoustic & Mics -->
+<div class="bg-surface-container p-space-md rounded-xl space-y-space-sm flex flex-col justify-between">
+<div class="space-y-space-xs">
+<div class="flex items-center justify-between pb-1">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold">Acoustic Audio</span>
+<span class="material-symbols-outlined text-primary text-[20px]">mic</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface font-bold">Live Percussion &amp; Vox</p>
+<ul class="space-y-1.5 font-body-sm text-body-sm text-on-surface-variant pt-2">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary mt-0.5">check_circle</span>
+<span><strong class="text-on-surface">2x</strong> Shure Axient Digital Wireless Mics (Beta 58A capsules)</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary mt-0.5">check_circle</span>
+<span><strong class="text-on-surface">2x</strong> Sennheiser e904 / Shure Beta 98 clip mics for Dhol</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary mt-0.5">check_circle</span>
+<span><strong class="text-on-surface">2x</strong> Radial ProDI active stereo channels for MIDI hardware</span>
+</li>
+</ul>
+</div>
+<div class="p-2 rounded bg-surface-container-low font-label-sm text-label-sm text-outline">
+            Dedicated FOH monitor mix for percussion.
+          </div>
+</div>
+<!-- Rack Unit 3: Booth Monitoring -->
+<div class="bg-surface-container p-space-md rounded-xl space-y-space-sm flex flex-col justify-between">
+<div class="space-y-space-xs">
+<div class="flex items-center justify-between pb-1">
+<span class="font-label-sm text-label-sm text-tertiary uppercase font-bold">Monitoring</span>
+<span class="material-symbols-outlined text-tertiary text-[20px]">speaker</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface font-bold">High SPL Booth System</p>
+<ul class="space-y-1.5 font-body-sm text-body-sm text-on-surface-variant pt-2">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary mt-0.5">check_circle</span>
+<span><strong class="text-on-surface">L-Acoustics</strong> (2x Kara / A15 + 2x SB18) OR <strong>d&amp;b audiotechnik</strong></span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary mt-0.5">check_circle</span>
+<span>Minimum clean <strong class="text-on-surface">120 dB SPL</strong> at booth center without distortion</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary mt-0.5">check_circle</span>
+<span>Stereo booth attenuation knob within reach of artist</span>
+</li>
+</ul>
+</div>
+<div class="p-2 rounded bg-surface-container-low font-label-sm text-label-sm text-outline">
+            Zero latency DSP routing mandatory.
+          </div>
+</div>
+<!-- Rack Unit 4: Visuals & FX Sync -->
+<div class="bg-surface-container p-space-md rounded-xl space-y-space-sm flex flex-col justify-between">
+<div class="space-y-space-xs">
+<div class="flex items-center justify-between pb-1">
+<span class="font-label-sm text-label-sm text-secondary-fixed uppercase font-bold">Show Control</span>
+<span class="material-symbols-outlined text-secondary-fixed text-[20px]">flare</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface font-bold">Timecode &amp; Pyrotechnics</p>
+<ul class="space-y-1.5 font-body-sm text-body-sm text-on-surface-variant pt-2">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary mt-0.5">check_circle</span>
+<span><strong class="text-on-surface">1x XLR LTC SMPTE</strong> feed from stage to FOH Lighting &amp; Resolume</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary mt-0.5">check_circle</span>
+<span>Cryo CO2 Jets (Min 4x front stage cannons)</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary mt-0.5">check_circle</span>
+<span>Automated Confetti &amp; Stadium Flame cue triggers</span>
+</li>
+</ul>
+</div>
+<div class="p-2 rounded bg-surface-container-low font-label-sm text-label-sm text-outline">
+            Pre-programmed cue sheet provided 14 days prior.
+          </div>
+</div>
+</div>
+<!-- Quick Hospitality Highlights -->
+<div class="p-space-lg rounded-xl bg-surface-container-low flex flex-col lg:flex-row items-center justify-between gap-space-md">
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-outline uppercase block">Hospitality &amp; Travel Ground Rules</span>
+<p class="font-body-md text-body-md text-on-surface font-medium">
+            5-Star Hotel Accommodations (Marriott/Hilton/Taj/Hyatt), 1× Business Class + Economy Flights, Private Ground Transportation (SUV), Green Room fruit, electrolyte beverages, and raw honey.
+          </p>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<a class="px-space-md py-2 rounded bg-surface-container-high text-on-surface hover:text-secondary font-label-sm text-label-sm uppercase transition-colors" href="#assets">View Hospitality Details</a>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 6: PRESS QUOTES & INDUSTRY RECOGNITION -->
+<section class="w-full py-space-xl bg-surface">
+<div class="w-full max-w-[1440px] mx-auto px-gutter space-y-space-lg">
+<div class="space-y-space-xs">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest block">Critical Acclaim</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface uppercase font-bold">Press Quotes &amp; Endorsements</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Quote 1 -->
+<div class="bg-surface-container p-space-lg rounded-xl flex flex-col justify-between space-y-space-md shadow-md">
+<div class="space-y-space-sm">
+<span class="font-label-sm text-label-sm text-tertiary uppercase font-bold">Rolling Stone India</span>
+<p class="font-body-md text-body-md text-on-surface italic leading-relaxed">
+              "Reapecks doesn't just borrow Indian folk elements—he re-engineers them with terrifying surgical precision into pure festival adrenaline. One of the sharpest sonic innovators of the decade."
+            </p>
+</div>
+<span class="font-label-sm text-label-sm text-outline uppercase">Headline Editorial Feature</span>
+</div>
+<!-- Quote 2 -->
+<div class="bg-surface-container p-space-lg rounded-xl flex flex-col justify-between space-y-space-md shadow-md">
+<div class="space-y-space-sm">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold">Mixmag Asia</span>
+<p class="font-body-md text-body-md text-on-surface italic leading-relaxed">
+              "His live show shatters the tired USB-only paradigm. Witnessing 30,000 festival-goers roar to acoustic Dhol polyrhythms over a 170 BPM drumstep drop is nothing short of sublime."
+            </p>
+</div>
+<span class="font-label-sm text-label-sm text-outline uppercase">Festival Review &amp; Deep-Dive</span>
+</div>
+<!-- Quote 3 -->
+<div class="bg-surface-container p-space-lg rounded-xl flex flex-col justify-between space-y-space-md shadow-md">
+<div class="space-y-space-sm">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold">DJ Mag Top 100 Issue</span>
+<p class="font-body-md text-body-md text-on-surface italic leading-relaxed">
+              "With an obsessive grasp on modern synthesis and FL Studio architecture, Reapecks commands an undeniable signature sound that cuts through stadium sound systems like a scalpel."
+            </p>
+</div>
+<span class="font-label-sm text-label-sm text-outline uppercase">Artists To Watch Roster</span>
+</div>
+<!-- Quote 4 -->
+<div class="bg-surface-container p-space-lg rounded-xl flex flex-col justify-between space-y-space-md shadow-md">
+<div class="space-y-space-sm">
+<span class="font-label-sm text-label-sm text-secondary-fixed uppercase font-bold">Vice Culture</span>
+<p class="font-body-md text-body-md text-on-surface italic leading-relaxed">
+              "The bridge between South Asian heritage rhythmics and modern cyber-bass music has officially found its maestro. An unstoppable force on the global festival circuit."
+            </p>
+</div>
+<span class="font-label-sm text-label-sm text-outline uppercase">Global Electronic Profile</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 7: HIGH-RES ASSETS & LOGO REPOSITORY -->
+<section class="w-full py-space-xl bg-surface-container-low" id="assets">
+<div class="w-full max-w-[1440px] mx-auto px-gutter space-y-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest block">Authorized Marketing Collateral</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface uppercase font-bold">Press Stills &amp; Vector Identity Pack</h2>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary">All assets cleared for international billboard &amp; poster printing</span>
+</div>
+<!-- Photo Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Photo 1: Landscape Press Still -->
+<div class="group relative rounded-xl overflow-hidden bg-surface-container aspect-square shadow-lg">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Official high-resolution promo landscape portrait of Reapecks in dark studio gear illuminated by violet rim light and cyber cyan atmospheric smoke, holding an analog synthesizer patch cable, cinematic high detail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADfHTdGjaKHTMgo0LJU25PSEn9_WK2BR2oztTwBkflcn08Y8NZpmDkLuaSrSPNwzmutpB9ajHgkmckzTh9PKxkzPGNwoksAtsLzy31p-xvf5bbHkmKY8_DoAoTjH6Ls6ksaVbnXd4SYtUYc0oHzMgyjVICLMRb9sVV3RJjIDAzRL0MBhu_sT_qHx3g2SPLTJg-uclCRYHAp9M0bAzL2w-IID8njyZpsTQTqSg0Pm4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-transparent to-transparent opacity-80 group-hover:opacity-100 transition-opacity"></div>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface block font-bold">Studio Promo #01</span>
+<span class="font-label-sm text-label-sm text-secondary">8K Landscape (16:9)</span>
+</div>
+<button aria-label="Download Photo" class="w-8 h-8 rounded bg-surface-container-high hover:bg-secondary hover:text-on-secondary text-on-surface flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+</button>
+</div>
+</div>
+<!-- Photo 2: Stage Action Still -->
+<div class="group relative rounded-xl overflow-hidden bg-surface-container aspect-square shadow-lg">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Explosive concert stage photo of music artist Reapecks jumping at the climax of a bass drop, massive pyro sparks and confetti in air, stadium audience with cell phone flashlights lighting up the night" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2OuCNgEHM-4aLlBhAg9b2bcb9wrHeapv-3_i44XtI5s3h3uJGWoGl2uSjfvUSDF-EX2o2PCjTLIchsp_7Ou3epHj3kVL3CwhK24TGpPM1WPXZFyk51WocS9tVce_batcksiKrKlxSMbalLiYYjoPY6CXmkfKFZqg1i_Yf5S5sprcYJH4Sem9EvttbL3oi_1OahCAXIZ1Sv_2evE0ja6kXA-kajIIsXjmIwoRY-xM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-transparent to-transparent opacity-80 group-hover:opacity-100 transition-opacity"></div>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface block font-bold">Stage Action #02</span>
+<span class="font-label-sm text-label-sm text-primary">8K Action Flare (4:5)</span>
+</div>
+<button aria-label="Download Photo" class="w-8 h-8 rounded bg-surface-container-high hover:bg-primary hover:text-on-primary text-on-surface flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+</button>
+</div>
+</div>
+<!-- Photo 3: Editorial Portrait -->
+<div class="group relative rounded-xl overflow-hidden bg-surface-container aspect-square shadow-lg">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Editorial magazine portrait of Reapecks in a cyberpunk metallic jacket, sharp futuristic lighting, intense focused expression, deep slate and electric violet background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCe_zbQNjcSuOprtDnnnRd-yqcCX0rfZN6fPJoTt-j4ryCRi1nQ1bivxrc9gvlllq0TjjRD0v27tVlo4u4BZRWWsbKhaD2XBB82UCGk_lf7cF-uHO49ptTl4iE8y7i-DkWDDEjQ-BL77Aroum8KTltoP06x-EZDd6sFkvEbk_ujvv1JyRNOd2lhBqZfZ-O6oRZfe3pMs9TZsAE05PprX9RQQigWdwt1RRlE8OxhxH0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-transparent to-transparent opacity-80 group-hover:opacity-100 transition-opacity"></div>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface block font-bold">Magazine Cover #03</span>
+<span class="font-label-sm text-label-sm text-tertiary">4K Portrait (9:16)</span>
+</div>
+<button aria-label="Download Photo" class="w-8 h-8 rounded bg-surface-container-high hover:bg-tertiary hover:text-on-tertiary text-on-surface flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+</button>
+</div>
+</div>
+<!-- Photo 4: Silhouette Live Setup -->
+<div class="group relative rounded-xl overflow-hidden bg-surface-container aspect-square shadow-lg">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Artistic silhouette photo of Reapecks standing behind synthesizer gear with live Dhol drummer on riser, backlit by a massive cyan glowing circular LED portal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5dL6iPURMYwtP8C7RHK_3aOydDBcAQ6rz3SUXzcSWmwKWT11VnX8G9-QdHe3uIpSVkHuXAGFHv6nhvduq6faX3CjDHlo5Sd-EGFvC9Gjn3z481z6OMGL-CkKeBbES-vBJfPXkLY6W9bzxIYPK4X9cOna9jnLVAL--QI_fxDF6lIakJ17EeKD2of2H_Cw34ZwEWxpHodes5YWd8lc6ozcsLyEh0K4sXU0qFAMgbVE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-transparent to-transparent opacity-80 group-hover:opacity-100 transition-opacity"></div>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface block font-bold">Live Rig Silhouette #04</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed">4K Wide (16:9)</span>
+</div>
+<button aria-label="Download Photo" class="w-8 h-8 rounded bg-surface-container-high hover:bg-secondary-fixed hover:text-on-secondary-fixed text-on-surface flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Vector Identity Packs -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md pt-space-sm">
+<div class="p-space-md rounded-xl bg-surface-container flex items-center justify-between">
+<div class="space-y-1">
+<span class="font-headline-sm text-body-md text-on-surface font-bold uppercase tracking-wider">Vector Logo Pack (SVG)</span>
+<span class="font-label-sm text-label-sm text-outline block">Dark, Light &amp; Neon Violet Variants</span>
+</div>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-surface-container-high hover:bg-surface-variant text-secondary font-label-sm text-label-sm uppercase transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">file_download</span> SVG Pack
+          </button>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container flex items-center justify-between">
+<div class="space-y-1">
+<span class="font-headline-sm text-body-md text-on-surface font-bold uppercase tracking-wider">Raster Brand Assets (PNG)</span>
+<span class="font-label-sm text-label-sm text-outline block">Transparent High-DPI (8000px wide)</span>
+</div>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-surface-container-high hover:bg-surface-variant text-tertiary font-label-sm text-label-sm uppercase transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">file_download</span> PNG Bundle
+          </button>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container flex items-center justify-between">
+<div class="space-y-1">
+<span class="font-headline-sm text-body-md text-on-surface font-bold uppercase tracking-wider">Stage Visual Pack (.DXV3)</span>
+<span class="font-label-sm text-label-sm text-outline block">Resolume Arena Compatible Loops</span>
+</div>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-surface-container-high hover:bg-surface-variant text-primary font-label-sm text-label-sm uppercase transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">file_download</span> Loop Stems
+          </button>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 8: AGENT CONTACTS & DIRECT BOOKING FORM -->
+<section class="w-full py-space-xl bg-surface" id="booking-inquiry">
+<div class="w-full max-w-[1440px] mx-auto px-gutter space-y-space-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl">
+<!-- Direct Contacts Column -->
+<div class="lg:col-span-5 space-y-space-lg">
+<div class="space-y-space-xs">
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-widest block">Direct Agency Routing</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface uppercase font-bold">Booking Representation</h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Official agency representation and tour logistics coordination across international festival markets, India / APAC region, and sync licensing.
+            </p>
+</div>
+<div class="space-y-space-md">
+<!-- Rep 1: International Agent -->
+<div class="p-space-md rounded-xl bg-surface-container-low space-y-1 border-l-2 border-primary">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold block">International Booking Agent</span>
+<p class="font-headline-sm text-body-lg text-on-surface font-bold">Marcus Vance</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Global Touring &amp; Festival Syndication (Americas &amp; EMEA)</p>
+<div class="pt-2 font-label-sm text-label-sm text-secondary">
+<a class="hover:underline flex items-center gap-1.5" href="mailto:marcus.vance@agency-reapecks.com">
+<span class="material-symbols-outlined text-[16px]">mail</span> marcus.vance@agency-reapecks.com
+                </a>
+</div>
+</div>
+<!-- Rep 2: APAC Touring -->
+<div class="p-space-md rounded-xl bg-surface-container-low space-y-1 border-l-2 border-secondary">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold block">India &amp; APAC Touring Management</span>
+<p class="font-headline-sm text-body-lg text-on-surface font-bold">Arjun Mehta</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Mumbai &amp; New Delhi Regional Office</p>
+<div class="pt-2 font-label-sm text-label-sm text-secondary space-y-1">
+<a class="hover:underline flex items-center gap-1.5" href="mailto:apac.booking@reapecks.com">
+<span class="material-symbols-outlined text-[16px]">mail</span> apac.booking@reapecks.com
+                </a>
+<span class="flex items-center gap-1.5 text-outline">
+<span class="material-symbols-outlined text-[16px]">call</span> +91 (22) 8904-7291 (Direct Tour Line)
+                </span>
+</div>
+</div>
+<!-- Rep 3: Commercial Sync -->
+<div class="p-space-md rounded-xl bg-surface-container-low space-y-1 border-l-2 border-tertiary">
+<span class="font-label-sm text-label-sm text-tertiary uppercase font-bold block">Film Score &amp; Commercial Sync Licensing</span>
+<p class="font-headline-sm text-body-lg text-on-surface font-bold">Sync &amp; Master Rights Desk</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">OTT Series, Commercials, Video Games &amp; Spatial DSP</p>
+<div class="pt-2 font-label-sm text-label-sm text-tertiary">
+<a class="hover:underline flex items-center gap-1.5" href="mailto:sync@reapecks.com">
+<span class="material-symbols-outlined text-[16px]">verified</span> sync@reapecks.com (24h Turnaround)
+                </a>
+</div>
+</div>
+</div>
+</div>
+<!-- Promoter Request Form -->
+<div class="lg:col-span-7 bg-surface-container p-space-xl rounded-xl shadow-2xl relative">
+<div class="space-y-space-xs pb-space-md">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest block">Official Inquiry Dispatch</span>
+<h3 class="font-headline-md text-headline-md text-on-surface uppercase font-bold">Promoter Booking Offer</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Offers are reviewed directly by the agent and artist management within 12–24 business hours.
+            </p>
+</div>
+<form class="space-y-space-md" onsubmit="event.preventDefault(); alert('Booking Offer dispatched directly to Reapecks Touring Agency. Check your inbox for confirmation #RPK-OFFER-771.');">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase block">Promoter / Festival Organization</label>
+<input class="w-full px-space-md py-2.5 rounded bg-surface-container-lowest text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-secondary" placeholder="e.g. Sunburn Festival / Live Nation" required=""/>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase block">Contact Full Name &amp; Role</label>
+<input class="w-full px-space-md py-2.5 rounded bg-surface-container-lowest text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-secondary" placeholder="e.g. Sarah Jenkins (Talent Buyer)" required=""/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase block">Direct Official Email</label>
+<input class="w-full px-space-md py-2.5 rounded bg-surface-container-lowest text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-secondary" placeholder="talent@festival.com" required="" type="email"/>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase block">Event Date &amp; City / Venue</label>
+<input class="w-full px-space-md py-2.5 rounded bg-surface-container-lowest text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-secondary" placeholder="e.g. Nov 14, 2025 – Mumbai Stadium" required=""/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md">
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase block">Expected Capacity</label>
+<select class="w-full px-space-md py-2.5 rounded bg-surface-container-lowest text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-secondary">
+<option>&lt; 5,000 (Boutique / Club)</option>
+<option>5,000 – 15,000 (Arena Support)</option>
+<option selected="">15,000 – 35,000 (Festival Mainstage)</option>
+<option>35,000+ (Stadium Headline)</option>
+</select>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase block">Show Format</label>
+<select class="w-full px-space-md py-2.5 rounded bg-surface-container-lowest text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-secondary">
+<option selected="">Hybrid Live Experience (Live Dhol)</option>
+<option>Festival DJ Set (Club / Direct Support)</option>
+<option>AV Neural Latent Concept</option>
+</select>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase block">Offer / Currency (USD/INR/EUR)</label>
+<input class="w-full px-space-md py-2.5 rounded bg-surface-container-lowest text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-secondary" placeholder="e.g. $45,000 USD Net" required=""/>
+</div>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase block">Production Specs &amp; Additional Information</label>
+<textarea class="w-full px-space-md py-2.5 rounded bg-surface-container-lowest text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-secondary" placeholder="Stage dimensions, co-billed artists, pyrotechnic permits, lighting consoles, streaming rights requests..." rows="3"></textarea>
+</div>
+<div class="pt-space-xs flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-2 text-outline font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary">lock</span>
+                Encrypted Agent Transmission
+              </div>
+<button class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-space-xl py-3 rounded bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-wider hover:bg-primary hover:text-on-primary transition-all shadow-[0_0_24px_rgba(138,43,226,0.4)]" type="submit">
+<span class="material-symbols-outlined text-[18px]">send</span> Submit Official Booking Offer
+              </button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+</div></main><aside class="fixed bottom-0 left-0 w-full z-40 bg-surface-container-lowest/90 backdrop-blur-2xl shadow-[0_-8px_32px_rgba(0,0,0,0.8)]"><div class="h-24 w-full px-gutter flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-md min-w-[240px] max-w-[320px] shrink-0"><div class="relative w-12 h-12 rounded bg-surface-container-high overflow-hidden shrink-0 flex items-center justify-center"><span class="material-symbols-outlined text-secondary animate-pulse">album</span><div class="absolute inset-0 bg-primary/10"></div></div><div class="overflow-hidden"><div class="flex items-center gap-space-xs"><span class="font-label-sm text-label-sm text-tertiary uppercase">Live Stream Master</span><span class="w-1 h-1 rounded-full bg-tertiary"></span><span class="font-label-sm text-label-sm text-on-surface-variant">FL Studio 21 + AI Rig</span></div><div class="font-headline-sm text-body-md font-bold truncate text-on-surface">Neon Monsoon</div><div class="font-label-sm text-label-sm truncate text-on-surface-variant">Reapecks (FL Studio / AI Mastered)</div></div></div><div class="flex-1 max-w-2xl flex flex-col items-center justify-center gap-1"><div class="flex items-center gap-space-md"><button aria-label="Previous Cue" class="text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">skip_previous</span></button><button aria-label="Rewind 10 Seconds" class="text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">replay_10</span></button><button aria-label="Play or Pause Master Track" class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center hover:bg-secondary-container hover:text-on-secondary-container transition-all shadow-[0_0_16px_rgba(0,238,252,0.4)]" type="button"><span class="material-symbols-outlined text-[24px]">play_arrow</span></button><button aria-label="Forward 10 Seconds" class="text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">forward_10</span></button><button aria-label="Next Cue" class="text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">skip_next</span></button></div><div class="w-full flex items-center gap-space-sm"><span class="font-label-sm text-label-sm text-on-surface-variant font-mono">01:42</span><div class="relative flex-1 h-6 flex items-center gap-0.5 cursor-pointer group"><div class="h-2 w-1 rounded-sm bg-secondary"></div><div class="h-4 w-1 rounded-sm bg-secondary"></div><div class="h-5 w-1 rounded-sm bg-secondary"></div><div class="h-3 w-1 rounded-sm bg-secondary"></div><div class="h-6 w-1 rounded-sm bg-secondary"></div><div class="h-4 w-1 rounded-sm bg-secondary"></div><div class="h-2 w-1 rounded-sm bg-secondary"></div><div class="h-5 w-1 rounded-sm bg-secondary"></div><div class="h-3 w-1 rounded-sm bg-secondary"></div><div class="h-5 w-1 rounded-sm bg-primary"></div><div class="h-6 w-1 rounded-sm bg-primary"></div><div class="h-4 w-1 rounded-sm bg-primary"></div><div class="h-2 w-1 rounded-sm bg-surface-variant"></div><div class="h-3 w-1 rounded-sm bg-surface-variant"></div><div class="h-5 w-1 rounded-sm bg-surface-variant"></div><div class="h-4 w-1 rounded-sm bg-surface-variant"></div><div class="h-2 w-1 rounded-sm bg-surface-variant"></div><div class="h-6 w-1 rounded-sm bg-surface-variant"></div><div class="h-3 w-1 rounded-sm bg-surface-variant"></div><div class="h-1 w-1 rounded-sm bg-surface-variant"></div><div class="h-4 w-1 rounded-sm bg-surface-variant"></div><div class="h-5 w-1 rounded-sm bg-surface-variant"></div><div class="h-3 w-1 rounded-sm bg-surface-variant"></div><div class="h-2 w-1 rounded-sm bg-surface-variant"></div><div class="h-5 w-1 rounded-sm bg-surface-variant"></div><div class="h-4 w-1 rounded-sm bg-surface-variant"></div><div class="h-2 w-1 rounded-sm bg-surface-variant"></div><div class="h-3 w-1 rounded-sm bg-surface-variant"></div><div class="h-6 w-1 rounded-sm bg-surface-variant"></div><div class="h-2 w-1 rounded-sm bg-surface-variant"></div></div><span class="font-label-sm text-label-sm text-on-surface-variant font-mono">03:48</span></div></div><div class="hidden md:flex items-center gap-space-md shrink-0 justify-end"><a class="flex items-center gap-1.5 px-space-sm py-1 rounded bg-surface-container-high text-on-surface-variant hover:text-secondary text-label-sm font-label-sm transition-colors" data-path="podcast-dont-tell-anyone" href="#"><span class="material-symbols-outlined text-[16px]">podcasts</span>Podcasts</a><a class="flex items-center gap-1.5 px-space-sm py-1 rounded bg-surface-container-high text-on-surface-variant hover:text-[#1DB954] text-label-sm font-label-sm transition-colors" href="https://open.spotify.com" rel="noreferrer" target="_blank"><span class="material-symbols-outlined text-[16px]">open_in_new</span>Spotify</a><div class="flex items-center gap-1 text-on-surface-variant"><span class="material-symbols-outlined text-[18px]">volume_up</span><div class="w-16 h-1 rounded-full bg-surface-variant overflow-hidden"><div class="w-3/4 h-full bg-tertiary"></div></div></div></div></div></aside><footer class="w-full bg-surface-container-lowest py-space-xl text-on-surface-variant"><div class="w-full px-gutter grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-xl pb-space-lg"><div class="space-y-space-md"><div class="flex items-center gap-space-sm"><span class="font-headline-md text-headline-md text-on-surface tracking-tight uppercase font-bold">Reapecks</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Architecting high-octane electronic anthems, cinematic media scores, and AI-accelerated audio synthesis pipelines for world-class games, cinema, and festival stages.</p><div class="flex items-center gap-space-xs pt-space-xs"><a aria-label="Spotify" class="p-2 rounded bg-surface-container-low text-on-surface-variant hover:text-tertiary hover:bg-surface-container-high transition-all" href="https://spotify.com" rel="noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">audio_file</span></a><a aria-label="YouTube" class="p-2 rounded bg-surface-container-low text-on-surface-variant hover:text-error hover:bg-surface-container-high transition-all" href="https://youtube.com" rel="noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">video_library</span></a><a aria-label="Podcast Episodes" class="p-2 rounded bg-surface-container-low text-on-surface-variant hover:text-secondary hover:bg-surface-container-high transition-all" data-path="podcast-dont-tell-anyone" href="#"><span class="material-symbols-outlined text-[18px]">mic</span></a></div></div><div class="space-y-space-sm"><div class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider">Sync &amp; Media Licensing</div><ul class="space-y-space-xs font-body-sm text-body-sm"><li><span class="text-tertiary font-label-sm">DIRECT:</span> sync@reapecks.com</li><li><span class="text-primary font-label-sm">REP:</span> Los Angeles / Mumbai Operations</li><li><span class="text-secondary font-label-sm">TURNAROUND:</span> 24h STEM Delivery / Custom Stems</li><li><a class="text-secondary hover:underline inline-flex items-center gap-1 pt-1" data-path="epk-and-booking" href="#">Festival EPK &amp; Booking Dossier <span class="material-symbols-outlined text-[14px]">arrow_forward</span></a></li></ul></div><div class="space-y-space-sm"><div class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider">FL Studio &amp; AI Stems</div><p class="font-body-sm text-body-sm text-on-surface-variant">Subscribe for exclusive patch libraries, Neural DSP rack presets, royalty-free Indian folk/EDM stems, and masterclass breakdowns.</p><div class="flex items-center gap-space-xs"><input class="w-full px-space-sm py-2 rounded bg-surface-container-high text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-secondary" placeholder="producer@domain.com" type="email"/><button class="px-space-md py-2 rounded bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase hover:bg-primary hover:text-on-primary transition-colors shrink-0" type="button">Join</button></div></div><div class="space-y-space-sm"><div class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider">Official Platforms</div><ul class="space-y-space-xs font-body-sm text-body-sm"><li><a class="hover:text-primary transition-colors" data-path="music-and-discography" href="#">Spotify Artist Profile &amp; Playlists</a></li><li><a class="hover:text-secondary transition-colors" data-path="ai-and-studio-tech" href="#">YouTube FL Studio Breakdown Lab</a></li><li><a class="hover:text-tertiary transition-colors" data-path="podcast-dont-tell-anyone" href="#">Don't Tell Anyone Podcast HQ</a></li><li><a class="hover:text-on-surface transition-colors" data-path="live-and-tour" href="#">Bandsintown &amp; Tour Dates</a></li><li><a class="hover:text-secondary transition-colors" data-path="epk-and-booking" href="#">Promoter EPK &amp; Technical Rider</a></li></ul></div></div><div class="w-full px-gutter pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md"><p class="font-label-sm text-label-sm text-outline">© 2024 Reapecks Audio Labs. All Master Rights, FL Presets &amp; Sync Scores Reserved.</p><div class="flex items-center gap-space-lg font-label-sm text-label-sm text-outline"><a class="hover:text-on-surface transition-colors" href="#">Licensing Terms</a><a class="hover:text-on-surface transition-colors" href="#">Stem Agreement</a><a class="hover:text-on-surface transition-colors" href="#">Privacy Policy</a></div></div></footer></body></html>

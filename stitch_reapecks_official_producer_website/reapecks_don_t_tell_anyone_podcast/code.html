@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-secondary-container":"#00686f","surface-container-low":"#1b1b22","error":"#ffb4ab","on-secondary-fixed":"#002022","on-tertiary-fixed":"#002113","on-error":"#690005","primary":"#dcb8ff","surface-variant":"#34343c","on-secondary-fixed-variant":"#004f54","on-surface-variant":"#cfc2d7","error-container":"#93000a","primary-container":"#8a2be2","surface-dim":"#13131a","tertiary-fixed-dim":"#4edea3","on-primary-fixed":"#2c0051","on-primary-container":"#eed9ff","on-tertiary":"#003824","on-tertiary-container":"#6dfabc","surface-container-lowest":"#0e0e15","on-tertiary-fixed-variant":"#005236","primary-fixed":"#efdbff","surface":"#13131a","primary-fixed-dim":"#dcb8ff","outline-variant":"#4c4354","secondary-container":"#00eefc","tertiary-container":"#00724e","secondary-fixed-dim":"#00dbe9","background":"#13131a","surface-tint":"#dcb8ff","on-error-container":"#ffdad6","inverse-on-surface":"#303038","secondary-fixed":"#7df4ff","on-primary":"#480081","inverse-primary":"#8422dc","on-surface":"#e4e1ec","tertiary":"#4edea3","surface-bright":"#393841","inverse-surface":"#e4e1ec","on-primary-fixed-variant":"#6700b5","surface-container":"#1f1f26","on-secondary":"#00363a","surface-container-high":"#2a2931","outline":"#988ca0","secondary":"#d3fbff","surface-container-highest":"#34343c","on-background":"#e4e1ec","tertiary-fixed":"#6ffbbe"},borderRadius:{DEFAULT:"0.125rem",lg:"0.25rem",xl:"0.5rem",full:"0.75rem"},spacing:{gutter:"1.5rem","space-xs":"0.25rem","margin-mobile":"1.25rem","space-md":"1rem","gutter-mobile":"1rem","space-sm":"0.5rem",margin:"3rem","space-xl":"2.5rem","space-lg":"1.5rem"},fontFamily:{"body-sm":["Space Grotesk"],"headline-sm":["Syne"],"body-lg":["Space Grotesk"],"body-md":["Space Grotesk"],"label-lg":["Space Mono"],"label-sm":["Space Mono"],"headline-lg-mobile":["Syne"],"headline-xl-mobile":["Syne"],"headline-xl":["Syne"],"headline-md":["Syne"],"headline-lg":["Syne"],"label-md":["Space Mono"]},fontSize:{"body-sm":["13px",{lineHeight:"20px",letterSpacing:"0.01em",fontWeight:"400"}],"headline-sm":["20px",{lineHeight:"28px",letterSpacing:"0em",fontWeight:"600"}],"body-lg":["18px",{lineHeight:"28px",letterSpacing:"-0.01em",fontWeight:"400"}],"body-md":["15px",{lineHeight:"24px",letterSpacing:"0em",fontWeight:"400"}],"label-lg":["14px",{lineHeight:"20px",letterSpacing:"0.06em",fontWeight:"700"}],"label-sm":["10px",{lineHeight:"14px",letterSpacing:"0.12em",fontWeight:"400"}],"headline-lg-mobile":["28px",{lineHeight:"36px",letterSpacing:"-0.01em",fontWeight:"700"}],"headline-xl-mobile":["36px",{lineHeight:"44px",letterSpacing:"-0.02em",fontWeight:"800"}],"headline-xl":["56px",{lineHeight:"64px",letterSpacing:"-0.03em",fontWeight:"800"}],"headline-md":["28px",{lineHeight:"36px",letterSpacing:"-0.01em",fontWeight:"700"}],"headline-lg":["40px",{lineHeight:"48px",letterSpacing:"-0.02em",fontWeight:"700"}],"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.08em",fontWeight:"400"}]}}}};</script></head><body class="bg-background font-body-md text-on-surface antialiased selection:bg-primary selection:text-on-primary"><header class="fixed top-0 left-0 w-full z-50 bg-surface/85 backdrop-blur-2xl shadow-[0_4px_30px_rgba(0,0,0,0.5)]"><div class="h-20 w-full px-gutter flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><img alt="Reapecks Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCjs9Pe6tiEVJ5sLVtNgBjTp0j0xbjMRbFIdvSopQV5UpfqWoiRgxUJqORvXJ6Tx9eAla6fIoeqQj77bBuhpLJx9PohoyJ6TB1SO8Uo2Wia2I2Hc86_fRiuCwWNY4Yt8dLT4lNIPk2osRhjDSDgChOa9hKHNL5PAGw9QNbmkQGic2zi9CyEcdahq8LYtl0Zvvnpx4b-FGDNJsyyH_esUbRceuSTatzn9hly2JC-2Cjg"/><span class="hidden lg:inline-block font-headline-sm text-headline-sm uppercase tracking-wider text-primary font-bold">Reapecks</span><span class="hidden xl:inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-surface-container-highest font-label-sm text-label-sm text-tertiary"><span class="w-1.5 h-1.5 rounded-full bg-tertiary animate-pulse"></span>STUDIO DSP v4.2</span></div><nav class="hidden 2xl:flex items-center gap-space-lg font-label-md text-label-md" data-active-classes="text-secondary bg-surface-container-high rounded px-space-sm py-1 font-label-md"><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="home" href="#">Home</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="music-and-discography" href="#">Music &amp; Discography</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="film-and-commercial-score" href="#">Film &amp; Commercial Score</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="ai-and-studio-tech" href="#">AI &amp; Studio Tech</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="podcast-dont-tell-anyone" href="#">Podcast: Don't Tell Anyone</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="live-and-tour" href="#">Live &amp; Tour</a></nav><div class="flex items-center gap-space-md shrink-0"><div class="flex items-center gap-space-xs"><a aria-label="Spotify Channel" class="w-9 h-9 rounded flex items-center justify-center bg-surface-container-low text-on-surface-variant hover:text-[#1DB954] hover:bg-surface-container-high transition-all" href="https://spotify.com" rel="noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">graphic_eq</span></a><a aria-label="YouTube Channel" class="w-9 h-9 rounded flex items-center justify-center bg-surface-container-low text-on-surface-variant hover:text-[#FF0000] hover:bg-surface-container-high transition-all" href="https://youtube.com" rel="noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">smart_display</span></a><a aria-label="Instagram Profile" class="w-9 h-9 rounded flex items-center justify-center bg-surface-container-low text-on-surface-variant hover:text-[#E4405F] hover:bg-surface-container-high transition-all" href="https://instagram.com" rel="noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">photo_camera</span></a></div><a class="hidden sm:inline-flex items-center gap-2 px-space-md py-2 rounded bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-wider hover:bg-primary hover:text-on-primary transition-all shadow-[0_0_20px_rgba(138,43,226,0.4)]" data-path="sync-licensing-and-booking" href="#"><span class="material-symbols-outlined text-[18px]">electric_bolt</span>Book Reapecks / Sync</a><div class="flex items-center pl-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-outline-variant/60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6inr_hR4XUbhutryy9UIBc71BRiEAH-x0vRoJ6zo2HRTpn2MNHT7Hl2Bpn5FwFmDEt5Cg5-HVfZ8rHTFvzkkDlPpLmJLB16G_-Vr2QkcDb9agbhWV8cRYMd8bIFZEZ4P_JuxA1xXuXM9r-T706KxbsayBt1HDRySEt0e-N_y4fxZ5EOsX2BILGFlWz6wi6id9VWmaVM1DVPi9-9tjrGTmLelxy2CAHtDAhLmHeXU"/></div></div></div></header><main class="w-full pt-20 pb-28 bg-background"><div class="flex flex-col w-full">
+<!-- Top Marquee Ticker -->
+<div class="w-full bg-surface-container-lowest px-gutter py-2 overflow-hidden flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-space-md whitespace-nowrap animate-pulse">
+<span class="inline-flex items-center gap-1.5 text-tertiary">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+        EPISODE 47 DROPPING THURSDAY 20:00 IST
+      </span>
+<span class="text-outline">/</span>
+<span class="text-on-surface">SPECIAL GUEST: KSHMR (HYBRID DISRUPTION &amp; INDIAN FOLK POLYRHYTHMS)</span>
+<span class="text-outline">/</span>
+<span class="text-secondary">LIVE DISCORD Q&amp;A ROOM OPEN</span>
+</div>
+<div class="hidden md:flex items-center gap-space-sm font-label-sm text-label-sm text-outline">
+<span>GLOBAL BROADCAST FEED</span>
+<span class="text-primary font-bold">256 KBPS HD STUDIO AUDIO</span>
+</div>
+</div>
+<!-- Hero Section -->
+<section class="relative w-full px-gutter py-space-xl overflow-hidden bg-surface-container-lowest">
+<!-- Atmospheric Ambient Glows -->
+<div class="absolute -top-32 left-1/4 w-96 h-96 bg-primary-container/25 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="absolute top-1/2 -right-20 w-[420px] h-[420px] bg-secondary-container/20 rounded-full blur-[140px] pointer-events-none"></div>
+<div class="absolute -bottom-24 left-10 w-80 h-80 bg-tertiary/15 rounded-full blur-[100px] pointer-events-none"></div>
+<div class="relative max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Left Column: Branding & Meta -->
+<div class="lg:col-span-7 flex flex-col items-start gap-space-md z-10">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-high text-tertiary font-label-sm text-label-sm tracking-wider uppercase">
+<span class="material-symbols-outlined text-[14px]">mic</span>
+          The Official Underground Dialogue
+        </div>
+<div class="space-y-1">
+<span class="font-label-lg text-label-lg tracking-widest text-primary uppercase block">Hosted by Reapecks</span>
+<h1 class="font-headline-xl text-headline-xl uppercase text-on-surface tracking-tighter leading-none">
+            DON'T TELL <br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary via-secondary to-tertiary">ANYONE.</span>
+</h1>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl leading-relaxed">
+          Unfiltered, raw conversations on electronic music architecture, high-stakes Bollywood sync deals, generative AI disruption, and the gritty behind-the-scenes hustle of modern audio creatives.
+        </p>
+<!-- Quick Platform Badges -->
+<div class="w-full pt-space-xs flex flex-wrap items-center gap-space-sm">
+<a class="group flex items-center gap-3 px-space-md py-3 rounded-lg bg-surface-container hover:bg-surface-container-high transition-all shadow-md" href="https://open.spotify.com/episode/0UnRChrHsLwiHxdsdSQgzv" rel="noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[24px] text-[#1DB954]">graphic_eq</span>
+<div class="flex flex-col text-left">
+<span class="font-label-sm text-label-sm text-outline group-hover:text-on-surface transition-colors">LISTEN ON</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">Spotify Podcast</span>
+</div>
+<span class="material-symbols-outlined text-[16px] text-outline group-hover:text-secondary group-hover:translate-x-0.5 transition-all">north_east</span>
+</a>
+<a class="group flex items-center gap-3 px-space-md py-3 rounded-lg bg-surface-container hover:bg-surface-container-high transition-all shadow-md" href="https://youtube.com/@donttellanyonemusicpodcast" rel="noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[24px] text-[#FF0000]">smart_display</span>
+<div class="flex flex-col text-left">
+<span class="font-label-sm text-label-sm text-outline group-hover:text-on-surface transition-colors">WATCH IN 4K</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">YouTube Channel</span>
+</div>
+<span class="material-symbols-outlined text-[16px] text-outline group-hover:text-secondary group-hover:translate-x-0.5 transition-all">north_east</span>
+</a>
+<a class="group flex items-center gap-3 px-space-md py-3 rounded-lg bg-surface-container hover:bg-surface-container-high transition-all shadow-md" href="https://podcasts.apple.com" rel="noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[24px] text-primary">podcasts</span>
+<div class="flex flex-col text-left">
+<span class="font-label-sm text-label-sm text-outline group-hover:text-on-surface transition-colors">STREAM AUDIO</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">Apple Podcasts</span>
+</div>
+<span class="material-symbols-outlined text-[16px] text-outline group-hover:text-secondary group-hover:translate-x-0.5 transition-all">north_east</span>
+</a>
+<a class="group flex items-center gap-3 px-space-md py-3 rounded-lg bg-surface-container hover:bg-surface-container-high transition-all shadow-md" href="https://music.amazon.com" rel="noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[24px] text-secondary">cloud_queue</span>
+<div class="flex flex-col text-left">
+<span class="font-label-sm text-label-sm text-outline group-hover:text-on-surface transition-colors">AUDIO ON</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">Amazon Music</span>
+</div>
+<span class="material-symbols-outlined text-[16px] text-outline group-hover:text-secondary group-hover:translate-x-0.5 transition-all">north_east</span>
+</a>
+</div>
+<!-- Metrics Row -->
+<div class="grid grid-cols-3 gap-space-lg pt-space-md w-full max-w-lg">
+<div class="space-y-0.5">
+<span class="font-headline-md text-headline-md text-on-surface font-bold">46+</span>
+<p class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Episodes Logged</p>
+</div>
+<div class="space-y-0.5">
+<span class="font-headline-md text-headline-md text-secondary font-bold">185K</span>
+<p class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Monthly Streamers</p>
+</div>
+<div class="space-y-0.5">
+<span class="font-headline-md text-headline-md text-tertiary font-bold">4.9/5</span>
+<p class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Listener Rating</p>
+</div>
+</div>
+</div>
+<!-- Right Column: Visual Artwork Bento -->
+<div class="lg:col-span-5 relative">
+<div class="relative w-full aspect-square rounded-2xl overflow-hidden shadow-2xl bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Atmospheric podcast studio setup with warm neon violet and cyan lights glowing on a broadcast microphone Shure SM7B, rack audio compressors, blurred analog VU meters in background, moody cyberpunk audio engineering aesthetic, cinematic photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJR1VpExU0wRFsSJCbyScBso0y5cFpQoCkKiDM964IcGtqU3UL_gloz8PNHajzbi-SJriZh4j14DbmeA9jDWQzgMDacy45ca4gH7mS242PiW4_1EQbK_S4FzKAxIE6EzRiszi5z7NR4r341ALhwCQiWP8uztNgZ_phv8UIXrVKbp53wqFEgPQ-6u8RIWOgv1TnvDD2pSFF506NpB8gUA0TnGAsfLC37AwmAb5R9LI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/30 to-transparent"></div>
+<!-- Floating Hardware Decal Badge -->
+<div class="absolute top-4 left-4 px-3 py-1.5 rounded bg-surface-container-lowest/80 backdrop-blur-md flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-error animate-ping"></span>
+<span class="font-label-sm text-label-sm text-on-surface tracking-wider">REC // 48kHz 24-BIT</span>
+</div>
+<!-- Bottom Audio Overlay Card -->
+<div class="absolute bottom-4 left-4 right-4 p-space-md rounded-xl bg-surface-container-high/90 backdrop-blur-xl shadow-xl flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">graphic_eq</span>
+</div>
+<div class="truncate">
+<div class="font-label-sm text-label-sm text-tertiary uppercase font-bold">NOW SPOTLIGHTED</div>
+<div class="font-body-md text-body-md font-bold text-on-surface truncate">Bollywood Ghost-Composers &amp; Modular Synths</div>
+</div>
+</div>
+<a class="px-3 py-1.5 rounded bg-surface-container text-secondary font-label-sm text-label-sm shrink-0 hover:bg-secondary hover:text-on-secondary transition-all" href="https://open.spotify.com/episode/0UnRChrHsLwiHxdsdSQgzv" rel="noreferrer" target="_blank">LISTEN</a>
+</div>
+</div>
+<!-- Decorative Hardware Decal behind -->
+<div class="hidden sm:block absolute -bottom-6 -right-6 w-36 h-36 rounded-xl bg-surface-container-low p-space-sm -z-0 opacity-80 pointer-events-none">
+<div class="w-full h-full flex flex-col justify-between font-label-sm text-label-sm text-outline">
+<div class="flex justify-between">
+<span>MIC_01</span>
+<span class="text-tertiary">+6.2dB</span>
+</div>
+<div class="h-1 bg-surface-variant rounded-full overflow-hidden">
+<div class="w-3/4 h-full bg-tertiary"></div>
+</div>
+<div class="text-[9px] uppercase tracking-widest text-outline">DTA AUDIO LAB 2024</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Featured Episode Console -->
+<section class="w-full px-gutter py-space-xl bg-surface-container-low">
+<div class="max-w-[1440px] mx-auto space-y-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+<div>
+<div class="flex items-center gap-2 text-secondary font-label-sm text-label-sm uppercase tracking-widest">
+<span class="material-symbols-outlined text-[16px]">featured_play_list</span>
+            Episode of the Week
+          </div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface uppercase tracking-tight font-bold">Featured Master Transmission</h2>
+</div>
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-outline">
+<span class="px-2 py-1 rounded bg-surface-container font-mono">SEASON 03</span>
+<span class="px-2 py-1 rounded bg-surface-container font-mono">EP. 46</span>
+<span class="px-2 py-1 rounded bg-surface-container text-tertiary font-mono">DURATION 1h 14m</span>
+</div>
+</div>
+<!-- Main Featured Player Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 rounded-2xl bg-surface-container overflow-hidden shadow-2xl">
+<!-- Visual Column / Video Placeholder -->
+<div class="lg:col-span-7 relative min-h-[380px] bg-surface-container-lowest flex flex-col justify-between p-space-lg">
+<img class="absolute inset-0 w-full h-full object-cover opacity-60" data-alt="Moody podcast studio conversation between host Reapecks and a renowned Bollywood film score director sitting across Shure mics with headphones, studio lighting in cyan and deep magenta, high detail close up, production video frame." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdLbmxRnHfXdm0jm80yC5BGB10H5K5aWegeZzQBE0akKxvjpDa3gReZd8I_OkhgF0fWZIbusOJWHjh9GYvJLIsZoOpFHty50z80QPDZU_kXXZ8oBZKXymBJcXRoJmryAaeeRGvEnurB46tuBbsEoJb1Tz_J07BhsHqhTA-znZZVvfUamdAAkJL6GJihHLZZun9urp5skOnvACDrUtOQMUfQz__MOeWIAA5oWLOzCk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/30 to-transparent"></div>
+<div class="relative z-10 flex items-center justify-between">
+<span class="px-3 py-1 rounded bg-surface-container-lowest/80 text-on-surface font-label-sm text-label-sm uppercase flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> 4K Video Reel Available
+            </span>
+<div class="flex items-center gap-space-xs">
+<a class="p-2 rounded bg-surface-container-lowest/80 text-on-surface hover:text-[#FF0000] transition-colors" href="https://youtube.com/@donttellanyonemusicpodcast" rel="noreferrer" target="_blank" title="Watch on YouTube">
+<span class="material-symbols-outlined text-[20px]">smart_display</span>
+</a>
+<a class="p-2 rounded bg-surface-container-lowest/80 text-on-surface hover:text-[#1DB954] transition-colors" href="https://open.spotify.com/episode/0UnRChrHsLwiHxdsdSQgzv" rel="noreferrer" target="_blank" title="Listen on Spotify">
+<span class="material-symbols-outlined text-[20px]">graphic_eq</span>
+</a>
+</div>
+</div>
+<!-- Video Play Overlay Trigger -->
+<div class="relative z-10 flex flex-col items-center justify-center my-auto py- space-y-space-sm text-center">
+<a class="w-16 h-16 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center hover:scale-110 hover:bg-secondary-container hover:text-on-secondary-container transition-all shadow-xl" href="https://youtube.com/@donttellanyonemusicpodcast" rel="noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[36px] ml-1">play_arrow</span>
+</a>
+<span class="font-label-sm text-label-sm text-on-surface bg-surface-container-lowest/70 px-3 py-1 rounded backdrop-blur-md">CLICK TO STREAM EPISODE</span>
+</div>
+<!-- Custom Embedded Waveform Graphic -->
+<div class="relative z-10 bg-surface-container-lowest/80 backdrop-blur-md p-space-sm rounded-xl space-y-2">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-tertiary">CURRENT HIGHLIGHT PREVIEW</span>
+<span class="text-outline font-mono">18:42 / 74:10</span>
+</div>
+<!-- Interactive SVG Waveform -->
+<svg class="w-full h-8 text-primary" fill="currentColor" preserveaspectratio="none" viewbox="0 0 600 32">
+<rect class="text-secondary" height="12" rx="2" width="4" x="0" y="10"></rect>
+<rect class="text-secondary" height="24" rx="2" width="4" x="8" y="4"></rect>
+<rect class="text-secondary" height="28" rx="2" width="4" x="16" y="2"></rect>
+<rect class="text-secondary" height="16" rx="2" width="4" x="24" y="8"></rect>
+<rect class="text-secondary" height="8" rx="2" width="4" x="32" y="12"></rect>
+<rect class="text-secondary" height="20" rx="2" width="4" x="40" y="6"></rect>
+<rect class="text-secondary" height="28" rx="2" width="4" x="48" y="2"></rect>
+<rect class="text-secondary" height="12" rx="2" width="4" x="56" y="10"></rect>
+<rect class="text-secondary" height="4" rx="2" width="4" x="64" y="14"></rect>
+<rect class="text-secondary" height="24" rx="2" width="4" x="72" y="4"></rect>
+<rect class="text-secondary" height="28" rx="2" width="4" x="80" y="2"></rect>
+<rect class="text-secondary" height="20" rx="2" width="4" x="88" y="6"></rect>
+<rect class="text-secondary" height="12" rx="2" width="4" x="96" y="10"></rect>
+<rect class="text-secondary" height="28" rx="2" width="4" x="104" y="2"></rect>
+<rect class="text-primary" height="8" rx="2" width="4" x="112" y="12"></rect>
+<rect class="text-primary" height="24" rx="2" width="4" x="120" y="4"></rect>
+<rect class="text-primary" height="32" rx="2" width="4" x="128" y="0"></rect>
+<rect class="text-primary" height="16" rx="2" width="4" x="136" y="8"></rect>
+<rect class="text-primary" height="20" rx="2" width="4" x="144" y="6"></rect>
+<rect class="text-primary" height="4" rx="2" width="4" x="152" y="14"></rect>
+<rect class="text-primary" height="24" rx="2" width="4" x="160" y="4"></rect>
+<rect class="text-primary" height="28" rx="2" width="4" x="168" y="2"></rect>
+<rect class="text-outline-variant" height="12" rx="2" width="4" x="176" y="10"></rect>
+<rect class="text-outline-variant" height="8" rx="2" width="4" x="184" y="12"></rect>
+<rect class="text-outline-variant" height="16" rx="2" width="4" x="192" y="8"></rect>
+<rect class="text-outline-variant" height="28" rx="2" width="4" x="200" y="2"></rect>
+<rect class="text-outline-variant" height="20" rx="2" width="4" x="208" y="6"></rect>
+<rect class="text-outline-variant" height="4" rx="2" width="4" x="216" y="14"></rect>
+<rect class="text-outline-variant" height="24" rx="2" width="4" x="224" y="4"></rect>
+<rect class="text-outline-variant" height="28" rx="2" width="4" x="232" y="2"></rect>
+<rect class="text-outline-variant" height="12" rx="2" width="4" x="240" y="10"></rect>
+<rect class="text-outline-variant" height="8" rx="2" width="4" x="248" y="12"></rect>
+<rect class="text-outline-variant" height="20" rx="2" width="4" x="256" y="6"></rect>
+<rect class="text-outline-variant" height="24" rx="2" width="4" x="264" y="4"></rect>
+<rect class="text-outline-variant" height="4" rx="2" width="4" x="272" y="14"></rect>
+<rect class="text-outline-variant" height="16" rx="2" width="4" x="280" y="8"></rect>
+<rect class="text-outline-variant" height="28" rx="2" width="4" x="288" y="2"></rect>
+<rect class="text-outline-variant" height="24" rx="2" width="4" x="296" y="4"></rect>
+<rect class="text-outline-variant" height="8" rx="2" width="4" x="304" y="12"></rect>
+<rect class="text-outline-variant" height="20" rx="2" width="4" x="312" y="6"></rect>
+<rect class="text-outline-variant" height="12" rx="2" width="4" x="320" y="10"></rect>
+<rect class="text-outline-variant" height="28" rx="2" width="4" x="328" y="2"></rect>
+<rect class="text-outline-variant" height="20" rx="2" width="4" x="336" y="6"></rect>
+<rect class="text-outline-variant" height="4" rx="2" width="4" x="344" y="14"></rect>
+<rect class="text-outline-variant" height="16" rx="2" width="4" x="352" y="8"></rect>
+<rect class="text-outline-variant" height="24" rx="2" width="4" x="360" y="4"></rect>
+<rect class="text-outline-variant" height="28" rx="2" width="4" x="368" y="2"></rect>
+<rect class="text-outline-variant" height="8" rx="2" width="4" x="376" y="12"></rect>
+<rect class="text-outline-variant" height="20" rx="2" width="4" x="384" y="6"></rect>
+<rect class="text-outline-variant" height="12" rx="2" width="4" x="392" y="10"></rect>
+<rect class="text-outline-variant" height="24" rx="2" width="4" x="400" y="4"></rect>
+<rect class="text-outline-variant" height="28" rx="2" width="4" x="408" y="2"></rect>
+<rect class="text-outline-variant" height="16" rx="2" width="4" x="416" y="8"></rect>
+<rect class="text-outline-variant" height="4" rx="2" width="4" x="424" y="14"></rect>
+<rect class="text-outline-variant" height="20" rx="2" width="4" x="432" y="6"></rect>
+<rect class="text-outline-variant" height="8" rx="2" width="4" x="440" y="12"></rect>
+<rect class="text-outline-variant" height="28" rx="2" width="4" x="448" y="2"></rect>
+<rect class="text-outline-variant" height="24" rx="2" width="4" x="456" y="4"></rect>
+<rect class="text-outline-variant" height="12" rx="2" width="4" x="464" y="10"></rect>
+<rect class="text-outline-variant" height="16" rx="2" width="4" x="472" y="8"></rect>
+<rect class="text-outline-variant" height="28" rx="2" width="4" x="480" y="2"></rect>
+<rect class="text-outline-variant" height="20" rx="2" width="4" x="488" y="6"></rect>
+<rect class="text-outline-variant" height="4" rx="2" width="4" x="496" y="14"></rect>
+<rect class="text-outline-variant" height="24" rx="2" width="4" x="504" y="4"></rect>
+<rect class="text-outline-variant" height="28" rx="2" width="4" x="512" y="2"></rect>
+<rect class="text-outline-variant" height="12" rx="2" width="4" x="520" y="10"></rect>
+<rect class="text-outline-variant" height="20" rx="2" width="4" x="528" y="6"></rect>
+<rect class="text-outline-variant" height="8" rx="2" width="4" x="536" y="12"></rect>
+<rect class="text-outline-variant" height="24" rx="2" width="4" x="544" y="4"></rect>
+<rect class="text-outline-variant" height="28" rx="2" width="4" x="552" y="2"></rect>
+<rect class="text-outline-variant" height="16" rx="2" width="4" x="560" y="8"></rect>
+<rect class="text-outline-variant" height="4" rx="2" width="4" x="568" y="14"></rect>
+<rect class="text-outline-variant" height="20" rx="2" width="4" x="576" y="6"></rect>
+<rect class="text-outline-variant" height="12" rx="2" width="4" x="584" y="10"></rect>
+<rect class="text-outline-variant" height="28" rx="2" width="4" x="592" y="2"></rect>
+</svg>
+</div>
+</div>
+<!-- Notes & Timestamps Column -->
+<div class="lg:col-span-5 p-space-lg flex flex-col justify-between space-y-space-md">
+<div class="space-y-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="px-2 py-0.5 rounded bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm font-bold">GUEST SPOTLIGHT</span>
+<span class="font-label-sm text-label-sm text-outline">GUEST: VIKRAMADITYA MOTWANE</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">The Death of Ghost-Production &amp; Hollywood Sync Survival</h3>
+<!-- Pull Quote Callout -->
+<div class="p-space-sm rounded-lg bg-surface-container-high relative">
+<span class="material-symbols-outlined text-[20px] text-primary mb-1">format_quote</span>
+<p class="font-body-md text-body-md text-on-surface italic">
+                “If you don't know who owns your publishing before the OTT master render leaves your DAW, you don't own your career. The streaming platforms don't buy tracks; they buy leverage.”
+              </p>
+<span class="block text-right font-label-sm text-label-sm text-secondary pt-1">— Vikramaditya on Bollywood Sync Politics</span>
+</div>
+<!-- Timestamps Box -->
+<div class="space-y-2 pt-2">
+<div class="font-label-sm text-label-sm text-outline uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">timer</span> Key Chapters &amp; Timestamps
+              </div>
+<div class="space-y-1.5 font-body-sm text-body-sm">
+<div class="flex items-center justify-between p-2 rounded bg-surface-container-low hover:bg-surface-container-high transition-colors cursor-pointer group">
+<span class="text-on-surface-variant group-hover:text-on-surface transition-colors truncate">00:00 — Why Indian EDM producers are under-monetized</span>
+<span class="font-label-sm text-label-sm text-secondary shrink-0 ml-2">JUMP</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded bg-surface-container-low hover:bg-surface-container-high transition-colors cursor-pointer group">
+<span class="text-on-surface-variant group-hover:text-on-surface transition-colors truncate">18:42 — Reverse engineering Netflix trailer sound design</span>
+<span class="font-label-sm text-label-sm text-primary shrink-0 ml-2">HOT</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded bg-surface-container-low hover:bg-surface-container-high transition-colors cursor-pointer group">
+<span class="text-on-surface-variant group-hover:text-on-surface transition-colors truncate">41:15 — AI Stem splitting vs. Live orchestral sessions</span>
+<span class="font-label-sm text-label-sm text-secondary shrink-0 ml-2">JUMP</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded bg-surface-container-low hover:bg-surface-container-high transition-colors cursor-pointer group">
+<span class="text-on-surface-variant group-hover:text-on-surface transition-colors truncate">59:30 — Surviving 4AM burnout on 20-date festival runs</span>
+<span class="font-label-sm text-label-sm text-secondary shrink-0 ml-2">JUMP</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Action Buttons -->
+<div class="pt-space-sm flex items-center gap-space-sm">
+<a class="flex-1 py-3 px-space-md rounded bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-wider text-center hover:bg-primary hover:text-on-primary transition-all shadow-md" href="https://open.spotify.com/episode/0UnRChrHsLwiHxdsdSQgzv" rel="noreferrer" target="_blank">
+              Stream Full Episode (74m)
+            </a>
+<button aria-label="Save Episode" class="p-3 rounded bg-surface-container-high text-on-surface hover:text-tertiary transition-colors" title="Bookmark Transmission" type="button">
+<span class="material-symbols-outlined text-[20px]">bookmark_add</span>
+</button>
+<button aria-label="Share Episode" class="p-3 rounded bg-surface-container-high text-on-surface hover:text-secondary transition-colors" title="Share Transmission Link" type="button">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Episode Archive & Filterable Catalog -->
+<section class="w-full px-gutter py-space-xl bg-surface">
+<div class="max-w-[1440px] mx-auto space-y-space-lg">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div>
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-widest block">Classified Vault</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface uppercase tracking-tight font-bold">The Episode Transmissions</h2>
+</div>
+<!-- Search Field -->
+<div class="w-full md:w-80 relative">
+<input class="w-full pl-10 pr-4 py-2.5 rounded bg-surface-container text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-secondary" id="episode-search" placeholder="Search topics, guests, stems..." type="text"/>
+<span class="material-symbols-outlined absolute left-3 top-3 text-[18px] text-outline">search</span>
+</div>
+</div>
+<!-- Category Filter Pills -->
+<div class="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-none" id="filter-pills">
+<button class="filter-btn active px-4 py-1.5 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase tracking-wider transition-all" data-filter="all" type="button">
+          All Transmissions (46)
+        </button>
+<button class="filter-btn px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm uppercase tracking-wider transition-all" data-filter="tech" type="button">
+          Music Production Secrets
+        </button>
+<button class="filter-btn px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm uppercase tracking-wider transition-all" data-filter="ai" type="button">
+          AI in Music
+        </button>
+<button class="filter-btn px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm uppercase tracking-wider transition-all" data-filter="sync" type="button">
+          Sync Licensing Decoded
+        </button>
+<button class="filter-btn px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm uppercase tracking-wider transition-all" data-filter="mental" type="button">
+          Artist Mental Health &amp; Touring
+        </button>
+</div>
+<!-- Episode Card Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md" id="episodes-grid">
+<!-- Episode Card 1 -->
+<article class="episode-card group rounded-xl bg-surface-container p-space-md flex flex-col justify-between space-y-space-md hover:bg-surface-container-high transition-all shadow-md" data-category="sync">
+<div class="space-y-space-sm">
+<div class="relative w-full aspect-video rounded-lg overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Film sound director sitting at an SSL console mixing audio for an action movie trailer, ambient low red and violet lighting, cinema production gear in shot." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxwdJu-5qMNh-yIGv_20Uq-z5zk1FWE--Mg_pLUBzntfuov7djPjcLe2JA8OjMypmbDAQdUn7wNJ3iaLk1xtAtGapFGAPejrDawbc8u3E3bxZHgUWx1FDtbwJOwFDMc-o_sC6-yzKQPH5GFq1gD4EEs32bLScWhln5DMEquaZCYrdFRvTCCMBWR_YSEgaoWpOis0IoGiyKS8SVCOEkeiSnzWDpasnLn2wqa7KQfXs"/>
+<span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-surface-container-lowest/80 font-label-sm text-label-sm text-tertiary">EPISODE 45</span>
+<span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-surface-container-lowest/90 font-mono text-[11px] text-on-surface">58 MIN</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-2 py-0.5 rounded bg-surface-variant font-label-sm text-label-sm text-secondary">SYNC LICENSING DECODED</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+              How To Get Placed on Prime Video &amp; Netflix: Real Sync Budgets
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              Breaking down $40K sync license contracts, cue sheet registrations with IPRS, and what LA music supervisors reject instantly.
+            </p>
+</div>
+<div class="pt-space-xs flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">GUEST: ANANYA SEN</span>
+<a class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary hover:underline" href="https://open.spotify.com/episode/0UnRChrHsLwiHxdsdSQgzv" rel="noreferrer" target="_blank">
+              LISTEN CUE <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Episode Card 2 -->
+<article class="episode-card group rounded-xl bg-surface-container p-space-md flex flex-col justify-between space-y-space-md hover:bg-surface-container-high transition-all shadow-md" data-category="ai">
+<div class="space-y-space-sm">
+<div class="relative w-full aspect-video rounded-lg overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Futuristic studio synthesizer interface with holographic AI waveform graphs hovering over the keys, dark moody lighting with neon cyan glowing highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaJFuTGHODasG3fMlpgc2mih1lG-toI2NsCRSuVudg61xznrFV7EdZxHhgMVnEZjz2dQl5OFeoEYIN-fYxyyq6e5vHUZ50uj8K-_UUsN1Ohz9zXah8LlIPABL_Tk7vAh2NThavtQBep6FMoqt254RWEAxAZKUyyUjlNX8MtiGmopXeTulKyETgXyrazqtVe6vlAohj9RBQbELsvpWSDKYxS1gONM6EMlTDaDnZruU"/>
+<span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-surface-container-lowest/80 font-label-sm text-label-sm text-tertiary">EPISODE 44</span>
+<span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-surface-container-lowest/90 font-mono text-[11px] text-on-surface">62 MIN</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-2 py-0.5 rounded bg-surface-variant font-label-sm text-label-sm text-primary">AI IN MUSIC</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+              Suno, Udio &amp; The Threat To Session Guitarists: Myth vs Fact
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              Reapecks and algorithmic DSP researcher Dr. Varun Mehta test generative audio models against live sarangi recordings in real-time.
+            </p>
+</div>
+<div class="pt-space-xs flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">GUEST: DR. VARUN MEHTA</span>
+<a class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary hover:underline" href="https://open.spotify.com/episode/0UnRChrHsLwiHxdsdSQgzv" rel="noreferrer" target="_blank">
+              LISTEN CUE <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Episode Card 3 -->
+<article class="episode-card group rounded-xl bg-surface-container p-space-md flex flex-col justify-between space-y-space-md hover:bg-surface-container-high transition-all shadow-md" data-category="tech">
+<div class="space-y-space-sm">
+<div class="relative w-full aspect-video rounded-lg overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Producer tweaking an analog modular synthesizer patch cable system in a dark studio filled with glowing blue and green LEDs, focused creative expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoBFA1OQ3O-9jzhZCcyc3keaIpoZqq41OLFrRalcglookc00IXdSPXOEMhRybf-7pqxTY9D65PG8Phh_WRrzbwP5JzG7KQctCVVCvkbrZ1WjrFkiFVrfiEsJAhcogEu-x3q81dtWqMJBOM6W5YDTKXuDqtNWsyqQZlA7HONsGV4GsuzEEeGxywJOtqCIbVUM3VnOfiS5ISG62WE3sTvg8LnTZKjNtGtIqaWNe1h9M"/>
+<span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-surface-container-lowest/80 font-label-sm text-label-sm text-tertiary">EPISODE 43</span>
+<span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-surface-container-lowest/90 font-mono text-[11px] text-on-surface">1h 05m</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-2 py-0.5 rounded bg-surface-variant font-label-sm text-label-sm text-tertiary">MUSIC PRODUCTION SECRETS</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+              Bass Tuning in 32-Bit Float &amp; Low-End Clutter Destruction
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              Deep-dive into FL Studio 21 phase alignment, OTT multi-band torture tests, and keeping 40Hz sub punchy on massive festival line arrays.
+            </p>
+</div>
+<div class="pt-space-xs flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">GUEST: AUDIO ENGINEER KEV</span>
+<a class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary hover:underline" href="https://open.spotify.com/episode/0UnRChrHsLwiHxdsdSQgzv" rel="noreferrer" target="_blank">
+              LISTEN CUE <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Episode Card 4 -->
+<article class="episode-card group rounded-xl bg-surface-container p-space-md flex flex-col justify-between space-y-space-md hover:bg-surface-container-high transition-all shadow-md" data-category="mental">
+<div class="space-y-space-sm">
+<div class="relative w-full aspect-video rounded-lg overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Tour bus interior backstage at midnight, touring musician resting with headphones looking out neon drenched rainy window, contemplative emotional vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJ2OQ9LDbFPOduWC2OqmHgovAaG3zpLB4EayFdLGz5T4SZU5Ligv1lf8mFxadS0hLGoLHCcGJ8F-_YtHVKIFzN_irThpt-Hwn1zX40Tj8wgvNShU5VKlDIlgFAKa3ru1YpGcIv34wx8e_CambFjxTPSZ15-wWWkBB-RySXcFX3IAOwJcoe9KQCDPai57REPXjocZZOPTxICaWDga4zOi0_rLrT8HpqRH7DOelgZsI"/>
+<span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-surface-container-lowest/80 font-label-sm text-label-sm text-tertiary">EPISODE 42</span>
+<span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-surface-container-lowest/90 font-mono text-[11px] text-on-surface">51 MIN</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-2 py-0.5 rounded bg-surface-variant font-label-sm text-label-sm text-error">ARTIST MENTAL HEALTH &amp; TOURING</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+              The Post-Festival Dopamine Crash &amp; Tour Isolation
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              From playing to 15,000 screaming fans to waking up alone in a budget transit hotel in Indore: real talk on sobriety and keeping perspective.
+            </p>
+</div>
+<div class="pt-space-xs flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">GUEST: DJ NYX (GOA)</span>
+<a class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary hover:underline" href="https://open.spotify.com/episode/0UnRChrHsLwiHxdsdSQgzv" rel="noreferrer" target="_blank">
+              LISTEN CUE <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Episode Card 5 -->
+<article class="episode-card group rounded-xl bg-surface-container p-space-md flex flex-col justify-between space-y-space-md hover:bg-surface-container-high transition-all shadow-md" data-category="sync">
+<div class="space-y-space-sm">
+<div class="relative w-full aspect-video rounded-lg overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Film director discussing creative score brief in a screening room, film projection on massive cinematic screen, dark luxury aesthetics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3nN12HcprGt3B13rfp1-dpHMhDkrjKHrmciXVZToZGYUVeO03Rn0729B3glIwG7cqS2H3jy4WXb3coekcLv9zPxrJ7MEQPA6oYkMNiA9pjEWkFZMWzCgAXbB2yoIFgmtq5xG9fHW5f2lnuihX09txh-NBt7V_HiIGgNafgTBtE7A_DVYyDcmDX8io_PDBAm97meormC3yxKMcltmGO80xPHGDytLzPfrRs_BYGWQ"/>
+<span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-surface-container-lowest/80 font-label-sm text-label-sm text-tertiary">EPISODE 41</span>
+<span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-surface-container-lowest/90 font-mono text-[11px] text-on-surface">1h 12m</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-2 py-0.5 rounded bg-surface-variant font-label-sm text-label-sm text-secondary">SYNC LICENSING DECODED</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+              When The Director Rejects Your 30-Piece String Stems
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              Handling radical revision notes 48 hours before cinema delivery and how to maintain creative sanity under executive studio pressure.
+            </p>
+</div>
+<div class="pt-space-xs flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">GUEST: DEVASHISH M.</span>
+<a class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary hover:underline" href="https://open.spotify.com/episode/0UnRChrHsLwiHxdsdSQgzv" rel="noreferrer" target="_blank">
+              LISTEN CUE <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Episode Card 6 -->
+<article class="episode-card group rounded-xl bg-surface-container p-space-md flex flex-col justify-between space-y-space-md hover:bg-surface-container-high transition-all shadow-md" data-category="tech">
+<div class="space-y-space-sm">
+<div class="relative w-full aspect-video rounded-lg overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Top down view of FL Studio mixer console with plugins FabFilter Pro Q 3 and Serum visible on high resolution ultra wide monitors in a treated studio." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCu1_WdUPIKu3vUaEL21o-Sc6xmFNMjqhfLl1NivK4np84Sd2gpIrTxuvei_NdqYS6gwupV8qlL-KrnOIuPl5ps-_WAgSZBgxByA12hiSz0zuUEb11DVE3vWLe4y-x1aPaOTyo-p_oL42hI3iAnPXR_KP7nEiCJDkW7kjpf2Ko7fywA1dOH2Fz-kbmRHjArf7Y5yREDXQfht0m7wnuuWVUZQaGcbhTQaAZY09gysOs"/>
+<span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-surface-container-lowest/80 font-label-sm text-label-sm text-tertiary">EPISODE 40</span>
+<span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-surface-container-lowest/90 font-mono text-[11px] text-on-surface">1h 20m</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-2 py-0.5 rounded bg-surface-variant font-label-sm text-label-sm text-tertiary">MUSIC PRODUCTION SECRETS</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+              Why Your Mix Sounds Tiny on iPhone Speakers (Monophonic Check)
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              Mastering tricks for TikTok, Reels, and low-fidelity smartphone transducers without sacrificing broad stereo width in high-end club environments.
+            </p>
+</div>
+<div class="pt-space-xs flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">GUEST: MASTERING LAB LA</span>
+<a class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary hover:underline" href="https://open.spotify.com/episode/0UnRChrHsLwiHxdsdSQgzv" rel="noreferrer" target="_blank">
+              LISTEN CUE <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</article>
+</div>
+<!-- Load More Trigger -->
+<div class="w-full text-center pt-space-md">
+<a class="inline-flex items-center gap-2 px-space-xl py-3 rounded bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md uppercase tracking-wider transition-colors shadow-sm" href="https://youtube.com/@donttellanyonemusicpodcast" rel="noreferrer" target="_blank">
+<span>View All 46 Episodes On YouTube</span>
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Community, Discord & Live Broadcast Announcements -->
+<section class="w-full px-gutter py-space-xl bg-surface-container-lowest">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Discord Community Hub (7 cols) -->
+<div class="lg:col-span-7 rounded-2xl bg-surface-container p-space-lg flex flex-col justify-between space-y-space-md shadow-xl relative overflow-hidden">
+<div class="absolute -top-16 -right-16 w-60 h-60 bg-secondary/10 rounded-full blur-[80px] pointer-events-none"></div>
+<div class="space-y-space-sm relative z-10">
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#5865F2]/20 text-[#5865F2] font-label-sm text-label-sm font-bold uppercase">
+<span class="material-symbols-outlined text-[16px]">forum</span> Discord Producer Syndicate
+            </span>
+<span class="flex items-center gap-1.5 font-label-sm text-label-sm text-tertiary">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span> 1,420 ONLINE
+            </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">The 'Don't Tell Anyone' Inner Circle</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+            Join the vetted community of 7,800+ electronic music producers, sync directors, and sound designers. Share unreleased FL Studio project files, get honest mix feedback from Reapecks, and join monthly live roast sessions.
+          </p>
+<!-- Community Perks Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm pt-2">
+<div class="p-3 rounded-lg bg-surface-container-low flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px]">hub</span>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface block font-bold">Unreleased Stem Exchange</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">FL Studio, Ableton, &amp; Logic stems shared weekly.</span>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-low flex items-start gap-3">
+<span class="material-symbols-outlined text-tertiary text-[22px]">live_tv</span>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface block font-bold">Monthly Discord Stage Q&amp;A</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Ask podcast guests follow-up questions unedited.</span>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex flex-col sm:flex-row items-center gap-space-sm relative z-10">
+<a class="w-full sm:w-auto px-space-lg py-3 rounded bg-[#5865F2] hover:bg-[#4752c4] text-white font-label-md text-label-md uppercase tracking-wider text-center transition-all shadow-md flex items-center justify-center gap-2" href="https://discord.com" rel="noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">group_add</span> Enter The Discord
+          </a>
+<span class="font-label-sm text-label-sm text-outline">Vetted producers, no spam tolerance.</span>
+</div>
+</div>
+<!-- YouTube Live Stream Schedule (5 cols) -->
+<div class="lg:col-span-5 rounded-2xl bg-surface-container p-space-lg flex flex-col justify-between space-y-space-md shadow-xl relative overflow-hidden">
+<div class="space-y-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#FF0000] text-[20px]">videocam</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Live Broadcast Schedule</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Interactive Studio Q&amp;A Sessions</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Reapecks goes live every other Sunday on YouTube breaking down current podcast topics and testing community audio plugins in real-time.
+          </p>
+<div class="space-y-space-xs pt-2">
+<!-- Event 1 -->
+<div class="p-3 rounded-lg bg-surface-container-low space-y-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-secondary font-bold">SUNDAY // 21:00 IST</span>
+<span class="text-tertiary">CONFIRMED</span>
+</div>
+<div class="font-body-md text-body-md text-on-surface font-semibold">Live Project Breakdown: Bollywood EDM Remix In FL Studio 21</div>
+<div class="font-label-sm text-label-sm text-outline">Live stem download link given exclusively to stream viewers</div>
+</div>
+<!-- Event 2 -->
+<div class="p-3 rounded-lg bg-surface-container-low space-y-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-outline font-mono">NEXT MONTH</span>
+<span class="text-outline">UPCOMING</span>
+</div>
+<div class="font-body-md text-body-md text-on-surface font-semibold">Roasting Listener Demos: Unvarnished Industry Feedback</div>
+<div class="font-label-sm text-label-sm text-outline">Submissions open in Discord channel #demo-roast</div>
+</div>
+</div>
+</div>
+<a class="w-full py-3 rounded bg-surface-container-high hover:bg-[#FF0000] hover:text-white text-on-surface font-label-sm text-label-sm uppercase tracking-wider text-center transition-colors flex items-center justify-center gap-2" href="https://youtube.com/@donttellanyonemusicpodcast" rel="noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">notifications_active</span> Set Broadcast Reminder
+        </a>
+</div>
+</div>
+</section>
+<!-- Guest Booking & Pitch Form Section -->
+<section class="w-full px-gutter py-space-xl bg-surface-container-low">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- Pitch Info Side -->
+<div class="lg:col-span-5 space-y-space-md">
+<div class="space-y-space-xs">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest block">Join The Transmission</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface uppercase tracking-tight font-bold">Want To Be On 'Don't Tell Anyone'?</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+            Pitch your story. We love speaking to unapologetic audio visionaries, disruptive tech developers, sync agents, underground tour managers, and artists with scars to share.
+          </p>
+</div>
+<!-- Criteria List -->
+<div class="space-y-3 pt-space-xs font-body-sm text-body-sm">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">verified</span>
+<div>
+<span class="text-on-surface font-bold">Unfiltered Honesty</span>
+<p class="text-on-surface-variant">We do not do sanitized PR press tours. Bring genuine behind-the-scenes realities.</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-tertiary text-[20px] shrink-0 mt-0.5">graphic_eq</span>
+<div>
+<span class="text-on-surface font-bold">Technical or Industry Substance</span>
+<p class="text-on-surface-variant">Whether it's audio architecture, legal IP battles, or touring endurance, bring actionable depth.</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">headset_mic</span>
+<div>
+<span class="text-on-surface font-bold">Studio or Clean Remote Audio Rig</span>
+<p class="text-on-surface-variant">Episodes are tracked in 4K multi-cam in Mumbai/LA or recorded over uncompressed Riverside.fm feeds.</p>
+</div>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container space-y-1">
+<div class="font-label-sm text-label-sm text-tertiary uppercase font-mono">DIRECT INBOX ACCESS</div>
+<div class="font-body-md text-body-md text-on-surface font-mono">podcast@reapecks.com</div>
+<div class="font-label-sm text-label-sm text-outline">Response time: ~48 studio business hours</div>
+</div>
+</div>
+<!-- Pitch Form Card -->
+<div class="lg:col-span-7 rounded-2xl bg-surface-container p-space-lg shadow-2xl">
+<form class="space-y-space-md" id="podcast-pitch-form" onsubmit="event.preventDefault(); alert('Transmission pitch received. The Reapecks Studio team will review your audio brief within 48 hours.'); this.reset();">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider block" for="pitch-name">Full Name / Artist Moniker *</label>
+<input class="w-full px-space-sm py-2.5 rounded bg-surface-container-low text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary" id="pitch-name" placeholder="e.g. Arjun / NeuroPulse" required="" type="text"/>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider block" for="pitch-email">Contact Email *</label>
+<input class="w-full px-space-sm py-2.5 rounded bg-surface-container-low text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary" id="pitch-email" placeholder="arjun@producerlab.com" required="" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider block" for="pitch-role">Primary Creative Domain</label>
+<select class="w-full px-space-sm py-2.5 rounded bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary" id="pitch-role">
+<option value="electronic-producer">Electronic Music Producer / DJ</option>
+<option value="film-composer">Film &amp; Game Media Composer</option>
+<option value="sync-supervisor">Music Supervisor / Sync Executive</option>
+<option value="ai-developer">AI Audio / DSP Software Developer</option>
+<option value="touring-manager">Touring / Festival Manager</option>
+<option value="other">Other Industry Maverick</option>
+</select>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider block" for="pitch-links">Catalog / Spotify / Reel Link *</label>
+<input class="w-full px-space-sm py-2.5 rounded bg-surface-container-low text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary" id="pitch-links" placeholder="https://open.spotify.com/artist/..." required="" type="url"/>
+</div>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider block" for="pitch-angle">What is the untold story or hot take you want to share? *</label>
+<textarea class="w-full px-space-sm py-2.5 rounded bg-surface-container-low text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary resize-none" id="pitch-angle" placeholder="Tell us the topic others are afraid to mention: contract disputes, festival gatekeeping, uncredited ghost writing, or breakneck breakthroughs..." required="" rows="4"></textarea>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-outline uppercase tracking-wider block">Recording Preference</label>
+<div class="grid grid-cols-2 gap-space-sm">
+<label class="flex items-center gap-2 p-2.5 rounded bg-surface-container-low cursor-pointer hover:bg-surface-container-high transition-colors">
+<input checked="" class="text-primary focus:ring-0" name="format" type="radio" value="in-person"/>
+<span class="font-body-sm text-body-sm text-on-surface">In-Person (Studio Mumbai / LA)</span>
+</label>
+<label class="flex items-center gap-2 p-2.5 rounded bg-surface-container-low cursor-pointer hover:bg-surface-container-high transition-colors">
+<input class="text-primary focus:ring-0" name="format" type="radio" value="remote"/>
+<span class="font-body-sm text-body-sm text-on-surface">Remote (HD Riverside Studio)</span>
+</label>
+</div>
+</div>
+<button class="w-full py-3.5 rounded bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-wider hover:bg-primary hover:text-on-primary transition-all shadow-md flex items-center justify-center gap-2" type="submit">
+<span class="material-symbols-outlined text-[20px]">send</span> Transmit Guest Pitch
+          </button>
+</form>
+</div>
+</div>
+</section>
+<!-- Interactive JavaScript for Category Filtering & Dynamic Search -->
+<script>
+    (function initPodcastScreen() {
+      const searchInput = document.getElementById('episode-search');
+      const filterButtons = document.querySelectorAll('#filter-pills .filter-btn');
+      const episodeCards = document.querySelectorAll('#episodes-grid .episode-card');
+
+      let currentFilter = 'all';
+      let currentQuery = '';
+
+      function applyFilterAndSearch() {
+        episodeCards.forEach(card => {
+          const category = card.getAttribute('data-category');
+          const title = card.querySelector('h3').textContent.toLowerCase();
+          const desc = card.querySelector('p').textContent.toLowerCase();
+
+          const matchesCategory = (currentFilter === 'all' || category === currentFilter);
+          const matchesQuery = (title.includes(currentQuery) || desc.includes(currentQuery));
+
+          if (matchesCategory && matchesQuery) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      }
+
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterButtons.forEach(b => {
+            b.classList.remove('bg-primary-container', 'text-on-primary-container', 'active');
+            b.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+          });
+          btn.classList.add('bg-primary-container', 'text-on-primary-container', 'active');
+          btn.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+
+          currentFilter = btn.getAttribute('data-filter');
+          applyFilterAndSearch();
+        });
+      });
+
+      if (searchInput) {
+        searchInput.addEventListener('input', (e) => {
+          currentQuery = e.target.value.toLowerCase().trim();
+          applyFilterAndSearch();
+        });
+      }
+    })();
+  </script>
+</div></main><aside class="fixed bottom-0 left-0 w-full z-40 bg-surface-container-lowest/90 backdrop-blur-2xl shadow-[0_-8px_32px_rgba(0,0,0,0.8)]"><div class="h-24 w-full px-gutter flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-md min-w-[240px] max-w-[320px] shrink-0"><div class="relative w-12 h-12 rounded bg-surface-container-high overflow-hidden shrink-0 flex items-center justify-center"><span class="material-symbols-outlined text-secondary animate-pulse">album</span><div class="absolute inset-0 bg-primary/10"></div></div><div class="overflow-hidden"><div class="flex items-center gap-space-xs"><span class="font-label-sm text-label-sm text-tertiary uppercase">Live Stream Master</span><span class="w-1 h-1 rounded-full bg-tertiary"></span><span class="font-label-sm text-label-sm text-on-surface-variant">FL Studio 21 + AI Rig</span></div><div class="font-headline-sm text-body-md font-bold truncate text-on-surface">Neon Monsoon</div><div class="font-label-sm text-label-sm truncate text-on-surface-variant">Reapecks (FL Studio / AI Mastered)</div></div></div><div class="flex-1 max-w-2xl flex flex-col items-center justify-center gap-1"><div class="flex items-center gap-space-md"><button aria-label="Previous Cue" class="text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">skip_previous</span></button><button aria-label="Rewind 10 Seconds" class="text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">replay_10</span></button><button aria-label="Play or Pause Master Track" class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center hover:bg-secondary-container hover:text-on-secondary-container transition-all shadow-[0_0_16px_rgba(0,238,252,0.4)]" type="button"><span class="material-symbols-outlined text-[24px]">play_arrow</span></button><button aria-label="Forward 10 Seconds" class="text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">forward_10</span></button><button aria-label="Next Cue" class="text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">skip_next</span></button></div><div class="w-full flex items-center gap-space-sm"><span class="font-label-sm text-label-sm text-on-surface-variant font-mono">01:42</span><div class="relative flex-1 h-6 flex items-center gap-0.5 cursor-pointer group"><div class="h-2 w-1 rounded-sm bg-secondary"></div><div class="h-4 w-1 rounded-sm bg-secondary"></div><div class="h-5 w-1 rounded-sm bg-secondary"></div><div class="h-3 w-1 rounded-sm bg-secondary"></div><div class="h-6 w-1 rounded-sm bg-secondary"></div><div class="h-4 w-1 rounded-sm bg-secondary"></div><div class="h-2 w-1 rounded-sm bg-secondary"></div><div class="h-5 w-1 rounded-sm bg-secondary"></div><div class="h-3 w-1 rounded-sm bg-secondary"></div><div class="h-5 w-1 rounded-sm bg-primary"></div><div class="h-6 w-1 rounded-sm bg-primary"></div><div class="h-4 w-1 rounded-sm bg-primary"></div><div class="h-2 w-1 rounded-sm bg-surface-variant"></div><div class="h-3 w-1 rounded-sm bg-surface-variant"></div><div class="h-5 w-1 rounded-sm bg-surface-variant"></div><div class="h-4 w-1 rounded-sm bg-surface-variant"></div><div class="h-2 w-1 rounded-sm bg-surface-variant"></div><div class="h-6 w-1 rounded-sm bg-surface-variant"></div><div class="h-3 w-1 rounded-sm bg-surface-variant"></div><div class="h-1 w-1 rounded-sm bg-surface-variant"></div><div class="h-4 w-1 rounded-sm bg-surface-variant"></div><div class="h-5 w-1 rounded-sm bg-surface-variant"></div><div class="h-3 w-1 rounded-sm bg-surface-variant"></div><div class="h-2 w-1 rounded-sm bg-surface-variant"></div><div class="h-5 w-1 rounded-sm bg-surface-variant"></div><div class="h-4 w-1 rounded-sm bg-surface-variant"></div><div class="h-2 w-1 rounded-sm bg-surface-variant"></div><div class="h-3 w-1 rounded-sm bg-surface-variant"></div><div class="h-6 w-1 rounded-sm bg-surface-variant"></div><div class="h-2 w-1 rounded-sm bg-surface-variant"></div></div><span class="font-label-sm text-label-sm text-on-surface-variant font-mono">03:48</span></div></div><div class="hidden md:flex items-center gap-space-md shrink-0 justify-end"><a class="flex items-center gap-1.5 px-space-sm py-1 rounded bg-surface-container-high text-on-surface-variant hover:text-secondary text-label-sm font-label-sm transition-colors" data-path="podcast-dont-tell-anyone" href="#"><span class="material-symbols-outlined text-[16px]">podcasts</span>Podcasts</a><a class="flex items-center gap-1.5 px-space-sm py-1 rounded bg-surface-container-high text-on-surface-variant hover:text-[#1DB954] text-label-sm font-label-sm transition-colors" href="https://open.spotify.com" rel="noreferrer" target="_blank"><span class="material-symbols-outlined text-[16px]">open_in_new</span>Spotify</a><div class="flex items-center gap-1 text-on-surface-variant"><span class="material-symbols-outlined text-[18px]">volume_up</span><div class="w-16 h-1 rounded-full bg-surface-variant overflow-hidden"><div class="w-3/4 h-full bg-tertiary"></div></div></div></div></div></aside><footer class="w-full bg-surface-container-lowest py-space-xl text-on-surface-variant"><div class="w-full px-gutter grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-xl pb-space-lg"><div class="space-y-space-md"><div class="flex items-center gap-space-sm"><span class="font-headline-md text-headline-md text-on-surface tracking-tight uppercase font-bold">Reapecks</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Architecting high-octane electronic anthems, cinematic media scores, and AI-accelerated audio synthesis pipelines for world-class games, cinema, and festival stages.</p><div class="flex items-center gap-space-xs pt-space-xs"><a aria-label="Spotify" class="p-2 rounded bg-surface-container-low text-on-surface-variant hover:text-tertiary hover:bg-surface-container-high transition-all" href="https://spotify.com" rel="noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">audio_file</span></a><a aria-label="YouTube" class="p-2 rounded bg-surface-container-low text-on-surface-variant hover:text-error hover:bg-surface-container-high transition-all" href="https://youtube.com" rel="noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">video_library</span></a><a aria-label="Podcast Episodes" class="p-2 rounded bg-surface-container-low text-on-surface-variant hover:text-secondary hover:bg-surface-container-high transition-all" data-path="podcast-dont-tell-anyone" href="#"><span class="material-symbols-outlined text-[18px]">mic</span></a></div></div><div class="space-y-space-sm"><div class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider">Sync &amp; Media Licensing</div><ul class="space-y-space-xs font-body-sm text-body-sm"><li><span class="text-tertiary font-label-sm">DIRECT:</span> sync@reapecks.com</li><li><span class="text-primary font-label-sm">REP:</span> Los Angeles / Mumbai Operations</li><li><span class="text-secondary font-label-sm">TURNAROUND:</span> 24h STEM Delivery / Custom Stems</li><li><a class="text-secondary hover:underline inline-flex items-center gap-1 pt-1" data-path="sync-licensing-and-booking" href="#">Request Reel Access <span class="material-symbols-outlined text-[14px]">arrow_forward</span></a></li></ul></div><div class="space-y-space-sm"><div class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider">FL Studio &amp; AI Stems</div><p class="font-body-sm text-body-sm text-on-surface-variant">Subscribe for exclusive patch libraries, Neural DSP rack presets, royalty-free Indian folk/EDM stems, and masterclass breakdowns.</p><div class="flex items-center gap-space-xs"><input class="w-full px-space-sm py-2 rounded bg-surface-container-high text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-secondary" placeholder="producer@domain.com" type="email"/><button class="px-space-md py-2 rounded bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase hover:bg-primary hover:text-on-primary transition-colors shrink-0" type="button">Join</button></div></div><div class="space-y-space-sm"><div class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider">Official Platforms</div><ul class="space-y-space-xs font-body-sm text-body-sm"><li><a class="hover:text-primary transition-colors" data-path="music-and-discography" href="#">Spotify Artist Profile &amp; Playlists</a></li><li><a class="hover:text-secondary transition-colors" data-path="ai-and-studio-tech" href="#">YouTube FL Studio Breakdown Lab</a></li><li><a class="hover:text-tertiary transition-colors" data-path="podcast-dont-tell-anyone" href="#">Don't Tell Anyone Podcast HQ</a></li><li><a class="hover:text-on-surface transition-colors" data-path="live-and-tour" href="#">Bandsintown &amp; Tour Dates</a></li></ul></div></div><div class="w-full px-gutter pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md"><p class="font-label-sm text-label-sm text-outline">© 2024 Reapecks Audio Labs. All Master Rights, FL Presets &amp; Sync Scores Reserved.</p><div class="flex items-center gap-space-lg font-label-sm text-label-sm text-outline"><a class="hover:text-on-surface transition-colors" href="#">Licensing Terms</a><a class="hover:text-on-surface transition-colors" href="#">Stem Agreement</a><a class="hover:text-on-surface transition-colors" href="#">Privacy Policy</a></div></div></footer></body></html>
