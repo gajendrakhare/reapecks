@@ -1,12 +1,16 @@
 # Copied into the `cpanel` branch as .cpanel.yml by .github/workflows/build-cpanel.yml.
-# cPanel → Git Version Control → "Deploy HEAD Commit" runs these tasks:
-# copy the built site into the Node.js app folder, then restart the app.
+# cPanel → Git Version Control → "Deploy HEAD Commit" runs these tasks.
 #
-# APPDIR must match "Application root" in cPanel → Setup Node.js App.
+# Layout on the server (CloudLinux "Setup Node.js App", Application root = reapecks-app, startup file = server.js):
+#   ~/reapecks-app/server.js   tiny wrapper → require("./app/server.js")
+#   ~/reapecks-app/app/        the built site (has its own node_modules — CloudLinux forbids a real
+#                              node_modules folder in the app root, so the build lives one level down)
+#   ~/reapecks-app/tmp/restart.txt   touched to restart the app
 ---
 deployment:
   tasks:
     - export APPDIR=$HOME/reapecks-app
-    - /bin/mkdir -p $APPDIR/tmp
-    - /usr/bin/rsync -a --delete --exclude=.git --exclude=.cpanel.yml --exclude=tmp --exclude=stderr.log --exclude=.htaccess --exclude=.env ./ $APPDIR/
+    - /bin/mkdir -p $APPDIR/app $APPDIR/tmp
+    - /usr/bin/rsync -a --delete --exclude=.git --exclude=.cpanel.yml ./ $APPDIR/app/
+    - /bin/echo 'require("./app/server.js");' > $APPDIR/server.js
     - /bin/touch $APPDIR/tmp/restart.txt

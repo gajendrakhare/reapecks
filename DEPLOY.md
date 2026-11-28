@@ -22,6 +22,46 @@ Workflow: `.github/workflows/build-cpanel.yml`. cPanel tasks: `deploy-cpanel.yml
 
 ---
 
+## Terminal se deploy (WHM → Terminal, root)
+
+Server pe **doosri live sites** bhi hain, isliye har command sirf `reapecks` account ke andar chalta hai.
+Apache restart, EasyApache ya server-wide setting kuch nahi chhuta.
+
+**Layout:** `~/reapecks-app/server.js` ek chhoti file hai jo `require("./app/server.js")` karti hai, aur build `~/reapecks-app/app/` me rehta hai.
+Wajah: CloudLinux app ke main folder me asli `node_modules` allow nahi karta.
+
+```bash
+SEL=/usr/sbin/cloudlinux-selector
+
+# 1) Check (sirf padhta hai)
+$SEL get --json --interpreter=nodejs --user=reapecks
+
+# 2) Node.js app banao (sirf reapecks.com ki .htaccess badalti hai)
+$SEL create --json --interpreter=nodejs --user=reapecks --app-root=reapecks-app \
+  --app-uri=/ --version=22 --app-mode=production --startup-file=server.js --domain=reapecks.com
+
+# 3) GitHub se build laao aur deploy karo (reapecks user ke roop me)
+runuser -u reapecks -- bash -lc 'git clone -q -b cpanel --single-branch https://github.com/gajendrakhare/reapecks.git ~/repositories/reapecks && bash ~/repositories/reapecks/server-deploy.sh'
+
+# 4) Email settings (SMTP_PASS me naya app password)
+$SEL set --json --interpreter=nodejs --user=reapecks --app-root=reapecks-app --env-vars='{"NODE_ENV":"production","SITE_URL":"https://reapecks.com","SMTP_HOST":"smtp.gmail.com","SMTP_PORT":"465","SMTP_USER":"info@reapecks.com","SMTP_PASS":"NAYA_APP_PASSWORD","MAIL_FROM":"Reapecks <info@reapecks.com>","MAIL_TO":"info@reapecks.com"}'
+
+# 5) Restart (sirf ye app)
+$SEL restart --json --interpreter=nodejs --user=reapecks --app-root=reapecks-app
+
+# 6) SSL (sirf reapecks account) + https redirect
+/usr/local/cpanel/bin/autossl_check --user=reapecks
+uapi --user=reapecks SSL toggle_ssl_redirect_for_domains domains=reapecks.com state=1
+```
+
+**Har update** (GitHub Actions ✅ hone ke baad):
+```bash
+runuser -u reapecks -- bash -lc 'cd ~/repositories/reapecks && git fetch -q origin cpanel && git reset -q --hard origin/cpanel && bash server-deploy.sh'
+```
+`cpanel` branch har build pe naye sire se banti hai, isliye `git pull` ki jagah `fetch` + `reset --hard` use hota hai.
+
+---
+
 ## WHM server hai? Pehle Node.js support on karo
 
 cPanel me **Software** section dekho:
@@ -104,6 +144,8 @@ Usi screen pe **Environment variables → Add Variable**. Values apni `.env.loca
 | `MAIL_TO` | `info@reapecks.com` |
 
 **Save** dabao. Ye nahi daale to har form pe "message couldn't be sent" aayega.
+
+> Startup file `server.js` hi rakho. Deploy ek chhoti `server.js` banata hai jo `app/server.js` (asli build) chalati hai.
 
 ### Step 3: App folder khaali karo
 
