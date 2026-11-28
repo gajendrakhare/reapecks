@@ -21,6 +21,10 @@ fs.cpSync(standalone, outDir, { recursive: true });
 fs.cpSync(path.join(root, ".next", "static"), path.join(outDir, ".next", "static"), { recursive: true });
 fs.cpSync(path.join(root, "public"), path.join(outDir, "public"), { recursive: true });
 
+// cPanel "Application Manager" (Passenger, WHM servers without CloudLinux) starts app.js by default;
+// "Setup Node.js App" (CloudLinux) can use either. Both end up running Next's server.js.
+fs.writeFileSync(path.join(outDir, "app.js"), '// Entry point for Phusion Passenger / cPanel - runs the Next.js standalone server.\nrequire("./server.js");\n');
+
 // Secrets never go in the upload — set them as environment variables in cPanel instead.
 for (const f of fs.readdirSync(outDir)) if (f.startsWith(".env")) fs.rmSync(path.join(outDir, f));
 

@@ -22,9 +22,49 @@ Workflow: `.github/workflows/build-cpanel.yml`. cPanel tasks: `deploy-cpanel.yml
 
 ---
 
+## WHM server hai? Pehle Node.js support on karo
+
+cPanel me **Software** section dekho:
+- **"Setup Node.js App"** dikhta hai (CloudLinux): neeche "Pehli baar ka setup" seedha follow karo.
+- **"Application Manager"** dikhta hai, ya dono me se kuch nahi: pehle WHM me ye karo.
+
+**WHM → Software → EasyApache 4 → Currently Installed Packages → Customize**
+1. **Apache Modules** me `mod_passenger` (ea-ruby27-mod_passenger / ea-apache24-mod-passenger) **on** karo.
+2. **Additional Packages** me **`ea-nodejs22`** **on** karo. 22 na mile to 20.
+3. **Review → Provision.** 2-5 minute lagte hain.
+
+Ya WHM → **Terminal** me (AlmaLinux / Rocky / CloudLinux 8-9):
+```bash
+dnf install -y ea-apache24-mod-passenger ea-nodejs22
+/opt/cpanel/ea-nodejs22/bin/node -v     # v22.x aana chahiye
+```
+
+Phir **WHM → Feature Manager** me jis package pe reapecks.com account hai, usme **Application Manager** feature on ho.
+
+Application Manager wale server pe "Step 1" ki jagah ye karo, baaki steps (2-8) same hain:
+
+**cPanel → Software → Application Manager → Register Application**
+
+| Field | Value |
+|---|---|
+| Application Name | `reapecks` |
+| Deployment Domain | **reapecks.com** |
+| Base Application URL | `/` |
+| Application Path | `reapecks-app` |
+| Deployment Environment | **Production** |
+| Environment Variables | Step 2 wali 8 variables yahin "Add Variable" se daalo |
+
+**Deploy** dabao. Startup file ke liye build me `app.js` hai, Passenger use apne-aap chalata hai.
+Restart: `reapecks-app/tmp/restart.txt` touch hota hai, jo deploy (Step 5) khud karta hai. Ya Application Manager me app disable karke dobara enable karo.
+
+> Agar Passenger purane Node (10/16) se chalaye aur site na khule, to `reapecks-app/.htaccess` me ye line daalo:
+> `PassengerNodejs /opt/cpanel/ea-nodejs22/bin/node`
+
+---
+
 ## 0. Pehle ye check kar lo
 
-- [ ] cPanel me **Software → Setup Node.js App** aur **Files → Git™ Version Control** dono options hon.
+- [ ] cPanel me **Software → Setup Node.js App** (ya **Application Manager**, upar dekho) aur **Files → Git™ Version Control** options hon.
 - [ ] Node.js **20.9 ya usse naya** available ho (22 best).
 - [ ] Domain **reapecks.com** isi hosting pe point ho raha ho.
 - [ ] GitHub repo me **Actions** tab me "Build for cPanel" ✅ green ho, aur branch list me **`cpanel`** branch dikhe.
