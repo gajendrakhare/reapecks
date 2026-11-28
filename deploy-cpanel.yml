@@ -1,0 +1,12 @@
+# Copied into the `cpanel` branch as .cpanel.yml by .github/workflows/build-cpanel.yml.
+# cPanel → Git Version Control → "Deploy HEAD Commit" runs these tasks:
+# copy the built site into the Node.js app folder, then restart the app.
+#
+# APPDIR must match "Application root" in cPanel → Setup Node.js App.
+---
+deployment:
+  tasks:
+    - export APPDIR=$HOME/reapecks-app
+    - /bin/mkdir -p $APPDIR/tmp
+    - /usr/bin/rsync -a --delete --exclude=.git --exclude=.cpanel.yml --exclude=tmp --exclude=stderr.log --exclude=.htaccess --exclude=.env ./ $APPDIR/
+    - /bin/touch $APPDIR/tmp/restart.txt

@@ -1,0 +1,45 @@
+# Builds the site on every push to main and publishes the ready-to-run files to the `cpanel` branch.
+# cPanel (Git Version Control) pulls that branch and .cpanel.yml copies it into the Node.js app — see DEPLOY.md.
+name: Build for cPanel
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-cpanel
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # Same build as `npm run build:cpanel` locally → deploy/reapecks-cpanel/
+      - run: npm run build:cpanel
+
+      - name: Publish to the cpanel branch
+        working-directory: deploy/reapecks-cpanel
+        env:
+          SOURCE_MESSAGE: ${{ github.event.head_commit.message || 'manual build' }}
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cp ../../deploy-cpanel.yml .cpanel.yml
+          git init -q -b cpanel
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -f
+          git commit -q -m "Build ${GITHUB_SHA::7}: $(printf '%s' "$SOURCE_MESSAGE" | head -n1)"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" cpanel

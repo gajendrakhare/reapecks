@@ -3,61 +3,54 @@
 Ye site Next.js (Node.js) app hai, isliye ise cPanel ke **"Setup Node.js App"** se chalaya jaata hai.
 Sirf `public_html` me files daalne se ye nahi chalegi.
 
-Short me:
-1. Apne computer pe build karo, ek zip banegi.
-2. cPanel me Node.js app banao.
-3. Zip upload karke extract karo.
-4. Email settings daalo.
-5. Restart karo.
+## Kaise kaam karta hai
+
+```
+aap: git push (main)
+      │
+      ▼
+GitHub Actions ── site build karta hai ──► `cpanel` branch (ready-to-run files)
+                                                 │
+cPanel → Git Version Control → Update + Deploy ◄─┘
+      │   (.cpanel.yml files ko ~/reapecks-app me copy karke app restart karta hai)
+      ▼
+https://reapecks.com
+```
+
+Build GitHub pe hota hai, cPanel pe nahi. Shared hosting pe `next build` RAM kam hone se aksar fail ho jaata hai.
+Workflow: `.github/workflows/build-cpanel.yml`. cPanel tasks: `deploy-cpanel.yml`, jo `cpanel` branch me `.cpanel.yml` ban jaata hai.
 
 ---
 
 ## 0. Pehle ye check kar lo
 
-- [ ] cPanel me **Software → Setup Node.js App** option hona chahiye. Agar nahi hai to hosting company se Node.js support maango.
-- [ ] Usme **Node.js 20.9 ya usse naya** version hona chahiye. 22 ya 24 best hai. Next.js 16 purane version pe nahi chalta.
-- [ ] Domain **reapecks.com** isi hosting pe point ho raha ho (nameservers / A record).
-- [ ] Apne computer pe Node.js 20+ installed ho, aur project ki `.env.local` file (email settings) aapke paas safe ho.
-  `.env.local` GitHub pe **nahi** jaati, kyunki usme password hai.
+- [ ] cPanel me **Software → Setup Node.js App** aur **Files → Git™ Version Control** dono options hon.
+- [ ] Node.js **20.9 ya usse naya** available ho (22 best).
+- [ ] Domain **reapecks.com** isi hosting pe point ho raha ho.
+- [ ] GitHub repo me **Actions** tab me "Build for cPanel" ✅ green ho, aur branch list me **`cpanel`** branch dikhe.
+  Ye har `main` push ke baad 2-3 minute me apne-aap banta hai. Actions → *Build for cPanel* → **Run workflow** se haath se bhi chala sakte ho.
 
 ---
 
-## 1. Apne computer pe build banao
+## Pehli baar ka setup (sirf ek baar)
 
-Project folder me terminal kholo:
+### Step 1: Node.js app banao
 
-```bash
-npm install
-npm run build:cpanel
-```
-
-Isse ye zip banegi: **`deploy/reapecks-cpanel.zip`** (~6 MB).
-Isme sab kuch hai: `server.js`, zaroori `node_modules`, images aur CSS. Server pe `npm install` ki zarurat nahi padti.
-
-> Build server pe mat chalana. Shared hosting pe RAM kam hoti hai, aur `next build` wahan aksar fail ho jaata hai.
-
----
-
-## 2. cPanel me Node.js app banao
-
-**cPanel → Software → Setup Node.js App → + Create Application**
+**cPanel → Setup Node.js App → + Create Application**
 
 | Field | Value |
 |---|---|
-| Node.js version | **22.x** (ya 20.9+ / 24.x jo bhi available ho) |
+| Node.js version | **22.x** (ya 20.9+ / 24.x) |
 | Application mode | **Production** |
-| Application root | `reapecks-app` (server pe folder ka naam, `public_html` ke bahar) |
-| Application URL | **reapecks.com** (path khaali chhodo) |
+| Application root | `reapecks-app` |
+| Application URL | **reapecks.com** (path khaali) |
 | Application startup file | **`server.js`** |
 
-**Create** dabao. Phir app ko **Stop** kar do; files daalne ke baad start karenge.
+**Create** dabao.
 
----
+### Step 2: Environment variables (email settings)
 
-## 3. Environment variables (email settings)
-
-Usi app screen pe **Environment variables → Add Variable** se ye daalo.
-Values apni `.env.local` se copy karo:
+Usi screen pe **Environment variables → Add Variable**. Values apni `.env.local` se copy karo:
 
 | Name | Value |
 |---|---|
@@ -70,61 +63,82 @@ Values apni `.env.local` se copy karo:
 | `MAIL_FROM` | `Reapecks <info@reapecks.com>` |
 | `MAIL_TO` | `info@reapecks.com` |
 
-**Save** dabao.
+**Save** dabao. Ye nahi daale to har form pe "message couldn't be sent" aayega.
 
-> Ye nahi daale to har form pe error aayega: "message couldn't be sent".
+### Step 3: App folder khaali karo
 
----
+**File Manager → `reapecks-app`**. Settings → *Show Hidden Files* on karo.
+cPanel ki banayi default files (`app.js`, `package.json`, `public` wagairah) **delete** kar do. Folder khaali chhodo.
 
-## 4. Zip upload karke extract karo
+### Step 4: GitHub repo cPanel me clone karo
 
-1. **cPanel → Files → File Manager** kholo.
-2. Home folder me `reapecks-app` folder kholo (`/home/<cpanel-user>/reapecks-app`).
-3. cPanel ne yahan khud se `app.js`, `package.json`, `public` jaisi files banayi hongi. Folder me jo bhi hai, sab **delete** kar do.
-   `tmp`, `.htaccess` jaisi hidden cheezein dikhane ke liye *Settings → Show Hidden Files* on karo.
-4. **Upload** → `deploy/reapecks-cpanel.zip` chuno.
-5. Zip pe right-click → **Extract** → `/reapecks-app` me extract karo.
-6. Check karo: `server.js` seedha `reapecks-app/` ke andar hona chahiye, kisi subfolder me nahi. Saath me `.next/`, `node_modules/`, `public/` aur `package.json` bhi hone chahiye.
-7. Zip file delete kar do.
+**cPanel → Files → Git™ Version Control → Create**
 
-> "Run NPM Install" button **mat** dabana. `node_modules` pehle se zip me hai.
+| Field | Value |
+|---|---|
+| Clone a Repository | ✅ on |
+| Clone URL | `https://github.com/gajendrakhare/reapecks.git` |
+| Repository Path | `repositories/reapecks` |
+| Repository Name | `reapecks` |
 
----
+**Create** dabao.
 
-## 5. Start karo
+Ab branch badlo: **Manage** → **Basic Information** → **Checked-Out Branch** me **`cpanel`** chuno → **Update**.
 
-**Setup Node.js App → reapecks.com → Start** (ya **Restart**). Phir browser me **https://reapecks.com** kholo.
+> `main` branch me sirf source code hai, wo seedha nahi chalta. cPanel pe hamesha **`cpanel`** branch checked-out rehni chahiye.
 
----
+> Repository Path aur `reapecks-app` alag folders hain. Clone `repositories/reapecks` me rehta hai, aur deploy files ko `reapecks-app` me copy karta hai.
 
-## 6. SSL (https) aur redirect
+### Step 5: Deploy karo
 
-- **cPanel → Security → SSL/TLS Status → Run AutoSSL.** Free SSL ke liye.
-- **cPanel → Domains → reapecks.com → Force HTTPS Redirect** on karo.
+**Git Version Control → reapecks → Manage → Pull or Deploy** tab:
+1. **Update from Remote**: GitHub se latest build laata hai.
+2. **Deploy HEAD Commit**: files `~/reapecks-app` me copy karke app restart karta hai.
 
----
+"Last Deployment Information" me time aa jaaye to deploy ho gaya.
 
-## 7. Final test
+### Step 6: App start karo
+
+**Setup Node.js App → reapecks.com → Start App** (ya **Restart**).
+
+> "Run NPM Install" button **mat** dabana. Zaroori `node_modules` build me pehle se hain.
+
+### Step 7: SSL (https)
+
+- **SSL/TLS Status → Run AutoSSL.**
+- **Domains → reapecks.com → Force HTTPS Redirect** on karo.
+
+### Step 8: Test
 
 - [ ] Saare pages khulte hain: Home, About, Music, Services, Podcast, Contact.
-- [ ] Contact form bhejo. `info@reapecks.com` pe inquiry aaye, aur bhejne wale ko auto-reply.
-- [ ] Footer ka newsletter aur Podcast page ka pitch form bhi test karo.
-- [ ] WhatsApp button se chat khulti hai.
-- [ ] Music player preview chalata hai.
+- [ ] Contact form, newsletter aur podcast pitch bhejo. Mail `info@reapecks.com` pe aaye, aur sender ko auto-reply.
+- [ ] WhatsApp button aur music player chalte hain.
 
 ---
 
-## Baad me update kaise karein
+## Har update (roz ka kaam)
 
-1. Code badlo. Phir GitHub pe push karo:
+1. Code badlo aur push karo:
    ```bash
    git add -A
    git commit -m "kya badla"
    git push
    ```
-2. `npm run build:cpanel` chalao.
-3. File Manager me `reapecks-app` ki purani files delete karo (ya overwrite karo), nayi zip upload karke extract karo.
-4. **Setup Node.js App → Restart.**
+2. GitHub → **Actions** me "Build for cPanel" ✅ hone tak ruko (2-3 min).
+3. cPanel → **Git Version Control → reapecks → Manage → Pull or Deploy**:
+   **Update from Remote** → **Deploy HEAD Commit**.
+   App apne-aap restart ho jaata hai (`tmp/restart.txt`).
+
+Email settings dobara daalne ki zarurat nahi. Wo Node.js App me save rehti hain.
+
+---
+
+## Backup tareeka: zip upload (GitHub ke bina)
+
+1. Apne computer pe `npm run build:cpanel` chalao. `deploy/reapecks-cpanel.zip` banegi.
+2. File Manager → `reapecks-app` ki purani files delete karo → zip upload karo → **Extract**.
+   `server.js` seedha `reapecks-app/` me hona chahiye.
+3. Setup Node.js App → **Restart**.
 
 ---
 
@@ -132,9 +146,11 @@ Values apni `.env.local` se copy karo:
 
 | Problem | Kya karein |
 |---|---|
-| Site pe **503 / "Incorrect application"** | Node version 20.9+ hai? `server.js` folder ke root me hai? App ki log file dekho: `reapecks-app/stderr.log`, ya Node.js App screen pe log path. |
-| Purani site ya "Index of /" dikh raha hai | Domain ke `public_html` me purani `index.html` ya `.htaccess` ho sakti hai. Unhe hata do, aur check karo ki Application URL `reapecks.com` hi hai. |
-| Form pe "couldn't be sent" error | Environment variables check karo (step 3). Bahut se hosting providers Gmail SMTP (port 465/587) ko **block** karte hain. Pehle `SMTP_PORT=587` try karo. Phir bhi na chale to hosting support se bolo: *"please allow outgoing SMTP to smtp.gmail.com on port 465/587"*. |
-| Email Spam me jaa raha hai | Google Workspace me reapecks.com ke liye **SPF** aur **DKIM** on karo: Admin console → Apps → Gmail → Authenticate email. |
-| Images / CSS nahi dikh rahe | Zip `npm run build:cpanel` se hi bani ho. `.next/static` aur `public` folder `reapecks-app` me hone chahiye. |
-| Change ke baad bhi purani site dikh rahi hai | **Restart** dabao, phir browser me Ctrl+Shift+R. |
+| Actions ❌ red | Actions → failed run kholo, error padho. Aksar `npm ci` ya build ka error hota hai. Wahi error local `npm run build` me bhi aayega. |
+| "Deploy HEAD Commit" button grey / disabled | Checked-out branch **`cpanel`** honi chahiye, aur pehle **Update from Remote** karo. Repo me `.cpanel.yml` hona zaroori hai; wo `cpanel` branch me hota hai. |
+| Deploy log me `rsync: not found` | `deploy-cpanel.yml` me rsync line ki jagah `/bin/cp -R ./. $APPDIR/` likho, commit karke push karo. Ya hosting se rsync enable karwao. |
+| Site pe **503 / "Incorrect application"** | Node 20.9+ hai? `reapecks-app/server.js` maujood hai? Log: `reapecks-app/stderr.log`. |
+| Purani site ya "Index of /" dikh raha hai | `public_html` ki purani `index.html` / `.htaccess` hatao. Application URL `reapecks.com` hi ho. |
+| Form pe "couldn't be sent" | Step 2 ke variables check karo. `SMTP_PORT=587` try karo. Phir bhi na chale to hosting se kaho: *"allow outgoing SMTP to smtp.gmail.com on 465/587"*. |
+| Email Spam me | Google Workspace Admin → Gmail → Authenticate email: reapecks.com ke liye **SPF** + **DKIM** on karo. |
+| Change ke baad bhi purani site | Actions ✅ hua? cPanel me **Update from Remote** + **Deploy HEAD Commit** dono kiye? Phir Ctrl+Shift+R. |
