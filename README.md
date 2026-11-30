@@ -22,7 +22,9 @@ npm run build:cpanel         # upload-ready zip for cPanel → see DEPLOY.md
 | [YouTube @donttellanyonemusicpodcast](https://www.youtube.com/@donttellanyonemusicpodcast) | channel description, banner, logo, subscribers, video count, every episode (guest, length, views, date), clips |
 | [Instagram @therealreapecks](https://www.instagram.com/therealreapecks) | link only. Instagram doesn't share public data without a login. |
 
-- The pages refresh this data automatically **every hour** (`src/lib/sources.mjs`).
+- The pages refresh this data automatically **every 5 minutes** (`src/lib/sources.mjs`).
+- **YouTube uploads appear within about a minute:** YouTube pushes a notification to `/api/youtube-push` (WebSub). The subscription is renewed daily by `.github/workflows/youtube-push.yml`.
+- **New Spotify release?** Open `https://reapecks.com/api/refresh?key=<REFRESH_KEY>` to refresh immediately (Spotify has no push notifications).
 - If a platform is unreachable, the site falls back to the last snapshot in `src/data/real.json`. It never shows placeholders.
 - To refresh the snapshot by hand: `npm run fetch-data`
 - New releases and new episodes appear on the site by themselves.

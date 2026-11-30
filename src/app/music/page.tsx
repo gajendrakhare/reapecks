@@ -11,7 +11,7 @@ import { Section, SectionHeader, Stat, btnGhost, btnPrimary } from "@/components
 import { toPlayable } from "@/lib/playable";
 import { collaborators, getRealData } from "@/lib/real-data";
 
-export const revalidate = 3600;
+export const revalidate = 300; // 5 min - YouTube uploads refresh instantly via /api/youtube-push
 export const metadata: Metadata = {
   title: "Music",
   description: "Reapecks' most popular tracks on Spotify, with previews, release dates and collaborators.",

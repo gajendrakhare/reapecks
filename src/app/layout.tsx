@@ -11,7 +11,7 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import { toPlayable } from "@/lib/playable";
 import { getRealData } from "@/lib/real-data";
 
-export const revalidate = 3600;
+export const revalidate = 300; // 5 min - YouTube uploads refresh instantly via /api/youtube-push
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL ?? "http://localhost:3000"),

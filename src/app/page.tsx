@@ -11,7 +11,7 @@ import { fmtDate } from "@/lib/format";
 import { toPlayable } from "@/lib/playable";
 import { collaborators, fullEpisodes, getRealData, guests } from "@/lib/real-data";
 
-export const revalidate = 3600;
+export const revalidate = 300; // 5 min - YouTube uploads refresh instantly via /api/youtube-push
 
 const list = (xs: string[]) => (xs.length > 1 ? `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}` : xs[0] ?? "");
 /** "A, B, C, D and 10 more artists" */

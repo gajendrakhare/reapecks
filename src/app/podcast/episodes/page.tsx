@@ -5,7 +5,7 @@ import Visualizer from "@/components/fx/Visualizer";
 import { btnPrimary } from "@/components/ui";
 import { episodeViews, fullEpisodes, getRealData } from "@/lib/real-data";
 
-export const revalidate = 3600;
+export const revalidate = 300; // 5 min - YouTube uploads refresh instantly via /api/youtube-push
 export const metadata: Metadata = {
   title: "All episodes · Don't Tell Anyone",
   description: "Every episode of the Don't Tell Anyone (DTA) podcast hosted by Reapecks — search by guest, sort by newest or most viewed.",

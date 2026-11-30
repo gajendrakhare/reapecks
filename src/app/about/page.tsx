@@ -7,7 +7,7 @@ import Visualizer from "@/components/fx/Visualizer";
 import { Section, SectionHeader, Stat, btnGhost, btnPrimary } from "@/components/ui";
 import { collaborators, getRealData, guests } from "@/lib/real-data";
 
-export const revalidate = 3600;
+export const revalidate = 300; // 5 min - YouTube uploads refresh instantly via /api/youtube-push
 export const metadata: Metadata = {
   title: "About",
   description:

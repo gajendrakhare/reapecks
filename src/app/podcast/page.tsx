@@ -13,7 +13,7 @@ import { fmtDate, fmtDuration } from "@/lib/format";
 import { clips, episodeViews, fullEpisodes, getRealData, guests } from "@/lib/real-data";
 import type { Track } from "@/lib/tracks";
 
-export const revalidate = 3600;
+export const revalidate = 300; // 5 min - YouTube uploads refresh instantly via /api/youtube-push
 export const metadata: Metadata = {
   title: "Podcast: Don't Tell Anyone",
   description: "Don't Tell Anyone (DTA) Podcast — conversations with producers about the music industry. Every episode, on YouTube and Spotify.",

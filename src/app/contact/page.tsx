@@ -6,7 +6,7 @@ import Spotlight from "@/components/fx/Spotlight";
 import Visualizer from "@/components/fx/Visualizer";
 import { collaborators, getRealData, guests } from "@/lib/real-data";
 
-export const revalidate = 3600;
+export const revalidate = 300; // 5 min - YouTube uploads refresh instantly via /api/youtube-push
 export const metadata: Metadata = {
   title: "Contact",
   description: "Hire Reapecks for EDM music production, ghost production, mixing & mastering, remixes, DJ bookings and more.",

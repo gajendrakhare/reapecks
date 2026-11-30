@@ -1,6 +1,7 @@
 // Fetches Reapecks' real, public data from the official profiles.
 // Used by `npm run fetch-data` (writes the src/data/real.json snapshot) and by the site at runtime
-// (refreshed hourly; the snapshot is the fallback if a platform changes its page format).
+// (refreshed every 5 minutes, and instantly when a YouTube video is uploaded; the snapshot is the
+// fallback if a platform changes its page format).
 //
 // Sources (public, no login):
 //   Spotify artist  https://open.spotify.com/artist/1cJDuxx4WeP2RvwWZX7Ohq
@@ -25,13 +26,18 @@ const CRAWLER_UA = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.c
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+/** Platform data is re-fetched at most this often. YouTube uploads also refresh it instantly (see /api/youtube-push). */
+export const REFRESH_SECONDS = 300;
+/** Cache tag on every platform request, so the site can be refreshed on demand (src/lib/refresh.ts). */
+export const DATA_TAG = "real-data";
+
 /** GET with retries (platforms occasionally refuse bursts of requests). */
 async function get(url, ua = BROWSER_UA, tries = 3) {
   for (let i = 1; ; i++) {
     try {
       const res = await fetch(url, {
         headers: { "user-agent": ua, "accept-language": "en-US,en;q=0.9" },
-        next: { revalidate: 3600 },
+        next: { revalidate: REFRESH_SECONDS, tags: [DATA_TAG] },
         signal: AbortSignal.timeout(15000),
       });
       if (!res.ok) throw new Error(`${res.status} ${url}`);
