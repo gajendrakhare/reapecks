@@ -22,10 +22,10 @@ export default function TrackCard({ t }: { t: SpotifyTrack }) {
           <span>{fmtYear(t.release) ?? "Single"}</span>
           <span>{mmss(t.durationMs)}</span>
         </div>
-        <h3 className="font-headline-sm text-headline-sm text-on-surface font-bold truncate group-hover:text-secondary transition-colors" title={t.title}>
+        <h3 className="notranslate font-headline-sm text-headline-sm text-on-surface font-bold truncate group-hover:text-secondary transition-colors" translate="no" title={t.title}>
           {t.title}
         </h3>
-        <p className="font-body-sm text-body-sm text-on-surface-variant truncate" title={t.artists.join(", ")}>
+        <p className="notranslate font-body-sm text-body-sm text-on-surface-variant truncate" translate="no" title={t.artists.join(", ")}>
           {others.length ? `with ${others.join(", ")}` : "Reapecks"}
         </p>
         <a href={t.url} target="_blank" rel="noreferrer" className="mt-auto pt-space-sm inline-flex items-center gap-1 font-label-sm text-label-sm uppercase text-on-surface-variant hover:text-[#1DB954] transition-colors">

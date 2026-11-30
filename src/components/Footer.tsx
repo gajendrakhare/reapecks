@@ -1,5 +1,6 @@
 import Link from "next/link";
 import PlatformLogo from "@/components/PlatformLogo";
+import VisitorCount from "@/components/VisitorCount";
 import { CONTACT, NAV, PODCAST_SPOTIFY_URL, STREAMING } from "@/lib/site";
 
 const PLATFORMS = [
@@ -114,7 +115,10 @@ export default function Footer({ fetchedAt }: { fetchedAt?: string }) {
       </div>
 
       <div className="relative max-w-[1920px] mx-auto px-gutter-mobile sm:px-gutter border-t border-white/[0.06] pt-space-md pb-28 sm:pb-32 flex flex-col-reverse lg:flex-row items-center justify-between gap-space-sm text-center lg:text-left">
-        <p className="font-label-sm text-label-sm text-outline">© {new Date().getFullYear()} Reapecks. All rights reserved.</p>
+        <div className="flex flex-col sm:flex-row items-center gap-x-space-md gap-y-1">
+          <p className="font-label-sm text-label-sm text-outline">© {new Date().getFullYear()} Reapecks. All rights reserved.</p>
+          <VisitorCount />
+        </div>
         {fetchedAt && (
           <p className="font-label-sm text-label-sm text-outline">
             Stats from Spotify &amp; YouTube · updated {new Date(fetchedAt).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Asia/Kolkata" })} IST

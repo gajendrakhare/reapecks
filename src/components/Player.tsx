@@ -185,8 +185,8 @@ export default function Player({ tracks }: { tracks: Track[] }) {
               <span className="font-label-sm text-label-sm text-tertiary uppercase truncate">{playing ? "On Air" : track.tag}</span>
               <span className={`w-1 h-1 rounded-full shrink-0 ${playing ? "bg-tertiary animate-pulse" : "bg-outline"}`} />
             </div>
-            <div className="font-headline-sm text-body-md font-bold truncate text-on-surface">{track.title}</div>
-            <div className="font-label-sm text-label-sm truncate text-on-surface-variant">{track.artist}</div>
+            <div className="notranslate font-headline-sm text-body-md font-bold truncate text-on-surface" translate="no">{track.title}</div>
+            <div className="notranslate font-label-sm text-label-sm truncate text-on-surface-variant" translate="no">{track.artist}</div>
           </div>
         </div>
 

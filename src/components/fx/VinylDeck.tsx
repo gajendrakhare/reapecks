@@ -84,8 +84,8 @@ export default function VinylDeck({ track, caption }: { track: Track; caption: s
           {playing ? <EqBars /> : <span className="w-1.5 h-1.5 rounded-full bg-tertiary" />}
           {playing ? "Now playing" : caption}
         </div>
-        <div className="font-headline-sm text-headline-sm text-on-surface truncate">{track.title}</div>
-        <div className="font-body-sm text-body-sm text-on-surface-variant truncate">{track.artist}</div>
+        <div className="notranslate font-headline-sm text-headline-sm text-on-surface truncate" translate="no">{track.title}</div>
+        <div className="notranslate font-body-sm text-body-sm text-on-surface-variant truncate" translate="no">{track.artist}</div>
       </div>
     </div>
   );

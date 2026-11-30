@@ -40,7 +40,7 @@ export default function CoverFan({ tracks }: { tracks: SpotifyTrack[] }) {
                   <div className="absolute bottom-0 inset-x-0 p-space-md flex items-end justify-between gap-space-sm">
                     <div className="min-w-0">
                       <div className="font-label-sm text-label-sm text-tertiary uppercase">#1 on Spotify</div>
-                      <div className="font-headline-sm text-headline-sm text-on-surface truncate">{t.title}</div>
+                      <div className="notranslate font-headline-sm text-headline-sm text-on-surface truncate" translate="no">{t.title}</div>
                     </div>
                     {t.previewUrl && <PlayButton track={toPlayable(t)} />}
                   </div>

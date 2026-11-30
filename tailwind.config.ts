@@ -44,8 +44,9 @@ const config: Config = {
         "body-md": ["16px", { lineHeight: "26px", letterSpacing: "0em", fontWeight: "400" }],
         "label-lg": ["15px", { lineHeight: "22px", letterSpacing: "0.05em", fontWeight: "700" }],
         "label-sm": ["12px", { lineHeight: "16px", letterSpacing: "0.06em", fontWeight: "400" }],
-        "headline-lg-mobile": ["30px", { lineHeight: "36px", letterSpacing: "-0.015em", fontWeight: "700" }],
-        "headline-xl-mobile": ["40px", { lineHeight: "44px", letterSpacing: "-0.02em", fontWeight: "800" }],
+        // fluid on phones so long uppercase words ("PRODUCTION") never overflow a 320–440px screen
+        "headline-lg-mobile": ["clamp(24px, 7.5vw, 30px)", { lineHeight: "1.2", letterSpacing: "-0.015em", fontWeight: "700" }],
+        "headline-xl-mobile": ["clamp(24px, 8vw, 40px)", { lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "800" }],
         "headline-xl": ["64px", { lineHeight: "68px", letterSpacing: "-0.03em", fontWeight: "800" }],
         "headline-md": ["28px", { lineHeight: "34px", letterSpacing: "-0.01em", fontWeight: "700" }],
         "headline-lg": ["44px", { lineHeight: "50px", letterSpacing: "-0.02em", fontWeight: "700" }],

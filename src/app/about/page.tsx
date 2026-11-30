@@ -86,7 +86,7 @@ export default async function AboutPage() {
             </div>
             <div className="space-y-space-sm">
               <h1 className="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl uppercase leading-[0.95]">
-                <span className="bg-gradient-to-r from-primary via-secondary to-tertiary bg-clip-text text-transparent">Reapecks</span>
+                <span className="notranslate bg-gradient-to-r from-primary via-secondary to-tertiary bg-clip-text text-transparent" translate="no">Reapecks</span>
               </h1>
               <p className="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">a.k.a. Siddhartha K.</p>
             </div>
@@ -176,7 +176,7 @@ export default async function AboutPage() {
           <div className="space-y-space-md">
             <div className="p-space-lg rounded-xl bg-surface-container/70 border border-white/[0.06]">
               <span className="font-label-sm text-label-sm text-tertiary uppercase tracking-widest">Featured tracks</span>
-              <ul className="mt-space-sm divide-y divide-white/[0.06]">
+              <ul className="notranslate mt-space-sm divide-y divide-white/[0.06]" translate="no">
                 {featuredTracks.map((track, i) => (
                   <li key={track.title} className="flex items-baseline gap-space-sm py-3">
                     <span className="font-label-sm text-label-sm text-on-surface-variant w-6">{String(i + 1).padStart(2, "0")}</span>
@@ -311,10 +311,10 @@ export default async function AboutPage() {
               )}
               <div className="relative space-y-space-sm">
                 <span className="font-label-sm text-label-sm text-secondary uppercase">Featured track</span>
-                <h3 className="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg uppercase leading-none">
+                <h3 className="notranslate font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg uppercase leading-none" translate="no">
                   {latestTrack.title}
                 </h3>
-                <p className="font-body-sm text-body-sm text-on-surface-variant">
+                <p className="notranslate font-body-sm text-body-sm text-on-surface-variant" translate="no">
                   {latestTrack.artists.join(", ")}
                   {latestTrack.release ? ` · ${latestTrack.release.slice(0, 4)}` : ""}
                 </p>
@@ -343,7 +343,7 @@ export default async function AboutPage() {
                   <span className="absolute top-3 right-3 w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
                     <span className="material-symbols-outlined text-[20px]">play_arrow</span>
                   </span>
-                  <span className="absolute left-3 right-3 bottom-3 font-label-md text-label-md text-white uppercase truncate">{track.title}</span>
+                  <span className="notranslate absolute left-3 right-3 bottom-3 font-label-md text-label-md text-white uppercase truncate" translate="no">{track.title}</span>
                 </a>
               ))}
             </div>

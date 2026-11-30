@@ -12,7 +12,8 @@ export default function Marquee({ items, label }: { items: { text: string; tone:
     </ul>
   );
   return (
-    <div className="rpk-marquee relative overflow-hidden py-space-md border-y border-white/[0.06] bg-surface-container-lowest/80" aria-label={label}>
+    // names (artists, guests, genres) are never machine-translated
+    <div className="rpk-marquee notranslate relative overflow-hidden py-space-md border-y border-white/[0.06] bg-surface-container-lowest/80" translate="no" aria-label={label}>
       <div className="rpk-marquee-track flex w-max">
         {row(false)}
         {row(true)}

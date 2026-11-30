@@ -71,7 +71,8 @@ export default function ServicesPage() {
               <span className="w-1.5 h-1.5 rounded-full bg-tertiary animate-pulse" />
               Available for new projects
             </span>
-            <h1 className="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl uppercase leading-[0.95]">
+            {/* "PRODUCTION" is the widest word on the site — a smaller fluid size keeps it on one line down to 320px */}
+            <h1 className="font-headline-xl-mobile text-[clamp(22px,7.2vw,40px)] font-extrabold tracking-[-0.02em] md:font-headline-xl md:text-headline-xl uppercase leading-[0.95]">
               EDM music
               <br />
               <span className="bg-gradient-to-r from-primary via-secondary to-tertiary bg-clip-text text-transparent">production services</span>

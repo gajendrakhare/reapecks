@@ -6,6 +6,8 @@
   html, body { margin: 0; padding: 0; }
   body { overscroll-behavior: none; }
   html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+  /* a long word in a big heading wraps instead of running off a small screen */
+  h1, h2, h3 { overflow-wrap: break-word; }
   main > :first-child { margin-top: 0 !important; }
   main > :last-child { margin-bottom: 0 !important; }
 }
@@ -21,6 +23,12 @@ html { scrollbar-width: none; }
 
 /* Decorative glow blobs must never create sideways scroll */
 html, body { overflow-x: clip; }
+
+/* Google Translate: hide its top banner / tooltips and stop it shifting the page down (LanguageSwitcher) */
+.goog-te-banner-frame, .skiptranslate > iframe, iframe.skiptranslate, #goog-gt-tt, .goog-te-balloon-frame,
+.VIpgJd-ZVi9od-ORHb-OEVmcd, .VIpgJd-ZVi9od-aZ2wEe-wOHMyf, .VIpgJd-yAWNEb-L7lbkb { display: none !important; }
+body { top: 0 !important; position: static !important; }
+.goog-text-highlight, font[style*="background-color"] { background: none !important; box-shadow: none !important; }
 
 /* Stitch hero headlines are sized for desktop; scale them down on phones */
 @media (max-width: 639px) {

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { NAV, SOCIALS } from "@/lib/site";
+import LanguageSwitcher from "./LanguageSwitcher";
 import { useLive } from "./LiveProvider";
 
 // official Reapecks wordmark (generated from the Spotify artwork by scripts/make-logo.mjs)
@@ -56,7 +57,8 @@ export default function Header() {
               </a>
             ))}
           </div>
-          <Link className="hidden sm:inline-flex whitespace-nowrap items-center gap-2 px-space-md py-2 rounded bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-wider hover:bg-primary hover:text-on-primary transition-all shadow-[0_0_20px_rgba(138,43,226,0.4)]" href="/contact">
+          <LanguageSwitcher />
+          <Link translate="no" className="notranslate hidden sm:inline-flex whitespace-nowrap items-center gap-2 px-space-md py-2 rounded bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-wider hover:bg-primary hover:text-on-primary transition-all shadow-[0_0_20px_rgba(138,43,226,0.4)]" href="/contact">
             <span className="material-symbols-outlined text-[18px]">electric_bolt</span>
             Book / Collab
           </Link>

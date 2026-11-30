@@ -41,7 +41,7 @@ export default function TrackList({ tracks }: { tracks: SpotifyTrack[] }) {
                 <img src={t.cover} alt="" loading="lazy" className={`w-12 h-12 rounded object-cover shrink-0 transition-transform ${active ? "scale-105 shadow-[0_0_20px_rgba(138,43,226,0.5)]" : ""}`} />
               )}
             </div>
-            <div className="min-w-0 hidden sm:block">
+            <div className="min-w-0 hidden sm:block notranslate" translate="no">
               <div className={`font-body-md text-body-md font-semibold truncate ${active ? "text-secondary" : "text-on-surface"}`}>
                 {t.title}
                 {t.explicit && <span className="ml-2 px-1 rounded bg-surface-container-highest font-label-sm text-label-sm text-on-surface-variant align-middle">E</span>}
@@ -49,7 +49,7 @@ export default function TrackList({ tracks }: { tracks: SpotifyTrack[] }) {
               <div className="font-body-sm text-body-sm text-on-surface-variant truncate">{t.artists.join(", ")}</div>
             </div>
             {/* mobile: title next to the cover */}
-            <div className="min-w-0 sm:hidden">
+            <div className="min-w-0 sm:hidden notranslate" translate="no">
               <div className={`font-body-md text-body-md font-semibold truncate ${active ? "text-secondary" : "text-on-surface"}`}>{t.title}</div>
               <div className="font-body-sm text-body-sm text-on-surface-variant truncate">{t.artists.join(", ")}</div>
             </div>
