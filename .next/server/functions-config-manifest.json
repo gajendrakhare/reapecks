@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "functions": {
+    "/api/live": {},
+    "/api/refresh": {},
+    "/api/submit": {},
+    "/api/visit": {},
+    "/api/youtube-push": {}
+  }
+}

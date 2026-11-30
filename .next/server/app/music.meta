@@ -1,0 +1,35 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/music/layout,_N_T_/music/page,_N_T_/music,real-data"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/music/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/9c6a09eba3309266511fb7d4cf59bddc06fe5b62f9763d8491e728895a013d7c/$/music",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/music/page"
+    },
+    "isFallback": false
+  }
+}

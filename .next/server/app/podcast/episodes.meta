@@ -1,0 +1,40 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/podcast/layout,_N_T_/podcast/episodes/layout,_N_T_/podcast/episodes/page,_N_T_/podcast/episodes,real-data"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/podcast/episodes/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/645f5353a4125427700aa4884fb1990f02a9cd2c3b9a45ed78ff254b871c8000/$/podcast/episodes",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/podcast/episodes/page"
+    },
+    "isFallback": false
+  }
+}

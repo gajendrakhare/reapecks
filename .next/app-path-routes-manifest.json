@@ -1,0 +1,19 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/about/page": "/about",
+  "/api/live/route": "/api/live",
+  "/api/refresh/route": "/api/refresh",
+  "/api/submit/route": "/api/submit",
+  "/api/visit/route": "/api/visit",
+  "/api/youtube-push/route": "/api/youtube-push",
+  "/apple-icon.png/route": "/apple-icon.png",
+  "/contact/page": "/contact",
+  "/icon.png/route": "/icon.png",
+  "/music/page": "/music",
+  "/page": "/",
+  "/podcast/episodes/page": "/podcast/episodes",
+  "/podcast/page": "/podcast",
+  "/robots.txt/route": "/robots.txt",
+  "/services/page": "/services"
+}
